@@ -57,6 +57,14 @@ const internalLinks = [
     url: 'https://www.sesoris.com/blog',
     title: 'Blog',
   },
+  {
+    url: 'https://www.sesoris.com/tools/konverter-satuan-online',
+    title: 'Online Unit Converter',
+  },
+  {
+    url: 'https://www.sesoris.com/tools/kalkulator-kapasitas-kebutuhan-storage-box',
+    title: 'Storage Box Capacity Calculator',
+  },
 ];
 
 export default function Page() {
@@ -83,6 +91,14 @@ export default function Page() {
           <li>On a phone, rotate to landscape mode so a longer section of the scale is visible.</li>
           <li>Use the automatic conversions below the ruler when you need mm or inch values without doing the math.</li>
           <li>For high-precision needs (engineering, medical, sewing patterns), always double-check with a physical measuring tool.</li>
+        </ul>
+      </ToolSection>
+
+      <ToolSection title="How to Read the mm Scale Online">
+        <ul style={unorderedListStyle}>
+          <li>In cm / mm mode, every long numbered tick marks 1 cm. The nine short ticks between two numbers mark single millimeters, and the slightly longer tick in the middle marks 5 mm.</li>
+          <li>In inch mode, each inch is divided into 16 steps. The longest tick inside an inch marks 1/2 in, the next longest 1/4 in, then 1/8 in, and the shortest ticks mark 1/16 in.</li>
+          <li>The ruler online is drawn at the standard screen size of 96 pixels per inch, so real-world mm readings can drift on high-density screens. Calibrate with a card before you trust a millimeter-level result.</li>
         </ul>
       </ToolSection>
 

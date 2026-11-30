@@ -61,6 +61,10 @@ const internalLinks = [
     url: 'https://www.sesoris.com/about',
     title: 'About',
   },
+  {
+    url: 'https://www.sesoris.com/tools/penggaris-alat-ukur-online',
+    title: 'Online ruler with cm, mm, and inch scales',
+  },
 ];
 
 export default function Page() {

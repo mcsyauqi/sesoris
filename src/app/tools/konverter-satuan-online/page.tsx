@@ -61,6 +61,10 @@ const internalLinks = [
     url: 'https://www.sesoris.com/about',
     title: 'About',
   },
+  {
+    url: 'https://www.sesoris.com/tools/penggaris-alat-ukur-online',
+    title: 'Ruler online with a mm scale',
+  },
 ];
 
 export default function Page() {
