@@ -16,6 +16,8 @@ export default function robots(): MetadataRoute.Robots {
           '/wishlist/',
         ],
       },
+      // Bot AI dibuka sejak 2026-11-30 atas keputusan Syauqi (termasuk CCBot). Jangan pasang lagi
+      // Disallow: / untuk bot AI; yang diblokir cuma path privat di bawah.
       {
         userAgent: [
           'GPTBot',
@@ -26,6 +28,7 @@ export default function robots(): MetadataRoute.Robots {
           'PerplexityBot',
           'Google-Extended',
           'Applebot-Extended',
+          'CCBot',
         ],
         allow: '/',
         disallow: [
@@ -37,10 +40,6 @@ export default function robots(): MetadataRoute.Robots {
           '/register/',
           '/wishlist/',
         ],
-      },
-      {
-        userAgent: 'CCBot',
-        disallow: '/',
       },
     ],
     sitemap: [
