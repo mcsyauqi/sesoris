@@ -1,1 +1,587 @@
-[]
+[
+  {
+    "keyword": "shoe storage ideas at front door",
+    "volume": 320,
+    "category": "shoe storage ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 628
+  },
+  {
+    "keyword": "modular garage storage solutions",
+    "volume": 260,
+    "category": "garage storage solutions",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 653
+  },
+  {
+    "keyword": "closet organization ideas shoes",
+    "volume": 210,
+    "category": "closet organization ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 645
+  },
+  {
+    "keyword": "shoe storage ideas for outside",
+    "volume": 210,
+    "category": "shoe storage ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 661
+  },
+  {
+    "keyword": "clothing closet organization ideas",
+    "volume": 170,
+    "category": "closet organization ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 696
+  },
+  {
+    "keyword": "food pantry organization ideas",
+    "volume": 170,
+    "category": "pantry organization ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 704
+  },
+  {
+    "keyword": "pantry cabinet organization ideas",
+    "volume": 170,
+    "category": "pantry organization ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 705
+  },
+  {
+    "keyword": "broom closet organization ideas",
+    "volume": 140,
+    "category": "closet organization ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 697
+  },
+  {
+    "keyword": "reach-in closet organization ideas",
+    "volume": 140,
+    "category": "closet organization ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 726
+  },
+  {
+    "keyword": "storage ideas for small closet space",
+    "volume": 140,
+    "category": "small space storage ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 734
+  },
+  {
+    "keyword": "tiny closet organization ideas",
+    "volume": 140,
+    "category": "closet organization ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 759
+  },
+  {
+    "keyword": "small space childrens bedroom storage solutions",
+    "volume": 110,
+    "category": "bedroom storage solutions",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 707
+  },
+  {
+    "keyword": "kitchen utensil organizer ideas",
+    "volume": 110,
+    "category": "kitchen organizer ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 718
+  },
+  {
+    "keyword": "underbed shoe storage ideas",
+    "volume": 110,
+    "category": "shoe storage ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 739
+  },
+  {
+    "keyword": "closet drawer organization ideas",
+    "volume": 110,
+    "category": "closet organization ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 753
+  },
+  {
+    "keyword": "small office space storage ideas",
+    "volume": 110,
+    "category": "small space storage ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 766
+  },
+  {
+    "keyword": "shoe storage design ideas",
+    "volume": 110,
+    "category": "shoe storage ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 769
+  },
+  {
+    "keyword": "inside wall shelf ideas",
+    "volume": 110,
+    "category": "wall shelf ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 774
+  },
+  {
+    "keyword": "corner wall shelf ideas",
+    "volume": 110,
+    "category": "wall shelf ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 776
+  },
+  {
+    "keyword": "diy kitchen storage ideas",
+    "volume": 110,
+    "category": "DIY",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 1044
+  },
+  {
+    "keyword": "diy closet organization ideas on a budget",
+    "volume": 90,
+    "category": "closet organization ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 729
+  },
+  {
+    "keyword": "bag in bag organizer",
+    "volume": 4400,
+    "category": "Bags & Pouches",
+    "intent": "Head",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 129
+  },
+  {
+    "keyword": "organizer laundry",
+    "volume": 2900,
+    "category": "Home Organization",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 287
+  },
+  {
+    "keyword": "cable organizer bag",
+    "volume": 390,
+    "category": "Bags & Pouches",
+    "intent": "Head",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 131
+  },
+  {
+    "keyword": "wall shelf design ideas",
+    "volume": 110,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 814
+  },
+  {
+    "keyword": "walk in closet shoe storage ideas",
+    "volume": 90,
+    "category": "shoe storage ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 797
+  },
+  {
+    "keyword": "full wall shelf ideas",
+    "volume": 90,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 812
+  },
+  {
+    "keyword": "travel pouch organizer",
+    "volume": 70,
+    "category": "Bags & Pouches",
+    "intent": "Head",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 127
+  },
+  {
+    "keyword": "small living space storage ideas",
+    "volume": 70,
+    "category": "small space storage ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 791
+  },
+  {
+    "keyword": "mens shoe storage ideas",
+    "volume": 70,
+    "category": "shoe storage ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 798
+  },
+  {
+    "keyword": "hall shoe storage ideas",
+    "volume": 70,
+    "category": "shoe storage ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 799
+  },
+  {
+    "keyword": "outdoor wall shelf ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 808
+  },
+  {
+    "keyword": "built-in wall shelf ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 810
+  },
+  {
+    "keyword": "cube wall shelf ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 811
+  },
+  {
+    "keyword": "unique wall shelf ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 813
+  },
+  {
+    "keyword": "kitchen shelf organizer ideas",
+    "volume": 70,
+    "category": "kitchen organizer ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 829
+  },
+  {
+    "keyword": "kitchen wall organizer ideas",
+    "volume": 70,
+    "category": "kitchen organizer ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 830
+  },
+  {
+    "keyword": "garage tool storage solutions",
+    "volume": 70,
+    "category": "garage storage solutions",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 841
+  },
+  {
+    "keyword": "dream garage storage solutions",
+    "volume": 70,
+    "category": "garage storage solutions",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 842
+  },
+  {
+    "keyword": "wall shelf lighting ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 858
+  },
+  {
+    "keyword": "half wall shelf ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 860
+  },
+  {
+    "keyword": "wall mounted shelf ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 862
+  },
+  {
+    "keyword": "wall sconce shelf ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 864
+  },
+  {
+    "keyword": "long wall shelf ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 866
+  },
+  {
+    "keyword": "kitchen closet organizer ideas",
+    "volume": 50,
+    "category": "kitchen organizer ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 828
+  },
+  {
+    "keyword": "garage ceiling storage solutions",
+    "volume": 50,
+    "category": "garage storage solutions",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 843
+  },
+  {
+    "keyword": "living room cube storage ideas",
+    "volume": 50,
+    "category": "living room storage ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 854
+  },
+  {
+    "keyword": "large wall shelf ideas",
+    "volume": 50,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 857
+  },
+  {
+    "keyword": "tiny bathroom storage solutions",
+    "volume": 50,
+    "category": "bathroom storage solutions",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 880
+  },
+  {
+    "keyword": "garage gym storage solutions",
+    "volume": 50,
+    "category": "garage storage solutions",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 885
+  },
+  {
+    "keyword": "living room hidden storage ideas",
+    "volume": 50,
+    "category": "living room storage ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 903
+  },
+  {
+    "keyword": "wall bar shelf ideas",
+    "volume": 50,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 912
+  },
+  {
+    "keyword": "picture shelf wall ideas",
+    "volume": 50,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 970
+  },
+  {
+    "keyword": "small garage storage solutions",
+    "volume": 40,
+    "category": "garage storage solutions",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 888
+  },
+  {
+    "keyword": "space saving small office storage ideas",
+    "volume": 40,
+    "category": "small space storage ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 901
+  },
+  {
+    "keyword": "hexagon wall shelf ideas",
+    "volume": 40,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 909
+  },
+  {
+    "keyword": "wall display shelf ideas",
+    "volume": 40,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 910
+  },
+  {
+    "keyword": "pallet wall shelf ideas",
+    "volume": 40,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 913
+  },
+  {
+    "keyword": "wall shelf hanging ideas",
+    "volume": 40,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 914
+  },
+  {
+    "keyword": "affordable garage storage solutions",
+    "volume": 40,
+    "category": "garage storage solutions",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 937
+  },
+  {
+    "keyword": "kitchen table organizer ideas",
+    "volume": 30,
+    "category": "kitchen organizer ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 928
+  },
+  {
+    "keyword": "bathroom closet storage solutions",
+    "volume": 30,
+    "category": "bathroom storage solutions",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 933
+  },
+  {
+    "keyword": "garage workshop storage solutions",
+    "volume": 30,
+    "category": "garage storage solutions",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 941
+  },
+  {
+    "keyword": "large pantry organization ideas",
+    "volume": 30,
+    "category": "pantry organization ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 947
+  },
+  {
+    "keyword": "kitchen pantry organization ideas for wire shelving",
+    "volume": 30,
+    "category": "pantry organization ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 950
+  }
+]
