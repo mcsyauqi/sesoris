@@ -404,6 +404,18 @@ async function generatePost() {
   const queuedSlug = nextKeyword?.slug ?? null;
   const putbackKeyword = nextKeyword?.putback ?? null;
 
+  // Keyword gate (cycle #108, 2026-12-02). Every article keyword must come from the
+  // "Keyword Database" tab of the Keyword Data sheet linked in the SEO Tracker
+  // (directive 2026-10-07). data/keyword-queue.json is that sheet's reviewed export,
+  // and on the default branch it has been EMPTY since 2026-09-29. With an empty queue
+  // the old fallback below asked Claude for a free topic ("topic bias"), i.e. a keyword
+  // that is not in the sheet. Fail instead (counted as GEN_FAILED, no Claude call);
+  // refill the queue from the sheet before generating again.
+  if (!queuedKeyword && process.env.ALLOW_FREE_TOPIC !== '1') {
+    console.error('KEYWORD GATE: data/keyword-queue.json has no usable keyword. Refill it from the Keyword Database sheet tab; free-topic generation is disabled (set ALLOW_FREE_TOPIC=1 only with explicit approval).');
+    process.exit(1);
+  }
+
   let basePrompt: string;
   if (queuedKeyword) {
     // This branch fires on every scheduled run (the queue is virtually never empty),
