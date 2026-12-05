@@ -8,10 +8,18 @@ const baseUrl = 'https://www.sesoris.com';
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
 
-  return posts.map((post) => ({
-    url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: new Date(post.dateModified ?? post.date).toISOString(),
-    changeFrequency: 'monthly',
-    priority: 0.6,
-  }));
+  // Data pages that live outside content/blog (static route, source-checked build).
+  const statPages: MetadataRoute.Sitemap = [
+    { url: `${baseUrl}/blog/home-organization-statistics`, lastModified: '2026-12-06T00:00:00.000Z', changeFrequency: 'monthly', priority: 0.7 },
+  ];
+
+  return [
+    ...statPages,
+    ...posts.map((post) => ({
+      url: `${baseUrl}/blog/${post.slug}`,
+      lastModified: new Date(post.dateModified ?? post.date).toISOString(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    })),
+  ];
 }
