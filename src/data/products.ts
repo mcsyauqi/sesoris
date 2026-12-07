@@ -824,7 +824,7 @@ export const products: Product[] = [
     price: 38.99,
     images: [{"url":"/images/products/portable-closet-wardrobe-gray-58-inch-1.webp","alt":"Gray fabric-covered portable wardrobe with front panels rolled up, showing a center hanging section and shelves in both side columns"},{"url":"/images/products/portable-closet-wardrobe-gray-58-inch-2.webp","alt":"Gray portable wardrobe shown from the opposite angle with front panels rolled up and shelves visible"},{"url":"/images/products/portable-closet-wardrobe-gray-58-inch-3.webp","alt":"Close-up of a white plastic connector joining three black steel tubes of the wardrobe frame"}],
     category: categories[0],
-    inStock: true,
+    inStock: false,
     isNew: true,
     shipDays: "3-5",
     cj: { pid: "1953383190891180034", vid: "1953383190970871810" },
