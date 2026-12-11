@@ -3937,5 +3937,18 @@
     "date": "2026-12-14",
     "status": "published",
     "note": "Created content/blog/kitchen-shelf-organizer-ideas.json (dated 2026-12-14). Hand-written by Claude Code (cycle #115 /cek-daily-artikel runway fill): generator has produced no commits since 2026-12-07. Keyword Database row 829. Images: Sesoris catalog photos."
+  },
+  {
+    "keyword": "small office space storage ideas",
+    "volume": 110,
+    "category": "small space storage ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 766,
+    "slug": "small-office-space-storage-ideas",
+    "date": "2026-12-15",
+    "status": "published",
+    "note": "Created content/blog/small-office-space-storage-ideas.json (dated 2026-12-15). Hand-written by Claude Code (cycle #115 /cek-daily-artikel runway fill): generator has produced no commits since 2026-12-07. Keyword Database row 766. Images: Sesoris catalog photos."
   }
 ]
