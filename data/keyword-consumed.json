@@ -3950,5 +3950,18 @@
     "date": "2026-12-15",
     "status": "published",
     "note": "Created content/blog/small-office-space-storage-ideas.json (dated 2026-12-15). Hand-written by Claude Code (cycle #115 /cek-daily-artikel runway fill): generator has produced no commits since 2026-12-07. Keyword Database row 766. Images: Sesoris catalog photos."
+  },
+  {
+    "keyword": "closet drawer organization ideas",
+    "volume": 110,
+    "category": "closet organization ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 753,
+    "slug": "closet-drawer-organization-ideas",
+    "date": "2026-12-16",
+    "status": "published",
+    "note": "Created content/blog/closet-drawer-organization-ideas.json (dated 2026-12-16). Hand-written by Claude Code (cycle #115 /cek-daily-artikel runway fill): generator has produced no commits since 2026-12-07. Keyword Database row 753. Images: Sesoris catalog photos."
   }
 ]
