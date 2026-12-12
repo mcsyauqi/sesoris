@@ -3963,5 +3963,18 @@
     "date": "2026-12-16",
     "status": "published",
     "note": "Created content/blog/closet-drawer-organization-ideas.json (dated 2026-12-16). Hand-written by Claude Code (cycle #115 /cek-daily-artikel runway fill): generator has produced no commits since 2026-12-07. Keyword Database row 753. Images: Sesoris catalog photos."
+  },
+  {
+    "keyword": "wall shelf lighting ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 858,
+    "slug": "wall-shelf-lighting-ideas",
+    "date": "2026-12-17",
+    "status": "published",
+    "note": "Created content/blog/wall-shelf-lighting-ideas.json (dated 2026-12-17). Hand-written by Claude Code (stok-artikel-des-2026 slot fill, site #11). Images: Google Flow AI illustrations of general concepts."
   }
 ]
