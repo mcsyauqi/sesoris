@@ -3989,5 +3989,18 @@
     "date": "2026-12-18",
     "status": "published",
     "note": "Created content/blog/living-room-cube-storage-ideas.json (dated 2026-12-18). Hand-written by Claude Code (stok-artikel-des-2026 slot fill, site #11). Images: Google Flow AI illustrations of general concepts."
+  },
+  {
+    "keyword": "half wall shelf ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 860,
+    "slug": "half-wall-shelf-ideas",
+    "date": "2026-12-19",
+    "status": "published",
+    "note": "Created content/blog/half-wall-shelf-ideas.json (dated 2026-12-19). Hand-written by Claude Code (stok-artikel-des-2026 slot fill, site #11). Images: Google Flow AI illustrations of general concepts."
   }
 ]
