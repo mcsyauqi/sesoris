@@ -3976,5 +3976,18 @@
     "date": "2026-12-17",
     "status": "published",
     "note": "Created content/blog/wall-shelf-lighting-ideas.json (dated 2026-12-17). Hand-written by Claude Code (stok-artikel-des-2026 slot fill, site #11). Images: Google Flow AI illustrations of general concepts."
+  },
+  {
+    "keyword": "living room cube storage ideas",
+    "volume": 50,
+    "category": "living room storage ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 854,
+    "slug": "living-room-cube-storage-ideas",
+    "date": "2026-12-18",
+    "status": "published",
+    "note": "Created content/blog/living-room-cube-storage-ideas.json (dated 2026-12-18). Hand-written by Claude Code (stok-artikel-des-2026 slot fill, site #11). Images: Google Flow AI illustrations of general concepts."
   }
 ]
