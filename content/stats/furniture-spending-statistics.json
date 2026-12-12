@@ -1,0 +1,290 @@
+{
+ "slug": "furniture-spending-statistics",
+ "title": "Furniture Spending Statistics 2026: U.S. Data on Households, Stores and Prices",
+ "description": "U.S. furniture spending statistics from BEA, BLS, Census and the Fed: $260.6B spent in 2025, household spending, 2026 store sales and prices. Charts and CSV.",
+ "updated": "2026-12-12",
+ "updatedLabel": "December 12, 2026",
+ "hero": "/images/stats/furniture-spending-statistics/ilustrasi-hero-v1.webp",
+ "jsonLd": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BlogPosting",
+    "@id": "https://www.sesoris.com/blog/furniture-spending-statistics#article",
+    "headline": "Furniture Spending Statistics 2026: U.S. Data on Households, Stores and Prices",
+    "description": "U.S. furniture spending statistics from BEA, BLS, Census and the Fed: $260.6B spent in 2025, household spending, 2026 store sales and prices. Charts and CSV.",
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "mainEntityOfPage": "https://www.sesoris.com/blog/furniture-spending-statistics",
+    "image": "https://www.sesoris.com/images/stats/furniture-spending-statistics/ilustrasi-hero-v1.webp",
+    "inLanguage": "en-US",
+    "author": {
+     "@id": "https://www.sesoris.com/#organization"
+    },
+    "publisher": {
+     "@id": "https://www.sesoris.com/#organization"
+    }
+   },
+   {
+    "@type": "Dataset",
+    "@id": "https://www.sesoris.com/blog/furniture-spending-statistics#dataset",
+    "name": "U.S. Furniture Spending Statistics 2026 (Sesoris compilation)",
+    "description": "Compilation of U.S. furniture spending statistics from government sources: BEA personal consumption expenditures on furniture, furnishings and floor coverings 2014-2025 (nominal and chained 2017 dollars), BLS Consumer Expenditure Surveys furniture and household furnishings and equipment per consumer unit 2013-2025, BLS CPI household furnishings and operations November 2026, Census Bureau advance retail sales by kind of business January-October 2026, and Federal Reserve G.17 industrial production for furniture and related products 2023-October 2026, with derived calculations.",
+    "url": "https://www.sesoris.com/blog/furniture-spending-statistics",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "isAccessibleForFree": true,
+    "temporalCoverage": "2013/2026",
+    "spatialCoverage": {
+     "@type": "Place",
+     "name": "United States"
+    },
+    "dateModified": "2026-12-12",
+    "datePublished": "2026-12-12",
+    "keywords": [
+     "furniture spending",
+     "furniture sales",
+     "home furnishings",
+     "consumer expenditures",
+     "United States"
+    ],
+    "isBasedOn": [
+     "https://www.bls.gov/news.release/cesan.nr0.htm",
+     "https://www.bls.gov/news.release/archives/cesan_08302016.htm",
+     "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "https://www.census.gov/retail/marts/www/marts_current.pdf",
+     "https://www.federalreserve.gov/releases/g17/current/table1.htm",
+     "https://fred.stlouisfed.org/data/DFURRC1A027NBEA",
+     "https://fred.stlouisfed.org/data/DFURRX1A020NBEA",
+     "https://fred.stlouisfed.org/data/DFDHRC1A027NBEA",
+     "https://fred.stlouisfed.org/data/CXUFURNITURLB0101M",
+     "https://fred.stlouisfed.org/data/CXUHHFURNSHLB0101M"
+    ],
+    "distribution": [
+     {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://www.sesoris.com/data/furniture-spending-statistics.csv"
+     }
+    ]
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/furniture-spending-statistics#g1-consumer-spending-trend",
+    "contentUrl": "https://www.sesoris.com/images/stats/furniture-spending-statistics/g1-consumer-spending-trend-v1.webp",
+    "name": "Line chart of U.S. consumer spending on furniture, furnishings and floor coverings from 2014 to 2025, reaching 260.6 billion dollars in current dollars and 226.5 billion in chained 2017 dollars",
+    "caption": "U.S. personal consumption expenditures on furniture, furnishings and floor coverings, 2014-2025, current and chained 2017 dollars.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/furniture-spending-statistics#g1-consumer-spending-trend",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/furniture-spending-statistics#g2-real-vs-nominal",
+    "contentUrl": "https://www.sesoris.com/images/stats/furniture-spending-statistics/g2-real-vs-nominal-v1.webp",
+    "name": "Bar chart: since 2019 U.S. furniture spending is up 44.0 percent in current dollars, 24.8 percent after inflation, implying a 15.3 percent price increase",
+    "caption": "Change in U.S. furniture, furnishings and floor coverings spending, 2019 to 2025, current vs inflation-adjusted dollars.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/furniture-spending-statistics#g2-real-vs-nominal",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/furniture-spending-statistics#g3-per-household",
+    "contentUrl": "https://www.sesoris.com/images/stats/furniture-spending-statistics/g3-per-household-v1.webp",
+    "name": "Bar chart of average U.S. household spending on household furnishings and equipment from 2013 to 2025, peaking at 2,701 dollars in 2021 and falling to 2,355 dollars in 2025",
+    "caption": "Average annual spending per U.S. consumer unit on household furnishings and equipment, 2013-2025.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/furniture-spending-statistics#g3-per-household",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/furniture-spending-statistics#g8-furniture-only",
+    "contentUrl": "https://www.sesoris.com/images/stats/furniture-spending-statistics/g8-furniture-only-v1.webp",
+    "name": "Bar chart of average U.S. household spending on furniture only from 2013 to 2025, peaking at 746 dollars in 2022 and falling to 538 dollars in 2025",
+    "caption": "Average annual spending per U.S. consumer unit on furniture only, 2013-2025.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/furniture-spending-statistics#g8-furniture-only",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/furniture-spending-statistics#g4-household-categories",
+    "contentUrl": "https://www.sesoris.com/images/stats/furniture-spending-statistics/g4-household-categories-v1.webp",
+    "name": "Bar chart comparing 2024 and 2025 average household spending: furnishings and equipment 2,414 to 2,355 dollars, household operations 1,921 to 2,034, housekeeping supplies 877 to 844",
+    "caption": "Average annual spending per U.S. consumer unit on three home categories, 2024 vs 2025.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/furniture-spending-statistics#g4-household-categories",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/furniture-spending-statistics#g5-retail-ytd",
+    "contentUrl": "https://www.sesoris.com/images/stats/furniture-spending-statistics/g5-retail-ytd-v1.webp",
+    "name": "Diverging bar chart of year-to-date U.S. retail sales growth in 2026 by store type, with furniture and home furnishings stores at minus 0.8 percent and total retail and food services at plus 5.0 percent",
+    "caption": "Percent change in U.S. retail sales by kind of business, January-October 2026 vs January-October 2025, not seasonally adjusted.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/furniture-spending-statistics#g5-retail-ytd",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/furniture-spending-statistics#g6-furniture-store-months",
+    "contentUrl": "https://www.sesoris.com/images/stats/furniture-spending-statistics/g6-furniture-store-months-v1.webp",
+    "name": "Diverging bar chart of furniture and home furnishings store sales changes: October 2026 minus 2.3 percent from September, plus 2.5 percent from October 2025, September plus 7.7 percent year over year, August-October plus 3.2 percent, January-October minus 0.8 percent",
+    "caption": "U.S. furniture and home furnishings store sales, recent percent changes.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/furniture-spending-statistics#g6-furniture-store-months",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/furniture-spending-statistics#g7-furniture-production",
+    "contentUrl": "https://www.sesoris.com/images/stats/furniture-spending-statistics/g7-furniture-production-v1.webp",
+    "name": "Diverging bar chart of U.S. furniture industrial production: minus 9.9 percent in 2023, minus 4.4 percent in 2024, minus 2.9 percent in 2025, minus 1.8 percent October 2025 to October 2026, compared with plus 2.1 percent for all industrial production",
+    "caption": "Industrial production, furniture and related products (NAICS 337), percent change, seasonally adjusted.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/furniture-spending-statistics#g7-furniture-production",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://www.sesoris.com/blog/furniture-spending-statistics#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "How much do Americans spend on furniture per year?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "In total, U.S. consumers spent $260.6 billion (260.639 billion dollars) on furniture, furnishings and floor coverings in 2025, according to Bureau of Economic Analysis data. At the household level, the average consumer unit spent $2,355 on household furnishings and equipment in 2025 (BLS Consumer Expenditure Surveys), a broader category that also includes appliances, housewares and textiles."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How much does the average household spend on furniture?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "$538 in 2025, according to the BLS Consumer Expenditure Surveys: down from $648 in 2024 and $746 in 2022. Including textiles, appliances, floor coverings and housewares, the broader household furnishings and equipment category came to $2,355 per consumer unit in 2025 (BLS Consumer Expenditure Surveys)."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Is furniture spending going up or down?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Both, depending on the measure. Total consumer spending rose to a record $260.6 billion in 2025 (BEA), but furniture and home furnishings store sales were down 0.8% in January-October 2026 versus a year earlier (Census Bureau), and average household spending on furnishings fell 2.4% in 2025 (BLS)."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How much have furniture prices risen?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Our calculation from BEA nominal and inflation-adjusted spending shows an implied price increase of about 15.3% between 2019 and 2025. In the latest monthly data, the BLS index for household furnishings and operations rose 0.7% in November 2026 after 0.2% in October (BLS Consumer Price Index)."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What are furniture store sales in 2026?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "U.S. furniture and home furnishings stores sold $104.2 billion (104,218 million dollars) in January through October 2026, 0.8% less than in the same months of 2025, according to the Census Bureau advance retail report. October 2026 sales were $10.7 billion seasonally adjusted (10,685 million), up 2.5% from October 2025."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Is U.S. furniture production declining?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. The Federal Reserve's industrial production index for furniture and related products fell 9.9% in 2023, 4.4% in 2024 and 2.9% in 2025 (fourth quarter to fourth quarter), and was down 1.8% from October 2025 to October 2026 (Federal Reserve G.17). Compounded, that is roughly 16.4% lower output at the end of 2025 than at the end of 2022 (our calculation)."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What share of the household budget goes to furnishings?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "About 2.9% in 2025: $2,355 of $81,905 in average annual spending per consumer unit (BLS Consumer Expenditure Surveys; our calculation). In 2015 the share was about 3.2% ($1,818 of $55,978, BLS 2015 release)."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Where does this data come from?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Only from government statistical agencies: the Bureau of Economic Analysis (consumer spending, read through FRED), the Bureau of Labor Statistics (household spending and prices), the Census Bureau (retail sales) and the Federal Reserve Board (production). See the methodology section for links, editions and limitations."
+      }
+     }
+    ]
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.sesoris.com"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.sesoris.com/blog"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Furniture Spending Statistics",
+      "item": "https://www.sesoris.com/blog/furniture-spending-statistics"
+     }
+    ]
+   }
+  ]
+ }
+}
