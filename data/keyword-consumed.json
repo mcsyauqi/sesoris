@@ -4010,5 +4010,18 @@
     "date": "2026-12-20",
     "status": "published",
     "note": "Created content/blog/dvd-storage-ideas-living-room.json (dated 2026-12-20). Hand-written by Claude Code (stok-artikel-des-2026 slot fill, site #11). Images: Google Flow AI illustrations of general concepts."
+  },
+  {
+    "keyword": "picture shelf wall ideas",
+    "volume": 50,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 970,
+    "slug": "picture-shelf-wall-ideas",
+    "date": "2026-12-21",
+    "status": "published",
+    "note": "Created content/blog/picture-shelf-wall-ideas.json (dated 2026-12-21). Hand-written by Claude Code (stok-artikel-des-2026 slot fill, site #11). Images: Google Flow AI illustrations of general concepts."
   }
 ]
