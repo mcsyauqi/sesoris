@@ -8,6 +8,14 @@ export const metadata: Metadata = {
   title: 'Home Organization Buying Guides',
   description: 'Sesoris roundups and side-by-side comparison guides for choosing storage boxes, shelving, shower shelves, shoe storage, kitchen racks and desk organizers.',
   alternates: selfReferencingAlternates('/guides'),
+  openGraph: {
+    url: '/guides',
+    type: 'website',
+    siteName: 'Sesoris',
+    title: 'Home Organization Buying Guides | Sesoris',
+    description: 'Sesoris roundups and side-by-side comparison guides for choosing storage boxes, shelving, shower shelves, shoe storage, kitchen racks and desk organizers.',
+    images: [{ url: '/og-default.webp', width: 1200, height: 630, alt: 'Sesoris' }],
+  },
 };
 
 export default function BuyingGuidesPage() {
