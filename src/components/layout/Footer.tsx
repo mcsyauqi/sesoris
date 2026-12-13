@@ -115,9 +115,9 @@ export function Footer() {
 
         <div className="footer-bottom">
           <div className="footer-social">
-            <a href="https://facebook.com/sesoris" target="_blank" rel="noopener noreferrer" aria-label="Sesoris on Facebook (opens in a new tab)"><Facebook /></a>
-            <a href="https://instagram.com/sesoris_com" target="_blank" rel="noopener noreferrer" aria-label="Sesoris on Instagram (opens in a new tab)"><Instagram /></a>
-            <a href="https://youtube.com/@sesoris" target="_blank" rel="noopener noreferrer" aria-label="Sesoris on YouTube (opens in a new tab)"><Youtube /></a>
+            <a href="https://www.facebook.com/sesoris" target="_blank" rel="noopener noreferrer" aria-label="Sesoris on Facebook (opens in a new tab)"><Facebook /></a>
+            <a href="https://www.instagram.com/sesoris_com" target="_blank" rel="noopener noreferrer" aria-label="Sesoris on Instagram (opens in a new tab)"><Instagram /></a>
+            <a href="https://www.youtube.com/@sesoris" target="_blank" rel="noopener noreferrer" aria-label="Sesoris on YouTube (opens in a new tab)"><Youtube /></a>
           </div>
           <div className="footer-pay" aria-label="Accepted payment methods">
             <span>PayPal</span><span>Visa</span><span>Mastercard</span><span>Amex</span>
