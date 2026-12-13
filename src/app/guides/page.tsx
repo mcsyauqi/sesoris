@@ -6,7 +6,7 @@ import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
 export const metadata: Metadata = {
   title: 'Home Organization Buying Guides',
-  description: 'Practical Sesoris roundups and comparison guides, including side-by-side comparisons of products we sell, for choosing storage boxes, shelving, shower shelves, shoe storage, kitchen racks, and desk organizers.',
+  description: 'Sesoris roundups and side-by-side comparison guides for choosing storage boxes, shelving, shower shelves, shoe storage, kitchen racks and desk organizers.',
   alternates: selfReferencingAlternates('/guides'),
 };
 

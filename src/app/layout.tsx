@@ -45,7 +45,6 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://www.sesoris.com',
     siteName: 'Sesoris',
     title: 'Sesoris - Home Organizers & Storage Solutions',
     description: 'Shop home organizers, kitchen racks, storage boxes, and tidy-living essentials for modern households.',
@@ -84,9 +83,6 @@ export default function RootLayout({
     <html lang="en" className={archivo.variable}>
       <head>
         <meta name="sesoris-deploy-marker" content="2026-10-01-redesign" />
-        <meta property="og:url" content="https://www.sesoris.com" />
-        <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Sesoris" />
         {/* Preconnect to external image hosts for faster LCP */}
         <link rel="preconnect" href="https://images.unsplash.com" />
         <link rel="dns-prefetch" href="https://images.unsplash.com" />

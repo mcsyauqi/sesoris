@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   description: 'Contact Sesoris for questions about home organizers, kitchen storage, travel products, orders, wholesale, and customer support.',
   alternates: selfReferencingAlternates('/contact'),
   openGraph: {
+    url: '/contact',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Contact Sesoris | Home Organizer Store',
     description: 'Contact Sesoris for questions about home organizers, kitchen storage, travel products, orders, wholesale, and customer support.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

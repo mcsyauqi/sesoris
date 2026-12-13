@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   description: 'Complete your order securely at Sesoris with PayPal or a credit or debit card.',
   alternates: { canonical: '/checkout' },
   openGraph: {
+    url: '/checkout',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Checkout | Sesoris',
     description: 'Complete your order securely at Sesoris.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

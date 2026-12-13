@@ -14,6 +14,9 @@ export const metadata: Metadata = {
   description: 'Read our latest articles about home organization, kitchen storage tips, interior design ideas, and product guides. Expert advice from Sesoris.',
   alternates: selfReferencingAlternates('/blog'),
   openGraph: {
+    url: '/blog',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Blog - Home Organization Tips & Ideas | Sesoris',
     description: 'Read our latest articles about home organization, kitchen storage tips, interior design ideas, and product guides. Expert advice from Sesoris.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

@@ -54,8 +54,8 @@ export const comparisonGuides: ComparisonGuide[] = [
   {
     slug: 'lidded-boxes-vs-open-front-bins',
     eyebrow: 'Sesoris product comparison',
-    title: 'Lidded Storage Boxes vs Open-Front Bins: Two 24-Packs Compared',
-    description: 'A side-by-side comparison of two Sesoris 24-packs: clear plastic boxes with snap lids and stackable open-front PP bins, by size, closure, stacking, cleaning, and price per piece.',
+    title: 'Lidded Storage Boxes vs Open-Front Bins Compared',
+    description: 'Two Sesoris 24-packs compared: clear snap-lid plastic boxes vs stackable open-front PP bins, by size, closure, stacking, cleaning and price per piece.',
     verdict: 'Choose the lidded boxes for tiny loose items that must stay put when a box is turned over, such as beads, earrings, and pins. Choose the open-front bins for parts and supplies you grab many times a day, because you can reach in without lifting a lid or unstacking.',
     criteria: ['Closure', 'Size of each piece', 'Approximate volume per piece', 'Material and build', 'Stacking', 'Access and visibility', 'Ease of cleaning', 'Labeling', 'Sesoris price'],
     options: [
@@ -179,7 +179,7 @@ export const comparisonGuides: ComparisonGuide[] = [
     slug: 'stainless-steel-vs-plastic-corner-shower-shelves',
     eyebrow: 'Sesoris product comparison',
     title: 'Stainless Steel vs Plastic Corner Shower Shelves',
-    description: 'Compare two no-drill Sesoris corner shower shelves, one in 304 stainless steel and one in white plastic, by rated load, mounting, drainage, cleaning, extras, and price.',
+    description: 'Two no-drill Sesoris corner shower shelves compared, 304 stainless steel vs white plastic, by rated load, mounting, drainage, cleaning, extras and price.',
     verdict: 'Choose the stainless steel caddy for heavier loads, since it is rated for 22 lbs against 8.8 lbs for the plastic shelf. Choose the plastic shelf when you want the two built-in hooks for a loofah or razor and a perforated base you can simply rinse.',
     criteria: ['Material', 'Rated load (durability)', 'Size', 'Mounting', 'Drainage', 'Ease of cleaning', 'Extras', 'Sesoris price'],
     options: [

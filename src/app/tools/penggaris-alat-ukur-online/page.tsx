@@ -19,6 +19,8 @@ export const metadata: Metadata = {
   description: TOOL_DESCRIPTION,
   alternates: { canonical: '/tools/penggaris-alat-ukur-online' },
   openGraph: {
+    siteName: 'Sesoris',
+    images: [{ url: '/og-default.webp', width: 1200, height: 630, alt: 'Sesoris' }],
     title: 'Online Ruler & Measuring Tool (cm, mm, inches) | Sesoris',
     description: TOOL_DESCRIPTION,
     type: 'website',

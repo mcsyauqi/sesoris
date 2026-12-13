@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   description: 'Manage your Sesoris account. View orders, update profile, and manage addresses.',
   alternates: { canonical: '/account' },
   openGraph: {
+    url: '/account',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'My Account | Sesoris',
     description: 'Manage your Sesoris account.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

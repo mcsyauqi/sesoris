@@ -7,11 +7,14 @@ import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
 export const metadata: Metadata = {
   title: 'Sesoris Best Sellers | Top-Rated Home Organizers',
-  description: 'Shop Sesoris best sellers, our top picks in storage racks, kitchen organizers, and desk organizers.',
+  description: 'Shop Sesoris best sellers: our most-ordered storage racks, kitchen organizers and desk organizers, picked by real customer orders and reviews.',
   alternates: selfReferencingAlternates('/best-sellers'),
   openGraph: {
+    url: '/best-sellers',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Sesoris Best Sellers | Top-Rated Home Organizers | Sesoris',
-    description: 'Shop Sesoris best sellers, our top picks in storage racks, kitchen organizers, and desk organizers.',
+    description: 'Shop Sesoris best sellers: our most-ordered storage racks, kitchen organizers and desk organizers, picked by real customer orders and reviews.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],
   },
 };

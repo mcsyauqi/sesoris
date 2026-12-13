@@ -5,11 +5,14 @@ import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
 export const metadata: Metadata = {
   title: 'Size Guide',
-  description: 'Sesoris product size guide. Find the perfect fit for organizers, storage solutions, and home accessories.',
+  description: 'Sesoris product size guide: dimensions and measuring tips to find the right fit for organizers, storage boxes, racks and shelves in your home.',
   alternates: selfReferencingAlternates('/size-guide'),
   openGraph: {
+    url: '/size-guide',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Size Guide | Sesoris',
-    description: 'Sesoris product size guide. Find the perfect fit for organizers, storage solutions, and home accessories.',
+    description: 'Sesoris product size guide: dimensions and measuring tips to find the right fit for organizers, storage boxes, racks and shelves in your home.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],
   },
 };

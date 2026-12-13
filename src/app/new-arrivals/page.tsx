@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   description: 'Browse the latest Sesoris collection: home organizers, kitchen storage, and practical home living accessories for 2026.',
   alternates: selfReferencingAlternates('/new-arrivals'),
   openGraph: {
+    url: '/new-arrivals',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Sesoris New Arrivals | Home Organizers 2026 | Sesoris',
     description: 'Browse the latest Sesoris collection: home organizers, kitchen storage, and practical home living accessories for 2026.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

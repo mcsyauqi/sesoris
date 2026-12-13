@@ -226,6 +226,7 @@ export const metadata: Metadata = {
   description: 'A source-backed reference table of 20 popular Rubbermaid and Glasslock food containers with capacity, dimensions, material, microwave, and freezer guidance.',
   alternates: selfReferencingAlternates(pagePath),
   openGraph: {
+    images: [{ url: '/og-default.webp', width: 1200, height: 630, alt: 'Sesoris' }],
     title: 'Food Container Size and Capacity Data',
     description: 'Compare 20 food container sizes with source links for capacity, dimensions, material, microwave, and freezer guidance.',
     url: pageUrl,

@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   description: 'Sign in to your Sesoris account. Access your orders, wishlist, and personalized recommendations.',
   alternates: { canonical: '/login' },
   openGraph: {
+    url: '/login',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Sign In | Sesoris',
     description: 'Sign in to your Sesoris account.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

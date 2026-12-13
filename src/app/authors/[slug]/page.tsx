@@ -23,6 +23,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description,
     alternates: selfReferencingAlternates(`/authors/${author.slug}`),
     openGraph: {
+      siteName: 'Sesoris',
+      images: [{ url: '/og-default.webp', width: 1200, height: 630, alt: 'Sesoris' }],
       title: `${author.name} | Sesoris`,
       description,
       type: 'profile',

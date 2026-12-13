@@ -5,11 +5,14 @@ import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'Sesoris privacy policy. Learn how we collect, use, and protect your personal information.',
+  description: 'Read the Sesoris privacy policy to learn how we collect, use, store and protect your personal information when you shop or browse our site.',
   alternates: selfReferencingAlternates('/privacy'),
   openGraph: {
+    url: '/privacy',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Privacy Policy | Sesoris',
-    description: 'Sesoris privacy policy. Learn how we collect, use, and protect your personal information.',
+    description: 'Read the Sesoris privacy policy to learn how we collect, use, store and protect your personal information when you shop or browse our site.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],
   },
 };

@@ -38,6 +38,8 @@ export function generateMetadata(): Metadata {
     description: meta.description,
     alternates: selfReferencingAlternates(`/blog/${SLUG}`),
     openGraph: {
+      url: `/blog/${SLUG}`,
+      siteName: 'Sesoris',
       title: meta.title,
       description: meta.description,
       images: [meta.hero],

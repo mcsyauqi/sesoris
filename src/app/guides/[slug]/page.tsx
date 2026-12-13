@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: roundup.title,
       description: roundup.description,
       alternates: selfReferencingAlternates(roundupPath),
-      openGraph: { title: roundup.title, description: roundup.description, url: `https://www.sesoris.com${roundupPath}`, siteName: 'Sesoris', type: 'article' },
+      openGraph: { images: [{ url: '/og-default.webp', width: 1200, height: 630, alt: 'Sesoris' }], title: roundup.title, description: roundup.description, url: `https://www.sesoris.com${roundupPath}`, siteName: 'Sesoris', type: 'article' },
     };
   }
   const guide = getComparisonGuide(slug);
@@ -38,6 +38,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description: guide.description,
     alternates: selfReferencingAlternates(path),
     openGraph: {
+      images: [{ url: '/og-default.webp', width: 1200, height: 630, alt: 'Sesoris' }],
       title: guide.title,
       description: guide.description,
       url: `https://www.sesoris.com${path}`,

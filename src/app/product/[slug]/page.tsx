@@ -22,6 +22,8 @@ export async function generateMetadata(
     description: product.description,
     alternates: selfReferencingAlternates(`/product/${slug}`),
     openGraph: {
+      url: `/product/${slug}`,
+      siteName: 'Sesoris',
       title: `${product.name} | Sesoris`,
       description: product.description,
       images: [{ url: product.images[0].url, width: 600, height: 600, alt: product.name }],

@@ -19,6 +19,8 @@ export const metadata: Metadata = {
   description: TOOL_DESCRIPTION,
   alternates: { canonical: '/tools/konverter-satuan-online' },
   openGraph: {
+    siteName: 'Sesoris',
+    images: [{ url: '/og-default.webp', width: 1200, height: 630, alt: 'Sesoris' }],
     title: 'Online Unit Converter: Grams, Cups, Tbsp, ml | Sesoris',
     description: TOOL_DESCRIPTION,
     type: 'website',

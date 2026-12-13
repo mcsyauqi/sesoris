@@ -6,6 +6,7 @@ import { Metadata } from 'next';
 import { getPostBySlug, getAllPosts, findClosestSlug, getBlogSeoTitle, getRelatedPosts, getArchiveDeepLinks } from '@/lib/blog';
 import { getShopLinksForPost } from '@/lib/shopLinks';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
+import { seoDescription } from '@/lib/utils';
 import { NewsletterForm } from '@/components/layout/NewsletterForm';
 import { resolveAuthor, authorUrl, authorJsonLdRef } from '@/data/authors';
 import React from 'react';
@@ -28,11 +29,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!post || post.retired || !isPostPublished(post.date)) return {};
   return {
     title: getBlogSeoTitle(post),
-    description: post.excerpt,
+    description: seoDescription(post.excerpt),
     alternates: selfReferencingAlternates(`/blog/${slug}`),
     openGraph: {
+      url: `/blog/${slug}`,
+      siteName: 'Sesoris',
       title: post.title,
-      description: post.excerpt,
+      description: seoDescription(post.excerpt),
       images: [post.image],
       type: 'article',
       publishedTime: post.date,
@@ -605,7 +608,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   if (!post) {
     const closest = findClosestSlug(slug);
     if (closest) {
-      permanentRedirect(`/blog/${closest}`);
+      // Skip a hop when the closest match is itself retired (avoids 308 chains).
+      const target = getPostBySlug(closest);
+      const dest = target?.retired && target.redirectTo ? target.redirectTo : closest;
+      permanentRedirect(dest.startsWith('/') ? dest : `/blog/${dest}`);
     }
     notFound();
   }

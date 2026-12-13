@@ -19,6 +19,9 @@ export const metadata: Metadata = {
   description: 'Discover home organizers, storage shelves, and curated home living essentials from Sesoris to make your home tidier and more comfortable.',
   alternates: selfReferencingAlternates('https://www.sesoris.com/'),
   openGraph: {
+    url: 'https://www.sesoris.com/',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Sesoris | Home Organizers for a More Organized Home',
     description: 'Discover home organizers, storage shelves, and curated home living essentials from Sesoris to make your home tidier and more comfortable.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

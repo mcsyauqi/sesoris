@@ -5,11 +5,14 @@ import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
 export const metadata: Metadata = {
   title: 'Careers',
-  description: 'Join the Sesoris team. Explore career opportunities in e-commerce, design, marketing, and more.',
+  description: 'Join the Sesoris team. Explore career opportunities in e-commerce, product design, marketing and operations at a home organization brand.',
   alternates: selfReferencingAlternates('/careers'),
   openGraph: {
+    url: '/careers',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Careers | Sesoris',
-    description: 'Join the Sesoris team. Explore career opportunities in e-commerce, design, marketing, and more.',
+    description: 'Join the Sesoris team. Explore career opportunities in e-commerce, product design, marketing and operations at a home organization brand.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],
   },
 };

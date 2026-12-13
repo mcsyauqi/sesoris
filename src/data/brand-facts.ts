@@ -45,7 +45,7 @@ export const SAME_AS: string[] = OFFICIAL_PROFILES.map((p) => p.url);
 export const SUPPORT_EMAIL = 'admin@sesoris.com';
 export const SUPPORT_WHATSAPP = '+62-851-3621-2005';
 export const SUPPORT_WHATSAPP_NUMBER = '6285136212005';
-export const SUPPORT_WHATSAPP_URL = `https://wa.me/${SUPPORT_WHATSAPP_NUMBER}`;
+export const SUPPORT_WHATSAPP_URL = `https://api.whatsapp.com/send/?phone=${SUPPORT_WHATSAPP_NUMBER}&type=phone_number&app_absent=0`;
 
 /** SmartCustomer (formerly Sitejabber) listing for sesoris.com: 0 reviews on 2026-10-09. */
 export const SMARTCUSTOMER_PROFILE = 'https://www.smartcustomer.com/reviews/sesoris.com';

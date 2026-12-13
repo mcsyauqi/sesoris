@@ -6,12 +6,15 @@ import { ProductCard } from '@/components/product';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
 export const metadata: Metadata = {
-  title: 'Sale',
-  description: 'Shop Sesoris sale items. Great deals on quality home organizers, storage solutions, and accessories.',
+  title: 'Sale on Home Organizers & Storage',
+  description: 'Shop Sesoris sale items: discounted home organizers, storage solutions, kitchen racks and lifestyle essentials while current deals and stock last.',
   alternates: selfReferencingAlternates('/on-sale'),
   openGraph: {
-    title: 'Sale | Sesoris',
-    description: 'Shop Sesoris sale items. Great deals on quality home organizers, storage solutions, and accessories.',
+    url: '/on-sale',
+    type: 'website',
+    siteName: 'Sesoris',
+    title: 'Sale on Home Organizers & Storage | Sesoris',
+    description: 'Shop Sesoris sale items: discounted home organizers, storage solutions, kitchen racks and lifestyle essentials while current deals and stock last.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],
   },
 };

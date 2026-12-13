@@ -7,6 +7,8 @@ const baseMetadata: Metadata = {
   description: 'Shop pull-out cabinet organizers, pantry storage, stackable bins, makeup cases, and packing cubes at Sesoris. Ships from a US warehouse. Free shipping over $50.',
   alternates: selfReferencingAlternates('/shop'),
   openGraph: {
+    url: '/shop',
+    siteName: 'Sesoris',
     title: 'Sesoris Shop | Home Organizers, Kitchen & Lifestyle',
     description: 'Shop pull-out cabinet organizers, pantry storage, stackable bins, makeup cases, and packing cubes at Sesoris.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

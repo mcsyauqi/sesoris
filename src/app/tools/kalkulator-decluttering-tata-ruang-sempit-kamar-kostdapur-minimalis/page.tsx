@@ -19,6 +19,8 @@ export const metadata: Metadata = {
   description: TOOL_DESCRIPTION,
   alternates: { canonical: '/tools/kalkulator-decluttering-tata-ruang-sempit-kamar-kostdapur-minimalis' },
   openGraph: {
+    siteName: 'Sesoris',
+    images: [{ url: '/og-default.webp', width: 1200, height: 630, alt: 'Sesoris' }],
     title: 'Free Decluttering & Small Space Calculator | Sesoris',
     description: TOOL_DESCRIPTION,
     type: 'website',

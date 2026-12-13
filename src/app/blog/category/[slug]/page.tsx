@@ -42,6 +42,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: `Browse every ${category} article from Sesoris to keep your home more organized, functional, and comfortable every day.`,
     alternates: selfReferencingAlternates(`/blog/category/${slug}`),
     openGraph: {
+      url: `/blog/category/${slug}`,
+      type: 'website',
+      siteName: 'Sesoris',
       title: `${category} Articles | Sesoris`,
       description: `Read every ${category} guide from Sesoris on one easy-to-browse hub page.`,
       images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

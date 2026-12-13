@@ -124,8 +124,8 @@ export const roundupGuides: RoundupGuide[] = [
     slug: 'best-travel-organizer-pouches',
     query: 'best travel organizer pouch',
     eyebrow: 'Travel organizer roundup',
-    title: 'Best Travel Organizer Pouches: 7 Picks Compared by Size, Pockets, and Weight',
-    description: 'Seven travel organizer pouches compared on listed size, volume in liters, pocket count, and weight, with the TSA 3-1-1 liquids rule applied to the carry-on picks.',
+    title: 'Best Travel Organizer Pouches: 7 Picks Compared',
+    description: 'Seven travel organizer pouches compared on size, volume in liters, pocket count and weight, with the TSA 3-1-1 liquids rule applied to the carry-on.',
     answer: `For most carry-on trips, the best travel organizer pouch setup is a packing cube set for clothes plus one clear zip pouch for liquids. Our top pick is the 9-Piece Packing Cube Set (${price('packing-cubes-9-piece-set')}), whose three cubes add up to about ${cubeTotal.toFixed(1)} L of space. Keep liquids in a separate clear pouch because the TSA limits carry-on liquids to containers of 3.4 oz (100 ml) or less in one quart-sized bag. Add the 8-compartment Large Travel Makeup Bag for a full skincare kit, or the 12-pocket document organizer for passports and cards.`,
     keyNumbers: [
       `The three packing cubes measure about ${cubeLiters.map((value) => `${value.toFixed(1)} L`).join(', ')}, or ${cubeTotal.toFixed(1)} L combined, which works out to ${usd(priceOf('packing-cubes-9-piece-set') / cubeTotal)} per liter of cube space.`,
@@ -207,8 +207,8 @@ export const roundupGuides: RoundupGuide[] = [
     slug: 'best-kitchen-organizer-products',
     query: 'best kitchen organizer products',
     eyebrow: 'Kitchen organizer roundup',
-    title: 'Best Kitchen Organizer Products: 8 Picks Compared by Load Rating and Cabinet Fit',
-    description: 'Eight kitchen organizers compared by where they go, listed size, rated load, minimum cabinet opening, and installation, with prices read live from the Sesoris catalog.',
+    title: 'Best Kitchen Organizer Products: 8 Picks Compared',
+    description: 'Eight kitchen organizers compared by placement, listed size, rated load, minimum cabinet opening and installation, with live Sesoris catalog prices.',
     answer: `The best kitchen organizer product for most homes is a pull-out cabinet organizer, because it turns a deep base cabinet into a drawer you can see into. Our top pick is the 11.5 in. Pull-Out Cabinet Organizer (${price('pull-out-cabinet-organizer-11-5-inch')}, rated for ${loadLbs('pull-out-cabinet-organizer-11-5-inch')} lbs). Renters who cannot drill should choose the adhesive Slide-Out Cabinet Drawer (rated ${loadLbs('slide-out-cabinet-drawer-black')} lbs). For a narrow gap beside the stove, the 4.33 in. Pull-Out Spice Rack fits openings from 5.51 in. wide.`,
     keyNumbers: [
       `Pull-out cabinet organizers come in 4 widths (11.5, 14, 17, and 20 in.), all rated ${loadLbs('pull-out-cabinet-organizer-11-5-inch')} lbs. Prices run ${pullOutWidths.map(price).join(', ')} respectively.`,
@@ -295,8 +295,8 @@ export const roundupGuides: RoundupGuide[] = [
     slug: 'bathroom-organizers-for-small-spaces',
     query: 'bathroom organizer for small spaces',
     eyebrow: 'Small bathroom roundup',
-    title: 'Bathroom Organizers for Small Spaces: 7 Picks Ranked by Floor Space Used',
-    description: 'Seven bathroom organizers for small spaces compared by floor or counter space used, listed size, rated load, and installation, so you can add storage without losing floor.',
+    title: 'Bathroom Organizers for Small Spaces: 7 Top Picks',
+    description: 'Seven bathroom organizers for small spaces compared by floor or counter space used, size, rated load and installation, so the floor stays clear.',
     answer: `In a small bathroom, the best organizers use wall, corner, and cabinet space instead of floor. Our top pick is the stainless steel Corner Shower Caddy (${price('corner-shower-caddy-silver')}), which mounts with adhesive, uses no floor, and is rated 22 lbs. Five of the seven picks here use zero floor space. If you need a floor unit, the 4-Tier Corner Wire Shelf stacks four tiers on a ${cornerShelfFootprint.toFixed(1)} sq in. corner footprint.`,
     keyNumbers: [
       '5 of 7 picks use no floor space: two shower corner shelves, a toilet paper holder with shelf, a hanging wall organizer, and an organizer that sits inside the vanity cabinet.',
@@ -377,8 +377,8 @@ export const roundupGuides: RoundupGuide[] = [
     slug: 'desk-organizer-recommendations',
     query: 'desk organizer recommendations',
     eyebrow: 'Desk organizer roundup',
-    title: 'Desk Organizer Recommendations: 5 Picks Compared by Footprint and Price per Compartment',
-    description: 'Five desk organizers compared by desk footprint in square inches, compartment count, and price per compartment, plus a monitor riser that frees space under the screen.',
+    title: 'Desk Organizer Recommendations: 5 Picks Compared',
+    description: 'Five desk organizers compared by footprint in square inches, compartment count and price per compartment, plus a monitor riser that frees desk space.',
     answer: `For most desks, we recommend the 9-Compartment Mesh Desk Organizer (${price('mesh-desk-organizer-9-compartment-green')}): it fits 9 compartments, including a drawer, into about ${meshFootprint.toFixed(1)} sq in. of desk, at ${per('mesh-desk-organizer-9-compartment-green', 9)} per compartment. If your desk surface is already full, move supplies off it: a 4-piece drawer tray set organizes the drawer, a hanging wall organizer uses no desk at all, and a monitor riser frees the space under your screen.`,
     keyNumbers: [
       `Price per compartment: ${per('mesh-desk-organizer-9-compartment-green', 9)} for the 9-compartment mesh organizer, ${per('mesh-desk-drawer-organizer-4-piece-black', 4)} per tray for the 4-piece drawer set, ${per('round-acrylic-desk-organizer-4-compartment', 4)} for the round acrylic organizer, and ${per('hanging-wall-organizer-3-pocket-yellow', 3)} per pocket for the wall organizer.`,

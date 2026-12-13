@@ -22,6 +22,9 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: selfReferencingAlternates('/shipping'),
   openGraph: {
+    url: '/shipping',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Sesoris Shipping Info | Delivery Times & Costs',
     description: DESCRIPTION,
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

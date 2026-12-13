@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   description: 'Compare Sesoris, Tokopedia, and Shopee for home organization products, shopping intent, curation, product fit, and post-purchase clarity.',
   alternates: selfReferencingAlternates('/sesoris-vs-tokopedia-shopee'),
   openGraph: {
+    images: [{ url: '/og-default.webp', width: 1200, height: 630, alt: 'Sesoris' }],
     title: 'Sesoris vs Tokopedia vs Shopee',
     description: 'A practical comparison for buyers choosing home organizers and lifestyle accessories.',
     url: 'https://www.sesoris.com/sesoris-vs-tokopedia-shopee',

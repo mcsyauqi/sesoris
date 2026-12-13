@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   description: 'Press information for Sesoris: verifiable brand facts, logo download, and media contact for the Yogyakarta-founded home organizer store.',
   alternates: selfReferencingAlternates('/press'),
   openGraph: {
+    url: '/press',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Sesoris Press | Home Organization Brand Profile',
     description: 'Press information for Sesoris: verifiable brand facts, logo download, and media contact for the Yogyakarta-founded home organizer store.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

@@ -19,6 +19,8 @@ export const metadata: Metadata = {
   description: TOOL_DESCRIPTION,
   alternates: { canonical: '/tools/quiz-tipe-organisasi-rumahmu-rekomendasi-produk' },
   openGraph: {
+    siteName: 'Sesoris',
+    images: [{ url: '/og-default.webp', width: 1200, height: 630, alt: 'Sesoris' }],
     title: 'Home Organization Style Quiz + Product Picks | Sesoris',
     description: TOOL_DESCRIPTION,
     type: 'website',

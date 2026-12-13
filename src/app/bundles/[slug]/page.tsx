@@ -22,6 +22,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: bundle.description,
     alternates: selfReferencingAlternates(`/bundles/${bundle.slug}`),
     openGraph: {
+      url: `/bundles/${bundle.slug}`,
+      type: 'website',
+      siteName: 'Sesoris',
       title: `${bundle.name} | Sesoris Bundle Deal`,
       description: bundle.description,
       images: [{ url: bundle.image, width: 1200, height: 630 }],

@@ -10,11 +10,13 @@ export function waPageUrl(pathname: string | null | undefined): string {
 }
 
 /**
- * Builds a wa.me link whose prefilled text says which site and page the chat
+ * Builds a WhatsApp click-to-chat link whose prefilled text says which site and page the chat
  * came from, followed by the CTA's own intent.
  */
 export function buildWhatsAppUrl(pathname: string | null | undefined, intent: string, extra?: string): string {
   const lines = [`Hi Sesoris, I'm from ${WA_SITE_HOST}. Page: ${waPageUrl(pathname)}. ${intent}`.trim()];
   if (extra && extra.trim()) lines.push('', extra.trim());
-  return `https://wa.me/${SUPPORT_WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+  // Direct api.whatsapp.com URL (the exact target wa.me 302s to), so pages stop
+  // linking to a redirect (Ahrefs "Page has links to redirect", 2026-12-13).
+  return `https://api.whatsapp.com/send/?phone=${SUPPORT_WHATSAPP_NUMBER}&text=${encodeURIComponent(lines.join('\n'))}&type=phone_number&app_absent=0`;
 }

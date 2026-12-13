@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   description: 'Learn how returns, exchanges, and refunds work at Sesoris so shopping for home organizers stays safe and easy.',
   alternates: selfReferencingAlternates('/returns'),
   openGraph: {
+    url: '/returns',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Sesoris Returns | How to Exchange & Refund | Sesoris',
     description: 'Learn how returns, exchanges, and refunds work at Sesoris so shopping for home organizers stays safe and easy.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

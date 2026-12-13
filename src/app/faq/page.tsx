@@ -5,11 +5,14 @@ import { SHIPPING_TIME_ANSWER, SHIPPING_COUNTRY_ANSWER } from '@/lib/shipping';
 
 export const metadata: Metadata = {
   title: 'Sesoris FAQ | Shopping & Organizer Questions',
-  description: 'Find answers about products, shipping, payment, returns, and how to choose home organizers at Sesoris.',
+  description: 'Find answers about Sesoris products, shipping, payment, returns and how to choose the right home organizer or storage solution for your space.',
   alternates: selfReferencingAlternates('/faq'),
   openGraph: {
+    url: '/faq',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Sesoris FAQ | Shopping & Organizer Questions | Sesoris',
-    description: 'Find answers about products, shipping, payment, returns, and how to choose home organizers at Sesoris.',
+    description: 'Find answers about Sesoris products, shipping, payment, returns and how to choose the right home organizer or storage solution for your space.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],
   },
 };

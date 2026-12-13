@@ -41,6 +41,8 @@ export async function generateMetadata(
     alternates: selfReferencingAlternates(`/category/${slug}`),
     ...(hasQuery ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
+      url: `/category/${slug}`,
+      siteName: 'Sesoris',
       title,
       description,
       type: 'website',

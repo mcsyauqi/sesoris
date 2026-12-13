@@ -30,6 +30,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: selfReferencingAlternates('/what-is-sesoris'),
   openGraph: {
+    siteName: 'Sesoris',
     title: TITLE,
     description: DESCRIPTION,
     url: PAGE_URL,

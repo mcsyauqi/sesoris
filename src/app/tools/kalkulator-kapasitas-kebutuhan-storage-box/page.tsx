@@ -19,6 +19,8 @@ export const metadata: Metadata = {
   description: TOOL_DESCRIPTION,
   alternates: { canonical: '/tools/kalkulator-kapasitas-kebutuhan-storage-box' },
   openGraph: {
+    siteName: 'Sesoris',
+    images: [{ url: '/og-default.webp', width: 1200, height: 630, alt: 'Sesoris' }],
     title: 'Storage Box Calculator: How Many Do You Need? | Sesoris',
     description: TOOL_DESCRIPTION,
     type: 'website',

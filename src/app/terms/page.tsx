@@ -5,11 +5,14 @@ import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
 export const metadata: Metadata = {
   title: 'Sesoris Terms of Service | Safe Shopping',
-  description: 'Read the Sesoris terms of service for home organizer shopping, payment, shipping, returns, and website use.',
+  description: 'Read the Sesoris terms of service for home organizer shopping, payment, shipping and returns, so you know exactly how every order is handled.',
   alternates: selfReferencingAlternates('/terms'),
   openGraph: {
+    url: '/terms',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Sesoris Terms of Service | Safe Shopping | Sesoris',
-    description: 'Read the Sesoris terms of service for home organizer shopping, payment, shipping, returns, and website use.',
+    description: 'Read the Sesoris terms of service for home organizer shopping, payment, shipping and returns, so you know exactly how every order is handled.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],
   },
 };

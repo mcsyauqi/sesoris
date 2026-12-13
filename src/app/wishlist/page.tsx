@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   description: 'View and manage your saved items at Sesoris. Add products to cart or share your wishlist.',
   alternates: { canonical: '/wishlist' },
   openGraph: {
+    url: '/wishlist',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'My Wishlist | Sesoris',
     description: 'View and manage your saved items at Sesoris.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],

@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   description: 'Shop curated product bundles at Sesoris and save up to 18%. Kitchen Starter Kit, Home Office Bundle, Organizer Essential, and more.',
   alternates: selfReferencingAlternates('/bundles'),
   openGraph: {
+    url: '/bundles',
+    type: 'website',
+    siteName: 'Sesoris',
     title: 'Bundle Deals, Save Up to 18% | Sesoris',
     description: 'Shop curated product bundles and save up to 18% vs buying separately.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],
