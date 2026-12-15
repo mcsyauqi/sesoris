@@ -4023,5 +4023,18 @@
     "date": "2026-12-21",
     "status": "published",
     "note": "Created content/blog/picture-shelf-wall-ideas.json (dated 2026-12-21). Hand-written by Claude Code (stok-artikel-des-2026 slot fill, site #11). Images: Google Flow AI illustrations of general concepts."
+  },
+  {
+    "keyword": "living room hidden storage ideas",
+    "volume": 50,
+    "category": "living room storage ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 903,
+    "slug": "living-room-hidden-storage-ideas",
+    "date": "2026-12-22",
+    "status": "published",
+    "note": "Created content/blog/living-room-hidden-storage-ideas.json (dated 2026-12-22). Hand-written by Claude Code (cycle #117 /cek-daily-artikel runway fill, generator paused by API spend cap). Images: Gemini web and ChatGPT web AI illustrations of general concepts."
   }
 ]
