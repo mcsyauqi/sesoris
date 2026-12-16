@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useCallback } from 'react';
 import { X, Mail, Copy, Check } from 'lucide-react';
+import { usePathname } from 'next/navigation';
 import { trackGenerateLead } from '@/lib/analytics';
 
 const POPUP_SHOWN_KEY = 'sesoris_newsletter_popup_shown';
@@ -16,6 +17,10 @@ export function NewsletterPopup() {
   const [message, setMessage] = useState('');
   const [code, setCode] = useState('');
   const [copied, setCopied] = useState(false);
+
+  const pathname = usePathname();
+  // ponytail: never interrupt the purchase flow with a marketing modal.
+  const inPurchaseFlow = /^\/(cart|checkout)/.test(pathname ?? '');
 
   const showPopup = useCallback(() => {
     let lastShown: string | null = null;
@@ -109,7 +114,14 @@ export function NewsletterPopup() {
     }
   }
 
-  if (!isVisible) return null;
+  useEffect(() => {
+    if (!isVisible) return;
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && dismiss();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  });
+
+  if (!isVisible || inPurchaseFlow) return null;
 
   return (
     <>

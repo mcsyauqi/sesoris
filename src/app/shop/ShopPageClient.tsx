@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Home, ChevronRight, SlidersHorizontal, X } from 'lucide-react';
 import { ProductCard } from '@/components/product';
@@ -21,6 +21,20 @@ export default function ShopPageClient({ search = '' }: { search?: string }) {
   const [inStockOnly, setInStockOnly] = useState(false);
   const [onSaleOnly, setOnSaleOnly] = useState(false);
   const [filterOpen, setFilterOpen] = useState(false);
+  const closeFiltersRef = useRef<HTMLButtonElement>(null);
+  const openFiltersRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!filterOpen) return;
+    closeFiltersRef.current?.focus();
+    const opener = openFiltersRef.current;
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setFilterOpen(false);
+    window.addEventListener('keydown', onKey);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      opener?.focus();
+    };
+  }, [filterOpen]);
 
   const filteredProducts = products.filter((p) => {
     if (terms.length > 0) {
@@ -126,7 +140,7 @@ export default function ShopPageClient({ search = '' }: { search?: string }) {
           </div>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-            <button className="filter-btn" onClick={() => setFilterOpen(true)} aria-expanded={filterOpen} aria-controls="shop-filters">
+            <button ref={openFiltersRef} className="filter-btn" onClick={() => setFilterOpen(true)} aria-expanded={filterOpen} aria-controls="shop-filters">
               <SlidersHorizontal aria-hidden />
               Filter
             </button>
@@ -234,10 +248,10 @@ export default function ShopPageClient({ search = '' }: { search?: string }) {
         className={`mobile-menu-overlay ${filterOpen ? 'active' : ''}`}
         onClick={() => setFilterOpen(false)}
       />
-      <div id="shop-filters" className={`mobile-menu ${filterOpen ? 'active' : ''}`} role="dialog" aria-modal="true" aria-label="Filters">
+      <div id="shop-filters" className={`mobile-menu ${filterOpen ? 'active' : ''}`} inert={!filterOpen} role="dialog" aria-modal="true" aria-label="Filters">
         <div className="drawer-head">
           <div style={{ fontWeight: 650, fontSize: '17px' }}>Filter</div>
-          <button className="icon-btn" onClick={() => setFilterOpen(false)} aria-label="Close filters">
+          <button ref={closeFiltersRef} className="icon-btn" onClick={() => setFilterOpen(false)} aria-label="Close filters">
             <X />
           </button>
         </div>

@@ -2647,3 +2647,43 @@ a[aria-label="Home"] {
   outline: 2px solid var(--brand);
   outline-offset: 2px;
 }
+
+/* Cart: stack summary under items on phones (was a fixed 1fr 380px grid that pushed checkout off-screen). */
+.cart-layout {
+  display: grid;
+  gap: 48px;
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 960px) {
+  .cart-layout {
+    grid-template-columns: minmax(0, 1fr) 380px;
+  }
+}
+
+/* Focus ring on dark surfaces: --brand on --brand-deep is under 3:1. */
+.hero :focus-visible,
+footer :focus-visible,
+.announce :focus-visible {
+  outline-color: var(--brand-on-dark);
+}
+
+/* iOS zooms into inputs under 16px; many purchase-flow fields are inline 14-15px. */
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]),
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+/* Tap feedback on card and icon buttons. */
+:is(.pcard-add, .pcard-wish, .icon-btn):active {
+  transform: scale(0.96);
+}
+
+/* Image zoom only where hover exists, so it doesn't stick after a tap. */
+@media (hover: none) {
+  .pcard:hover .pcard-media img {
+    transform: none;
+  }
+}

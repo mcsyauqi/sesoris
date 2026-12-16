@@ -105,7 +105,7 @@ export default function CartPageClient() {
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
             <ChevronRight style={{ width: '14px', height: '14px', color: 'var(--ink-muted)' }} />
-            <span style={{ color: 'var(--ink)', fontWeight: 500 }}>Cart ({getItemCount()} items)</span>
+            <span style={{ color: 'var(--ink)', fontWeight: 500 }}>Cart ({getItemCount()} {getItemCount() === 1 ? 'item' : 'items'})</span>
           </div>
         </div>
       </div>
@@ -115,7 +115,7 @@ export default function CartPageClient() {
           Shopping Cart
         </h1>
 
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 380px', gap: '48px' }}>
+        <div className="cart-layout">
           {/* Cart Items */}
           <div>
             {items.map((item) => (
