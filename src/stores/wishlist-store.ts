@@ -37,6 +37,8 @@ export const useWishlistStore = create<WishlistState>()(
       getItemCount: () => get().items.length,
       clearWishlist: () => set({ items: [] }),
     }),
-    { name: 'sesoris-wishlist-v2' } // v2: dropped pre-2026-09-27 catalog
+    // v2: dropped pre-2026-09-27 catalog. skipHydration + rehydrate in CartHydration, same as the cart:
+    // reading localStorage during the first render made the header badge mismatch the server HTML (React #418).
+    { name: 'sesoris-wishlist-v2', skipHydration: true }
   )
 );

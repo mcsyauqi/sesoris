@@ -22,6 +22,8 @@ function StarInput({ value, onChange }: { value: number; onChange: (v: number) =
           onMouseEnter={() => setHovered(i)}
           onMouseLeave={() => setHovered(0)}
           onClick={() => onChange(i)}
+          aria-label={`${i} star${i > 1 ? 's' : ''}`}
+          aria-pressed={i <= value}
           style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '2px' }}
         >
           <Star

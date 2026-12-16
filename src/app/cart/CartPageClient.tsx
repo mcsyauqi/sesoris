@@ -121,15 +121,13 @@ export default function CartPageClient() {
             {items.map((item) => (
               <div
                 key={item.product.id}
+                className="cart-item"
                 style={{
-                  display: 'grid',
-                  gridTemplateColumns: '100px 1fr auto',
-                  gap: '20px',
                   padding: '24px 0',
                   borderBottom: '1px solid var(--line)',
                 }}
               >
-                <div style={{ width: '100px', height: '100px', borderRadius: '12px', overflow: 'hidden', position: 'relative', background: 'var(--surface-2)' }}>
+                <div className="cart-item-media" style={{ borderRadius: '12px', overflow: 'hidden', position: 'relative', background: 'var(--surface-2)' }}>
                   <Image src={item.product.images[0]?.url || '/placeholder.jpg'} alt={getProductImageAlt(item.product)} fill style={{ objectFit: 'cover' }} />
                 </div>
 
@@ -144,7 +142,7 @@ export default function CartPageClient() {
                     {formatPrice(item.product.price)}
                   </div>
 
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px 16px', flexWrap: 'wrap' }}>
                     <div style={{ display: 'flex', alignItems: 'center', border: '1px solid var(--line)', borderRadius: '8px' }}>
                       <button
                         onClick={() => updateQuantity(item.product.id, Math.max(1, item.quantity - 1))}

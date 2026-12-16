@@ -2687,3 +2687,24 @@ footer :focus-visible,
     transform: none;
   }
 }
+
+/* Cart line: image, details, line total. Smaller image and gap on phones so the total is not clipped. */
+.cart-item {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+  gap: 14px;
+}
+.cart-item-media {
+  width: 72px;
+  height: 72px;
+}
+@media (min-width: 640px) {
+  .cart-item {
+    grid-template-columns: 100px minmax(0, 1fr) auto;
+    gap: 20px;
+  }
+  .cart-item-media {
+    width: 100px;
+    height: 100px;
+  }
+}
