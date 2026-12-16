@@ -2708,3 +2708,9 @@ footer :focus-visible,
     height: 100px;
   }
 }
+
+/* Drawers: become visible immediately on open (visibility was transitioned, so focus() in the
+   open effect hit a still-hidden element). Closing keeps the 300ms delay so the slide-out shows. */
+.mobile-menu.active {
+  transition: transform 300ms var(--ease-out), visibility 0s;
+}
