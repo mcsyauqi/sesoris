@@ -284,6 +284,12 @@ const nextConfig: NextConfig = {
             value: 'max-age=63072000; includeSubDomains; preload',
           },
           {
+            // ponytail: structural CSP only (no script-src), so GA, PayPal and Next inline scripts keep working.
+            // Tighten to a nonce-based script-src when someone has time to test checkout end to end.
+            key: 'Content-Security-Policy',
+            value: "frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests",
+          },
+          {
             key: 'X-DNS-Prefetch-Control',
             value: 'on',
           },

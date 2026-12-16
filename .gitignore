@@ -49,3 +49,6 @@ client_secret.json
 .env*.local
 content/blog.bak/
 tmp/
+
+# E2E QA evidence (videos)
+qa/e2e/

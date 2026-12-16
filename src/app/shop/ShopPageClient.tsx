@@ -56,7 +56,7 @@ export default function ShopPageClient({ search = '' }: { search?: string }) {
     );
   };
 
-  const FilterContent = () => (
+  const FilterContent = ({ group }: { group: string }) => (
     <>
       <div className="filter-group" role="group" aria-label="Category">
         <div className="filter-title" aria-hidden>Category</div>
@@ -76,12 +76,12 @@ export default function ShopPageClient({ search = '' }: { search?: string }) {
       <div className="filter-group" role="group" aria-label="Price">
         <div className="filter-title" aria-hidden>Price</div>
         <label className="filter-option">
-          <input type="radio" name="price" checked={selectedPrice === null} onChange={() => setSelectedPrice(null)} />
+          <input type="radio" name={`price-${group}`} checked={selectedPrice === null} onChange={() => setSelectedPrice(null)} />
           Any price
         </label>
         {priceRanges.map((range, i) => (
           <label key={range.label} className="filter-option">
-            <input type="radio" name="price" checked={selectedPrice === i} onChange={() => setSelectedPrice(i)} />
+            <input type="radio" name={`price-${group}`} checked={selectedPrice === i} onChange={() => setSelectedPrice(i)} />
             {range.label}
           </label>
         ))}
@@ -142,7 +142,7 @@ export default function ShopPageClient({ search = '' }: { search?: string }) {
 
         <div className="shop-layout">
           <aside className="shop-sidebar" aria-label="Filters">
-            <FilterContent />
+            <FilterContent group="sidebar" />
           </aside>
 
           <div>
@@ -154,8 +154,8 @@ export default function ShopPageClient({ search = '' }: { search?: string }) {
               </div>
             ) : (
               <div style={{ padding: '48px 24px', textAlign: 'center', background: 'var(--surface-2)', borderRadius: 'var(--radius-lg)' }}>
-                <p style={{ fontWeight: 600, fontSize: '17px' }}>No products match these filters.</p>
-                <p style={{ color: 'var(--ink-muted)', marginTop: '6px' }}>Try another price range or category, or <Link href="/shop" className="text-link" style={{ fontSize: 'inherit' }}>see all products</Link>.</p>
+                <p style={{ fontWeight: 600, fontSize: '17px' }}>{terms.length > 0 ? `No products match "${search.trim()}".` : 'No products match these filters.'}</p>
+                <p style={{ color: 'var(--ink-muted)', marginTop: '6px' }}>{terms.length > 0 ? 'Try a shorter or different word, ' : 'Try another price range or category, '}or <Link href="/shop" className="text-link" style={{ fontSize: 'inherit' }}>see all products</Link>.</p>
               </div>
             )}
           </div>
@@ -242,7 +242,7 @@ export default function ShopPageClient({ search = '' }: { search?: string }) {
           </button>
         </div>
         <div style={{ padding: '20px' }}>
-          <FilterContent />
+          <FilterContent group="drawer" />
           <button className="btn btn-primary" style={{ width: '100%', marginTop: '28px' }} onClick={() => setFilterOpen(false)}>
             Show {filteredProducts.length} products
           </button>

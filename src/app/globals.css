@@ -2608,3 +2608,42 @@ summary:focus-visible {
     display: none;
   }
 }
+
+/* ==================== */
+/* E2E QA polish 2026-12-16 */
+/* ==================== */
+
+/* Pressed feedback on every button, ~120ms, skipped by the reduced-motion block above. */
+.btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+.btn {
+  transition-property: background-color, color, border-color, transform;
+}
+
+/* Breadcrumb home icon is 14px; give it a 44px hit area without moving the layout. */
+a[aria-label="Home"] {
+  padding: 15px;
+  margin: -15px;
+}
+
+/* Guest account page links */
+.account-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 64px;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  transition: border-color 160ms var(--ease-out), background-color 160ms var(--ease-out);
+}
+.account-link:hover {
+  border-color: var(--brand);
+  background: var(--brand-tint);
+}
+.account-link:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}

@@ -6,6 +6,7 @@ import { Home, ChevronRight, Mail, Lock, Eye, EyeOff, User } from 'lucide-react'
 
 export default function RegisterPageClient() {
   const [showPassword, setShowPassword] = useState(false);
+  const [notice, setNotice] = useState(false);
   const [formData, setFormData] = useState({
     firstName: '',
     lastName: '',
@@ -16,8 +17,8 @@ export default function RegisterPageClient() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle registration
-    alert('Registration functionality would be implemented here');
+    // ponytail: no account backend yet; tell the visitor instead of pretending. Wire a real auth call here when accounts launch.
+    setNotice(true);
   };
 
   return (
@@ -209,6 +210,13 @@ export default function RegisterPageClient() {
             <button type="submit" className="btn btn-primary" style={{ width: '100%', marginBottom: '20px' }}>
               Create Account
             </button>
+
+            {notice && (
+              <p role="status" style={{ marginBottom: '20px', padding: '12px 16px', borderRadius: '8px', background: 'var(--brand-tint)', color: 'var(--brand-ink)', fontSize: '14px', lineHeight: 1.5 }}>
+                Customer accounts aren&apos;t open yet, so nothing was saved. You don&apos;t need one to order:{' '}
+                checkout is guest checkout with PayPal or card. <Link href="/shop" style={{ color: 'var(--brand)', fontWeight: 600 }}>Continue shopping</Link>
+              </p>
+            )}
 
             <div style={{ textAlign: 'center', marginBottom: '24px' }}>
               <span style={{ color: 'var(--ink-muted)', fontSize: '14px' }}>

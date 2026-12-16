@@ -146,8 +146,10 @@ export default function ContactPageClient() {
             <form onSubmit={handleSubmit}>
               <div className="contact-form-row" style={{ display: 'grid', gap: '20px', marginBottom: '20px' }}>
                 <div>
-                  <label style={{ display: 'block', fontSize: '14px', fontWeight: 500, color: 'var(--ink)', marginBottom: '8px' }}>Full Name</label>
+                  <label style={{ display: 'block', fontSize: '14px', fontWeight: 500, color: 'var(--ink)', marginBottom: '8px' }} htmlFor="contact-name">Full Name</label>
                   <input
+                    id="contact-name"
+                    autoComplete="name"
                     type="text"
                     required
                     value={formData.name}
@@ -163,8 +165,10 @@ export default function ContactPageClient() {
                   />
                 </div>
                 <div>
-                  <label style={{ display: 'block', fontSize: '14px', fontWeight: 500, color: 'var(--ink)', marginBottom: '8px' }}>Email Address</label>
+                  <label style={{ display: 'block', fontSize: '14px', fontWeight: 500, color: 'var(--ink)', marginBottom: '8px' }} htmlFor="contact-email">Email Address</label>
                   <input
+                    id="contact-email"
+                    autoComplete="email"
                     type="email"
                     required
                     value={formData.email}
@@ -182,8 +186,9 @@ export default function ContactPageClient() {
               </div>
 
               <div style={{ marginBottom: '20px' }}>
-                <label style={{ display: 'block', fontSize: '14px', fontWeight: 500, color: 'var(--ink)', marginBottom: '8px' }}>Subject</label>
+                <label style={{ display: 'block', fontSize: '14px', fontWeight: 500, color: 'var(--ink)', marginBottom: '8px' }} htmlFor="contact-subject">Subject</label>
                 <select
+                  id="contact-subject"
                   value={formData.subject}
                   onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                   style={{
@@ -204,8 +209,9 @@ export default function ContactPageClient() {
               </div>
 
               <div style={{ marginBottom: '24px' }}>
-                <label style={{ display: 'block', fontSize: '14px', fontWeight: 500, color: 'var(--ink)', marginBottom: '8px' }}>Message</label>
+                <label style={{ display: 'block', fontSize: '14px', fontWeight: 500, color: 'var(--ink)', marginBottom: '8px' }} htmlFor="contact-message">Message</label>
                 <textarea
+                  id="contact-message"
                   required
                   rows={5}
                   value={formData.message}
@@ -237,12 +243,12 @@ export default function ContactPageClient() {
                 {' '}or email <a href="mailto:admin@sesoris.com" style={{ color: 'var(--brand)', fontWeight: 500 }}>admin@sesoris.com</a>.
               </p>
               {status === 'sent' && (
-                <p style={{ marginTop: '16px', padding: '12px 16px', borderRadius: '8px', background: 'var(--brand-tint)', color: 'var(--brand)', fontSize: '14px' }}>
+                <p role="status" style={{ marginTop: '16px', padding: '12px 16px', borderRadius: '8px', background: 'var(--brand-tint)', color: 'var(--brand)', fontSize: '14px' }}>
                   Your message has been sent. We will get back to you within 1-2 business days.
                 </p>
               )}
               {status === 'fallback' && (
-                <p style={{ marginTop: '16px', padding: '12px 16px', borderRadius: '8px', background: '#FFF3E0', color: '#8A4B08', fontSize: '14px' }}>
+                <p role="alert" style={{ marginTop: '16px', padding: '12px 16px', borderRadius: '8px', background: '#FFF3E0', color: '#8A4B08', fontSize: '14px' }}>
                   Email is temporarily unavailable. <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--brand)', fontWeight: 600 }}>Continue via WhatsApp</a> so your message is not lost.
                 </p>
               )}

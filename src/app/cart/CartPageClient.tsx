@@ -183,7 +183,10 @@ export default function CartPageClient() {
 
                     <button
                       onClick={() => removeItem(item.product.id)}
+                      aria-label={`Remove ${item.product.name} from cart`}
                       style={{
+                        minHeight: '44px',
+                        padding: '0 4px',
                         display: 'flex',
                         alignItems: 'center',
                         gap: '6px',

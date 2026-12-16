@@ -59,6 +59,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
   const [helpfulVotes, setHelpfulVotes] = useState<Record<string, boolean>>({});
   const [form, setForm] = useState({ name: '', email: '', title: '', content: '', rating: 0 });
   const [formError, setFormError] = useState('');
+  const [sending, setSending] = useState(false);
 
   const totalReviews = reviews.length;
   const avgRating = totalReviews > 0
@@ -70,14 +71,34 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
     count: reviews.filter((r) => r.rating === s).length,
   }));
 
-  function handleSubmit(e: React.FormEvent) {
+  // ponytail: no review database yet, so reviews go to the store inbox through /api/contact for manual moderation.
+  async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (form.rating === 0) { setFormError('Please select a star rating.'); return; }
     if (!form.name.trim()) { setFormError('Please enter your name.'); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) { setFormError('Please enter your email so we can verify your purchase.'); return; }
     if (form.content.trim().length < 20) { setFormError('Review must be at least 20 characters.'); return; }
     setFormError('');
-    setSubmitted(true);
-    setShowForm(false);
+    setSending(true);
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          subject: 'feedback',
+          message: `Product review: ${productName} (${productId})\nRating: ${form.rating}/5\nTitle: ${form.title}\n\n${form.content}`,
+        }),
+      });
+      if (!res.ok) throw new Error('send failed');
+      setSubmitted(true);
+      setShowForm(false);
+    } catch {
+      setFormError('Your review could not be sent right now. Please try again in a moment.');
+    } finally {
+      setSending(false);
+    }
   }
 
   function toggleHelpful(reviewId: string) {
@@ -171,7 +192,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
           <div>
             <strong>Thank you for your review!</strong>
             <p style={{ margin: '2px 0 0', fontSize: '13px', opacity: 0.8 }}>
-              Your review is being verified and will appear shortly.
+              We received your review. It will appear here after we check it against your order.
             </p>
           </div>
         </div>
@@ -309,10 +330,12 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
               </div>
               <div>
                 <label style={{ display: 'block', fontWeight: 600, marginBottom: '6px', color: 'var(--ink)', fontSize: '14px' }}>
-                  Email (private)
+                  Email (private, required)
                 </label>
                 <input
                   type="email"
+                  required
+                  autoComplete="email"
                   placeholder="yourname@email.com"
                   value={form.email}
                   onChange={(e) => setForm((f) => ({ ...f, email: e.target.value }))}
@@ -330,11 +353,12 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
             </div>
 
             {formError && (
-              <p style={{ color: 'var(--danger)', fontSize: '13px', marginBottom: '12px' }}>{formError}</p>
+              <p role="alert" style={{ color: 'var(--danger)', fontSize: '13px', marginBottom: '12px' }}>{formError}</p>
             )}
 
             <button
               type="submit"
+              disabled={sending}
               style={{
                 padding: '12px 28px',
                 background: 'var(--brand)',
@@ -343,10 +367,11 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
                 borderRadius: '8px',
                 fontSize: '15px',
                 fontWeight: 600,
-                cursor: 'pointer',
+                cursor: sending ? 'wait' : 'pointer',
+                opacity: sending ? 0.7 : 1,
               }}
             >
-              Submit Review
+              {sending ? 'Sending...' : 'Submit Review'}
             </button>
           </form>
         </div>
