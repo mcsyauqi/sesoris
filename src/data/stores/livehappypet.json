@@ -488,5 +488,33 @@
   "price": 124.99,
   "vid": "2083101464096534530",
   "inStock": true
+ },
+ {
+  "sku": "jumbo-elevated-dog-bed-cot-60-inch-gray:2121513858745819137",
+  "name": "Jumbo Elevated Dog Bed Cot, 60 x 37 in, Light Gray",
+  "price": 58.99,
+  "vid": "2121513858745819137",
+  "inStock": true
+ },
+ {
+  "sku": "pet-stairs-5-step-foam-dog-steps-23-inch-gray:2118751120999366658",
+  "name": "Pet Stairs, 5-Step Foam Dog Steps, 23.5 in, Gray",
+  "price": 57.99,
+  "vid": "2118751120999366658",
+  "inStock": true
+ },
+ {
+  "sku": "adjustable-wooden-dog-ramp-for-bed-39-inch:2120442742020059138",
+  "name": "Adjustable Wooden Dog Ramp for Bed and Couch, 39 in",
+  "price": 54.99,
+  "vid": "2120442742020059138",
+  "inStock": true
+ },
+ {
+  "sku": "rolling-dog-backpack-carrier-with-wheels-blue:2117616325036019714",
+  "name": "Dog Backpack Carrier with Wheels, Blue, Pets up to 9 lb",
+  "price": 79.99,
+  "vid": "2117616325036019714",
+  "inStock": true
  }
 ]
