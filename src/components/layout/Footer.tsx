@@ -7,10 +7,11 @@ import { WhatsAppLink } from '@/components/common/WhatsAppLink';
 const footerLinks = {
   shop: [
     { name: 'All Products', href: '/shop' },
-    { name: 'Kitchen & Dining', href: '/category/kitchen-dining' },
-    { name: 'Home & Decor', href: '/category/home-living' },
-    { name: 'Bags & Pouches', href: '/category/bags-pouches' },
-    { name: 'Travel & Outdoor', href: '/category/outdoor-travel' },
+    { name: 'Kitchen & Pantry', href: '/category/kitchen-dining' },
+    { name: 'Closet & Wardrobe', href: '/category/closet-storage' },
+    { name: 'Shoe Storage', href: '/category/shoe-storage' },
+    { name: 'Bathroom Storage', href: '/category/bathroom-storage' },
+    { name: 'Shelves & Furniture', href: '/category/home-living' },
     { name: 'New Arrivals', href: '/new-arrivals' },
     { name: 'Best Sellers', href: '/best-sellers' },
     { name: 'On Sale', href: '/on-sale' },

@@ -852,5 +852,75 @@
   "price": 33.99,
   "vid": "2058805316257767427",
   "inStock": true
+ },
+ {
+  "sku": "tall-cat-tree-80-inch-2-condos-2-hammocks:2003461549083701250",
+  "name": "Tall Cat Tree, 80 in. with 2 Condos and 2 Hammocks, Gray",
+  "price": 108.99,
+  "vid": "2003461549083701250",
+  "inStock": true
+ },
+ {
+  "sku": "woven-cat-tree-40-inch-cattail-condo-basket-bed:2003460646755934209",
+  "name": "Woven Cat Tree, 39.5 in. with Cattail Condo and Basket Bed",
+  "price": 119.99,
+  "vid": "2003460646755934209",
+  "inStock": true
+ },
+ {
+  "sku": "modern-wood-cat-tree-67-inch-condo-acrylic-capsule:2087732674303389697",
+  "name": "Modern Wood Cat Tree, 66.9 in. with Condo and Clear Capsule",
+  "price": 194.99,
+  "vid": "2087732674303389697",
+  "inStock": true
+ },
+ {
+  "sku": "litter-box-furniture-47-inch-double-fluted-cabinet:2001239697436618754",
+  "name": "Litter Box Furniture, 47.2 in. Double Fluted Cabinet",
+  "price": 159.99,
+  "vid": "2001239697436618754",
+  "inStock": true
+ },
+ {
+  "sku": "elevated-dog-bathtub-foldable-small-pets-28l:2054385368750542849",
+  "name": "Elevated Dog Bathtub, Foldable 28 L Tub for Small Pets, Gray",
+  "price": 69.99,
+  "vid": "2054385368750542849",
+  "inStock": true
+ },
+ {
+  "sku": "dog-crate-furniture-46-inch-xl-double-door:2094610800763920386",
+  "name": "Dog Crate Furniture, 46 in XL Double Door, Greige",
+  "price": 205.99,
+  "vid": "2094610800763920386",
+  "inStock": true
+ },
+ {
+  "sku": "dog-crate-furniture-37-inch-sliding-barn-door:2132391246596653058",
+  "name": "Dog Crate Furniture, 37 in Sliding Barn Door with Flip Top",
+  "price": 194.99,
+  "vid": "2132391246596653058",
+  "inStock": true
+ },
+ {
+  "sku": "extra-large-dog-crate-64-inch-heavy-duty-steel:2084850974333841409",
+  "name": "Extra Large Dog Crate, 64 in Heavy Duty Steel on Wheels",
+  "price": 260.99,
+  "vid": "2084850974333841409",
+  "inStock": true
+ },
+ {
+  "sku": "dog-crate-furniture-38-inch-double-door-greige:2094610763940818945",
+  "name": "Dog Crate Furniture, 38 in Double Door End Table, Greige",
+  "price": 171.99,
+  "vid": "2094610763940818945",
+  "inStock": true
+ },
+ {
+  "sku": "dog-playpen-12-panel-40-inch-heavy-duty-metal:2132391225495109634",
+  "name": "Dog Playpen, 12 Panel 39.4 in Tall Heavy Duty Metal with Door",
+  "price": 182.99,
+  "vid": "2132391225495109634",
+  "inStock": true
  }
 ]
