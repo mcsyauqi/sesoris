@@ -35,6 +35,462 @@ export interface ProductGuide {
  *    published shipping and returns policy, not from an outside claim.
  */
 export const productGuides: Record<string, ProductGuide> = {
+  "bathroom-organizer-slim-cabinet-31-5-inch-white": {
+    "overview": "This is a slim white bathroom organizer cabinet, 7.9 x 7.1 x 31.5 in., with an open top compartment and a door cabinet holding 2 adjustable shelves.",
+    "bestFor": "Small bathrooms with a narrow gap next to the toilet, sink or tub. It suits toiletries, cotton pads and spare toilet paper. It is not sized for bath towels or large bottles of cleaning supplies.",
+    "howToUse": "Assemble it, set the two inner shelves to the heights you need, then fix the anti-tip kit to the wall. Keep each shelf under 5 lb. A common mistake is loading it before anchoring; a tall, narrow cabinet tips more easily than a wide one.",
+    "care": "Wipe with a dry or slightly damp cloth. Dry splashes right away and do not stand it in a puddle or directly against a shower, since MDF swells if it stays wet.",
+    "compare": {
+      "heading": "Slim cabinet vs over-the-toilet rack",
+      "text": "A slim cabinet uses floor space beside the toilet and hides items behind a door. An over-the-toilet rack uses the wall space above the tank and keeps everything open. Pick the slim cabinet if you want closed storage and have a 7 to 8 in. gap."
+    },
+    "faqs": [
+      {
+        "question": "How narrow is this cabinet?",
+        "answer": "It is 7.1 in. wide and 7.9 in. deep, and 31.5 in. tall."
+      },
+      {
+        "question": "Are the shelves adjustable?",
+        "answer": "Yes. The two shelves behind the door can be moved up or down. Each holds up to 5 lb."
+      },
+      {
+        "question": "Does it come with wall anchoring hardware?",
+        "answer": "Yes. An anti-tip kit is included in the package."
+      }
+    ]
+  },
+  "bathroom-wall-cabinet-towel-rack-2-doors-white": {
+    "overview": "This is a white wall cabinet that combines a towel rack bar, an open shelf and a two-door cupboard. It measures 19.09 x 5.71 x 25.2 in. and mounts above a toilet or sink.",
+    "bestFor": "Small bathrooms and powder rooms that need a hand towel bar and a little hidden storage in one spot. It is not made for bath sheets or heavy bulk supplies, since the shelves are rated for about 3 to 4 kg.",
+    "howToUse": "Mark the mounting height so the towel bar sits at hand level, then screw it into studs or anchors. Hang the doors last and check they close flush. A common mistake is mounting it so low over a toilet tank that the lid cannot lift.",
+    "care": "Wipe with a lightly damp cloth and dry it. Do not hang soaking wet towels on the bar or leave wet items on the shelf, as moisture swells MDF edges. Run the bathroom fan after showers.",
+    "compare": {
+      "heading": "Wall cabinet with towel bar vs a separate towel rack",
+      "text": "A cabinet with a built-in bar adds hidden storage and a shelf in the same wall space a plain towel rack would use. A separate metal towel rack holds more and handles wet towels better, but gives you no place to store toiletries."
+    },
+    "faqs": [
+      {
+        "question": "What are the cabinet dimensions?",
+        "answer": "It is 19.09 x 5.71 x 25.2 in. (48.5 x 14.5 x 64 cm)."
+      },
+      {
+        "question": "How much space is behind the doors?",
+        "answer": "About 17.32 x 4.33 x 15.35 in. (44 x 11 x 39 cm)."
+      },
+      {
+        "question": "Are mounting screws included?",
+        "answer": "Yes. A screw fitting bag comes with the cabinet."
+      }
+    ]
+  },
+  "tool-organizer-wall-rack-66-inch-10-hooks": {
+    "overview": "This is a wall-mounted tool organizer made of four 16.5 in. steel rails and 10 sliding hooks. Together the rails cover 66 in. of wall and hold long-handled yard tools, cords and hoses.",
+    "bestFor": "Garages and sheds where rakes, shovels, brooms and hoses lean against the wall or fall over. It is not designed for small hand tools such as screwdrivers or bits; a drawer cabinet or pegboard suits those better.",
+    "howToUse": "Mark a level line, screw each rail into studs or masonry anchors, then snap the hooks onto the rails where you need them. A common mistake is fixing rails into drywall alone, which can pull out once heavy tools are hung.",
+    "care": "Wipe the rails and hooks with a damp cloth and dry them, especially after hanging wet garden tools. Recheck the screws every few months.",
+    "compare": {
+      "heading": "Rail-and-hook tool rack vs a freestanding garden tool tower",
+      "text": "A wall rail keeps the floor clear and lets you space hooks to fit each tool. A freestanding tower needs no drilling and can be moved, but it takes up floor space and tools are packed tightly together."
+    },
+    "faqs": [
+      {
+        "question": "How long is the rack?",
+        "answer": "It has four rails of 16.5 in. each, 66 in. in total when mounted end to end."
+      },
+      {
+        "question": "How many hooks are included?",
+        "answer": "Ten hooks in three different shapes are included."
+      },
+      {
+        "question": "Can the hooks be moved?",
+        "answer": "Yes. The hooks slide along the rails and snap in with one hand."
+      }
+    ]
+  },
+  "toy-storage-kids-bookshelf-3-tier-sling-white": {
+    "overview": "This is a white kids bookshelf that doubles as toy storage, with 3 open tiers on one side and a fabric sling book rack on the other. It is 33.46 in. wide and 29.72 in. tall.",
+    "bestFor": "Toddler rooms, playrooms and nurseries where children should be able to reach and put away their own books and toys. It is not built for adult-size books in bulk or heavy toy chests, and it needs to be anchored to a wall.",
+    "howToUse": "Assemble the frame, attach the slings, then fit the anti-tip kit into a stud or anchor before loading. Put heavier toys on the bottom tier and picture books in the sling. A common mistake is skipping the wall anchor because the shelf is low; kids climb, so anchor it anyway.",
+    "care": "Wipe the frame with a damp cloth. Spot clean the fabric slings with mild soap and air dry. Overloading the slings with hardcover books stretches the fabric over time.",
+    "compare": {
+      "heading": "Sling bookshelf vs a toy bin organizer",
+      "text": "A sling bookshelf shows book covers, which helps young kids choose books on their own, and adds open tiers for toys. A bin organizer holds more small toys out of sight, but books end up stacked in bins where kids cannot see them."
+    },
+    "faqs": [
+      {
+        "question": "How big is the bookshelf?",
+        "answer": "It measures 33.46 x 11.81 x 29.72 in. (85 x 30 x 75.5 cm)."
+      },
+      {
+        "question": "Does it come with an anti-tip kit?",
+        "answer": "Yes. An anti-tip kit is included to fix the shelf to the wall."
+      },
+      {
+        "question": "What is the sling for?",
+        "answer": "The deep fabric sling holds large picture books and magazines face out so kids can see the covers."
+      }
+    ]
+  },
+  "kids-closet-organizer-costume-rack-with-mirror-pink": {
+    "overview": "This is a kids closet organizer in the form of an open dress-up rack. It combines a low hanging rod, a side mirror, a top shelf and three fabric drawers in a 42 in. tall pink cabinet.",
+    "bestFor": "It suits young children who are starting to choose and put away their own clothes, and playrooms full of costumes. It is not meant for adult-length coats, and older kids may outgrow the 42 in. height.",
+    "howToUse": "Assemble it near its final spot, set it on a level floor against a wall, then load the rod. A common mistake is letting kids climb the shelf or hang on the rod; it is storage, not a play structure, so supervise young children.",
+    "care": "Dust the MDF and wipe sticky spots with a damp cloth, then dry. Water and crayon cleaners soften MDF edges, so avoid soaking the panels.",
+    "compare": {
+      "heading": "Open costume rack vs a closed kids wardrobe",
+      "text": "A closed wardrobe hides mess but kids often cannot see or reach what is inside. An open rack at child height keeps outfits visible, which helps kids dress themselves and tidy up on their own."
+    },
+    "faqs": [
+      {
+        "question": "How tall is the costume rack?",
+        "answer": "It is 42.1 in. tall, 23.6 in. wide and 11.8 in. deep (107 x 60 x 30 cm)."
+      },
+      {
+        "question": "Does it come with the drawers?",
+        "answer": "Yes. The three fabric drawers that sit in the base are included."
+      },
+      {
+        "question": "Is assembly required?",
+        "answer": "Yes. Hardware is included; follow the assembly instructions."
+      }
+    ]
+  },
+  "shoe-storage-bench-lift-top-cushion-31-inch-walnut": {
+    "overview": "This is an entryway shoe storage bench with a lift-top seat. It combines a cushioned place to sit, a hidden compartment and open shoe shelves in a 31.5 in. wide frame.",
+    "bestFor": "It suits entryways and mudrooms where you want to sit down to put shoes on and hide small clutter. It is not built for large shoe collections beyond about 8 pairs, or for very wet climates where boots drip on the shelves.",
+    "howToUse": "Assemble it where it will live, then set the bottom shelf height for your tallest shoes before loading. A common mistake is storing heavy items in the lift-top and then letting the lid drop; lower it gently to protect the hinges.",
+    "care": "Wipe the cushion and frame with a damp cloth, then dry. Engineered wood swells if water pools on it, so put a tray under wet boots.",
+    "compare": {
+      "heading": "Lift-top shoe bench vs an open shoe bench",
+      "text": "An open bench is lighter and lets shoes air out on every level. A lift-top bench hides gloves, keys and seasonal items under the seat, which keeps a small entryway looking tidier."
+    },
+    "faqs": [
+      {
+        "question": "How many pairs of shoes fit?",
+        "answer": "The open rack holds about 6 to 8 pairs, with extra room inside the lift-top compartment."
+      },
+      {
+        "question": "How big is the bench?",
+        "answer": "It is 31.5 in. long, 13.4 in. deep and 18.9 in. tall (80 x 34 x 48 cm)."
+      },
+      {
+        "question": "How much weight can it hold?",
+        "answer": "It supports up to 300 lb."
+      }
+    ]
+  },
+  "shoe-rack-bench-rubberwood-3-tier-24-inch-natural": {
+    "overview": "This is a small rubberwood shoe rack bench with a solid seat and two slatted shoe shelves. At 24 in. wide it fits beside a door or inside a closet where a full bench will not.",
+    "bestFor": "It suits small entryways and apartments that want a place to sit plus storage for 4 to 6 pairs. It is not for boots, since the shelf gap is about 5.5 in., or for households with a large shoe collection.",
+    "howToUse": "Assemble it on a flat floor and tighten every joint before sitting on it. A common mistake is stacking shoes two-high on a shelf, which pushes past the 22 lb shelf limit and scuffs shoes on the slats.",
+    "care": "Dust with a dry cloth and wipe spills right away. Rubberwood and MDF both dislike standing water, so dry off wet or snowy shoes before shelving them.",
+    "compare": {
+      "heading": "Wood shoe rack bench vs a metal shoe rack",
+      "text": "A metal rack holds more pairs per dollar and shrugs off water, but you cannot sit on it. A rubberwood bench holds fewer shoes yet gives you a sturdy seat and a warmer look for a visible entryway."
+    },
+    "faqs": [
+      {
+        "question": "How much weight can the seat hold?",
+        "answer": "The top is rated for up to 485 lb, and each shoe shelf for 22 lb."
+      },
+      {
+        "question": "What are the dimensions?",
+        "answer": "It is 24 in. wide, 12 in. deep and 17 in. tall. Each shelf measures 19 x 7 in. with 5.5 in. of height."
+      },
+      {
+        "question": "Does it need assembly?",
+        "answer": "Yes, assembly is required. The net weight is 11 lb."
+      }
+    ]
+  },
+  "kids-closet-organizer-cube-wardrobe-12-cubes-blue": {
+    "overview": "This is a snap-together cube wardrobe for a child's room. Twelve 15 in. cubes form shelves and two hanging sections, closed by doors printed with animals.",
+    "bestFor": "It suits nurseries and kids' rooms that need cheap, light clothes storage that can be reshaped as the child grows. It is not a heavy-duty wardrobe for adult coats or a piece of furniture to climb on.",
+    "howToUse": "Lay out the panels by type, then build row by row with the connectors and tap them home with the hammer. A common mistake is skipping the anti-tip strap; a tall, light cube unit should always be fixed to the wall.",
+    "care": "Wipe panels with a damp cloth. Too much weight on one hanging rod bows the panels, so spread heavier clothing across both sections.",
+    "compare": {
+      "heading": "Cube wardrobe vs a wooden kids dresser",
+      "text": "A wooden dresser is heavier and lasts longer but cannot change shape. A cube wardrobe costs less, adds hanging space, and can be rebuilt into a bookshelf or toy shelf later."
+    },
+    "faqs": [
+      {
+        "question": "How big is it when assembled?",
+        "answer": "In the standard layout it is about 41.3 x 13.8 x 55.1 in., and each cube is 15 x 15 in."
+      },
+      {
+        "question": "Does it come with hanging rods?",
+        "answer": "Yes, two hanging poles are included."
+      },
+      {
+        "question": "Is assembly hard?",
+        "answer": "The panels snap together with the included connectors and rubber hammer; no drill is needed except for the anti-tip strap."
+      }
+    ]
+  },
+  "rotating-jewelry-organizer-box-7-drawers-white": {
+    "overview": "This is a 13 in. tall vertical jewelry organizer with seven drawers on a rotating base. It holds a larger collection than a five-drawer box while keeping the same small dresser footprint idea.",
+    "bestFor": "It suits people with lots of rings and studs plus a few long necklaces, who want everything visible on a vanity. It is not the pick for travel or for a drawer, since it is 13 in. tall.",
+    "howToUse": "Place it on a stable, level surface. Load necklaces, then rings and earrings, then drawers. A common mistake is stuffing bulky watches into ring rolls, which stretches the lining; use a drawer for those.",
+    "care": "Dust the outside dry and lint-roll the flocked lining. Damp air and direct sun warp MDF and fade the lining, so keep it away from showers and windows.",
+    "compare": {
+      "heading": "7-drawer vs 5-drawer rotating jewelry box",
+      "text": "The 5-drawer box is smaller and lighter for a modest collection. The 7-drawer box is wider and taller, with more drawer space for brooches, watches and hair pieces."
+    },
+    "faqs": [
+      {
+        "question": "How big is the 7-drawer jewelry box?",
+        "answer": "It measures 10.6 x 6.7 x 13 in. (27 x 17 x 33 cm) and weighs 7.5 lb."
+      },
+      {
+        "question": "Does it rotate?",
+        "answer": "Yes, it sits on a 360 degree rotating base."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "MDF with a flocked fabric lining, a mirror and ABS plastic parts."
+      }
+    ]
+  },
+  "shoe-rack-bench-16-cubby-cushion-55-inch-white": {
+    "overview": "This is a long cubby-style shoe rack bench: 16 separate compartments under a padded seat, 55 in. wide. It keeps a family's everyday shoes sorted and gives you a place to sit by the door.",
+    "bestFor": "It suits families and entryways with a free wall of at least 56 in. and lots of low-profile shoes. It is not ideal for boots or high-tops taller than about 5 in., which will not stand in a cubby.",
+    "howToUse": "Assemble on the floor in front of its final spot and check it sits level on the pads. A common mistake is forcing two pairs into one cubby, which scuffs shoes and bows the thin dividers.",
+    "care": "Wipe the boards with a barely damp cloth and dry them; particle board swells if water pools. Brush or vacuum the linen cushion, and let snowy shoes dry on a mat first.",
+    "compare": {
+      "heading": "Cubby shoe bench vs a slatted shoe rack bench",
+      "text": "A slatted bench lets shoes air out and fits mixed heights. A cubby bench gives each pair a fixed spot, which keeps a busy entryway tidier and makes it obvious whose shoes are where."
+    },
+    "faqs": [
+      {
+        "question": "How big is each cubby?",
+        "answer": "Each of the 16 cubbies is 10.6 x 9.25 x 5.1 in. (26.9 x 23.5 x 13 cm)."
+      },
+      {
+        "question": "How much weight can the bench hold?",
+        "answer": "It supports up to 440 lb."
+      },
+      {
+        "question": "Does the cushion stay in place?",
+        "answer": "Yes, it attaches with hook-and-loop strips to keep it from sliding."
+      }
+    ]
+  },
+  "laundry-basket-cart-wire-4-5-bushel-wheels-chrome": {
+    "overview": "This is a commercial-style wire laundry basket cart with a 4.5 bushel basket on four locking casters. It carries a full family load or several machine loads at once.",
+    "bestFor": "It suits large households, apartment laundry rooms, rental properties and small businesses that move a lot of laundry. It is too big for a tight closet or a small bathroom.",
+    "howToUse": "Bolt the basket to the base, then roll it next to the machine and lock two casters while loading. People often overfill it with wet laundry; heavy wet loads are easier to push when the basket is half to two-thirds full.",
+    "care": "Dry the chrome after it gets splashed so water spots do not form. Clean hair and lint from the caster axles to keep them rolling smoothly.",
+    "compare": {
+      "heading": "Wire laundry cart vs a rolling fabric hamper",
+      "text": "A fabric hamper is quiet and hides laundry but sags with wet loads. A wire cart holds heavy wet laundry without sagging and lets damp clothes air out on the way to the dryer."
+    },
+    "faqs": [
+      {
+        "question": "How big is the basket?",
+        "answer": "The basket holds 4.5 bushels. The supplier lists the cart at 35 x 15.7 x 22 in."
+      },
+      {
+        "question": "Do the wheels lock?",
+        "answer": "Yes. The 5 in. swivel casters have brakes."
+      },
+      {
+        "question": "Does it need assembly?",
+        "answer": "Yes. You fix the basket to the base with the included screws."
+      }
+    ]
+  },
+  "lazy-susan-blind-corner-kidney-2-tier-chrome-28-inch": {
+    "overview": "This is a 2-tier kidney-shaped lazy susan for a corner base cabinet, 28 inches across, in chrome-plated steel. Both shelves spin 360 degrees and hold 50 lb in total.",
+    "bestFor": "L-shaped corner base cabinets with a bi-fold or corner door where items get lost at the back. It is not for blind corner cabinets with a single straight door, or cabinets narrower than 28 inches inside.",
+    "howToUse": "Measure the inside width, depth and height of the cabinet and the door opening first. Fit the pole, set the shelf heights for your tallest pots, and test a full spin before loading. A common mistake is loading one side heavily, which makes the shelf wobble and turn unevenly.",
+    "care": "Wipe the wire with a damp cloth and dry it. Water left on the chrome, overloading past 25.3 lb per tier and dragging pots across the wire shorten its life.",
+    "compare": {
+      "heading": "Kidney lazy susan vs full-round lazy susan",
+      "text": "A kidney shape has a notch that matches a corner door, so it fits L-shaped corner cabinets with attached doors. A full-round lazy susan uses a little more space but needs a cabinet where nothing blocks a complete circle."
+    },
+    "faqs": [
+      {
+        "question": "What size is it?",
+        "answer": "Each of the two shelves is 28 inches (71 cm) across."
+      },
+      {
+        "question": "How much weight does it hold?",
+        "answer": "Up to 25.3 lb (11.5 kg) per tier and 50 lb (23 kg) in total."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "Carbon steel with chrome plating."
+      }
+    ]
+  },
+  "pot-lid-organizer-2-tier-pull-out-pan-rack-12-inch": {
+    "overview": "This is a 2-tier pull out pot lid and pan organizer for a base cabinet. Lids stand in the top tray, pans sit between dividers below, and both tiers slide out on ball-bearing rails.",
+    "bestFor": "Cooks with a stack of frying pans and loose lids in a lower cabinet that is at least 13.2 inches wide inside. It is not a fit for narrow cabinets, sink bases with plumbing in the way, or very tall stock pots that exceed the tier height.",
+    "howToUse": "Measure the clear opening width past the hinges and face frame, then the depth and height. Screw the base to the cabinet floor, check that both tiers slide freely, then set the dividers. A common mistake is measuring the cabinet box instead of the narrower door opening.",
+    "care": "Wipe the frame with a damp cloth and dry it. Crumbs in the slides, water left on the rails and loading cast iron beyond what the tier can comfortably hold shorten its life.",
+    "compare": {
+      "heading": "Pull out pan organizer vs countertop lid rack",
+      "text": "A pull out organizer turns a whole base cabinet into sliding storage and keeps pans and lids together, but needs installing and the right cabinet size. A freestanding lid rack costs less and needs no tools, but you still reach into the cabinet for pans behind it."
+    },
+    "faqs": [
+      {
+        "question": "What cabinet size do I need?",
+        "answer": "An opening of at least 13.2 inches wide, 23.6 inches deep and 22.4 inches tall."
+      },
+      {
+        "question": "How many lids does it hold?",
+        "answer": "The top tray holds up to 7 lids."
+      },
+      {
+        "question": "Does it need tools to install?",
+        "answer": "Yes. It screws to the cabinet floor with the included hardware."
+      }
+    ]
+  },
+  "rolling-cart-3-tier-kitchen-sliding-baskets-walnut": {
+    "overview": "This is a 3-tier rolling kitchen cart with a walnut-tone top and two pull-out wire baskets. It is 23.5 inches wide and holds up to 33 lb overall.",
+    "bestFor": "Small kitchens that need a spot for a microwave or toaster plus produce storage on wheels. It is not for heavy appliances or bulk storage, since each level holds 11 lb.",
+    "howToUse": "Assemble it, check the baskets slide smoothly, then lock two casters once it is in place. A common mistake is putting a heavy microwave on top; check your appliance weight against the 11 lb per level limit first.",
+    "care": "Wipe the MDF top with a damp cloth and dry it. Standing water on the top and overloading the baskets shorten its life.",
+    "compare": {
+      "heading": "Pull-out basket cart vs fixed-shelf cart",
+      "text": "Pull-out baskets let you reach the back of each level and let produce breathe, which suits fruit, onions and potatoes. Fixed shelves hold more weight and give flat surfaces for appliances, but items at the back are harder to reach."
+    },
+    "faqs": [
+      {
+        "question": "How big is the cart?",
+        "answer": "23.5 x 15 x 33.75 inches (60 x 38 x 86 cm)."
+      },
+      {
+        "question": "How much weight can it hold?",
+        "answer": "Up to 33 lb overall and 11 lb per shelf or basket."
+      },
+      {
+        "question": "Do the wheels lock?",
+        "answer": "Yes. Two of the four casters have brakes."
+      }
+    ]
+  },
+  "rolling-cart-kitchen-white-drawer-basket-trays-14-5-inch": {
+    "overview": "This is a compact white rolling kitchen cart with a drawer, a wire basket, two pull-out trays and a bottom shelf. It takes up 14.5 x 14.5 inches of floor and stands 32.25 inches tall.",
+    "bestFor": "Small kitchens, apartments and coffee corners that need extra drawer and basket storage on wheels. It is not a full kitchen island for heavy appliances or big prep jobs, since the top is small and the cart holds 88 lb in total.",
+    "howToUse": "Assemble it on a flat floor and tighten every screw before fitting the casters. Put heavy items on the bottom shelf and lighter items in the trays. A common mistake is placing a heavy appliance on the small top, which makes the cart top heavy.",
+    "care": "Wipe with a dry or lightly damp cloth and dry it right away. Standing water, steam from the stove and overloading the trays wear the MDF and veneer.",
+    "compare": {
+      "heading": "Wood kitchen cart vs metal rolling cart",
+      "text": "A wood cart with a drawer and veneer top looks like furniture and gives a small work surface, but needs gentle cleaning. A metal rolling cart is lighter and easier to wipe down, but has open baskets only and no top surface."
+    },
+    "faqs": [
+      {
+        "question": "How big is the cart?",
+        "answer": "14.5 x 14.5 x 32.25 inches (37 x 37 x 82 cm)."
+      },
+      {
+        "question": "How much weight can it hold?",
+        "answer": "Up to 88 lb overall, 11 lb per tray and 6.6 lb in the drawer."
+      },
+      {
+        "question": "Does it need assembly?",
+        "answer": "Yes. It ships unassembled with a manual."
+      }
+    ]
+  },
+  "rotating-snack-tray-food-storage-container-6-compartment": {
+    "overview": "This is a round snack container with six compartments, a clear clip-on lid and a tray that spins. It is about 10.24 inches across, sized for a coffee table or a car seat.",
+    "bestFor": "Movie nights, game days, road trips and picnics where several snacks need to stay separate. It is not meant for hot food, soups or long-term pantry storage of dry goods.",
+    "howToUse": "Wash and dry it before first use. Put heavier or wetter items in opposite sections so it stays balanced, then close all four clips before carrying it by the handle. A common mistake is carrying it with only two clips closed, which lets the lid lift on one side.",
+    "care": "Hand wash in warm soapy water and dry fully before closing the lid. Abrasive pads scratch the clear lid, and leaving oily snacks in it for days can leave residue in the corners.",
+    "compare": {
+      "heading": "Rotating snack tray vs stacking snack boxes",
+      "text": "A rotating tray keeps six snacks in one flat container that spins for sharing on a table. Stacking boxes hold more in a taller footprint and let you carry fewer items, but you have to unstack them to reach each one."
+    },
+    "faqs": [
+      {
+        "question": "How big is it?",
+        "answer": "About 10.24 inches (26 cm) across and 3.15 inches (8 cm) tall."
+      },
+      {
+        "question": "How many sections does it have?",
+        "answer": "Six compartments around a center ring."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "PP plastic, with a clear lid."
+      }
+    ]
+  },
+  "utility-cart-3-tier-microwave-stand-rustic-brown": {
+    "overview": "This is a rustic brown 3-tier kitchen utility cart that doubles as a microwave stand. It measures 23.7 x 15.8 x 35.5 inches and rolls on four wheels, two with brakes.",
+    "bestFor": "Kitchens short on counter space that need a home for a microwave, air fryer or coffee setup. It is not suited to outdoor use or to appliances wider than about 23 inches.",
+    "howToUse": "Assemble it, tighten the X braces, then put the heaviest appliance on the bottom shelf and lighter ones on top. Lock the rear wheels before using any appliance. A common mistake is pushing a hot appliance tight against a wall; leave room for airflow.",
+    "care": "Wipe the shelves with a dry or slightly damp cloth and dry them. Spills left standing, steam right under the top shelf and overloading the top beyond 59.5 lb shorten its life.",
+    "compare": {
+      "heading": "Microwave stand cart vs bakers rack",
+      "text": "A rolling microwave cart moves where you need it and fits a smaller footprint. A bakers rack is taller with more shelves and often a hutch, but usually stays put and needs more wall space."
+    },
+    "faqs": [
+      {
+        "question": "How big is the cart?",
+        "answer": "23.7 x 15.8 x 35.5 inches (60.2 x 40.2 x 90.2 cm)."
+      },
+      {
+        "question": "Can it hold a microwave?",
+        "answer": "Yes. The bottom shelf holds up to 178.6 lb and the top shelf up to 59.5 lb."
+      },
+      {
+        "question": "Do the wheels lock?",
+        "answer": "Yes. Two of the four wheels have rear brakes."
+      }
+    ]
+  },
+  "utility-cart-3-tier-stainless-steel-rolling-silver": {
+    "overview": "This is a 3-tier stainless steel utility cart with an adjustable middle shelf and handles. It measures 23.6 x 13.8 x 30.3 inches and each shelf holds 44 lb.",
+    "bestFor": "Kitchens and pantries that want a wipe-clean rolling cart for appliances, jars and cookware. It is not a full-size commercial cart for heavy restaurant loads, and the open sides do not stop small items from sliding off when it is pushed quickly.",
+    "howToUse": "Assemble it, choose the middle shelf height, then lock the two braked wheels where it will stand. Put the heaviest items on the bottom shelf. A common mistake is setting the middle shelf high and then finding a tall appliance will not fit underneath; place your tallest item first.",
+    "care": "Wipe with a damp cloth and mild soap and dry it. Steel wool, bleach and leaving water standing on the shelves can mark 201 stainless steel.",
+    "compare": {
+      "heading": "Stainless steel cart vs painted metal cart",
+      "text": "A stainless steel cart handles moisture and spills better and suits a kitchen or pantry next to the sink. A painted metal cart costs less and comes in colors, but the coating can chip and rust where it is scratched."
+    },
+    "faqs": [
+      {
+        "question": "How big is the cart?",
+        "answer": "23.6 x 13.8 x 30.3 inches (60 x 35 x 77 cm)."
+      },
+      {
+        "question": "How much does each shelf hold?",
+        "answer": "Up to 44 lb (20 kg) per shelf."
+      },
+      {
+        "question": "Can I move the middle shelf?",
+        "answer": "Yes. The middle shelf sets in one of two positions."
+      }
+    ]
+  },
+  "wine-rack-48-bottle-8-tier-metal-frame-wood-top": {
+    "overview": "This is a freestanding 48 bottle wine rack with eight tiers, a black metal frame and a wood top. It stands 46.9 inches tall and only 9.3 inches deep.",
+    "bestFor": "Collectors who have outgrown a countertop rack and want floor storage in a dining room, pantry or basement bar. It is not a temperature-controlled cellar, and it is too tall to slide under most kitchen cabinets.",
+    "howToUse": "Assemble on a soft surface, stand it against a wall, adjust the feet until it does not rock, then fix the anti-tip strap. A common mistake is skipping the strap; a tall rack loaded at the top can tip if bumped.",
+    "care": "Dust the shelves and wipe spills from the wood top quickly. Damp basements, direct sun and heat vents shorten its life and are also bad for wine.",
+    "compare": {
+      "heading": "Metal frame wine rack vs all-bamboo stackable rack",
+      "text": "A metal frame with a wood top is rigid, has a display surface and uses an anti-tip strap, which suits a tall single unit. An all-bamboo stackable rack is lighter and can grow row by row, but usually has no top surface and flexes more when full."
+    },
+    "faqs": [
+      {
+        "question": "How many bottles does it hold?",
+        "answer": "48 bottles across 8 tiers."
+      },
+      {
+        "question": "How big is it?",
+        "answer": "26 x 9.3 x 46.9 inches (66 x 23.5 x 119 cm)."
+      },
+      {
+        "question": "Will it tip over?",
+        "answer": "It has adjustable feet and comes with an anti-tip strap to fix it to the wall."
+      }
+    ]
+  },
   "39-drawer-tool-organizer-cabinet-orange-black": {
     "overview": "This is a plastic small-parts cabinet with 39 clear drawers that works as a tool organizer for screws, bits and other hardware. It measures 15 x 6.3 x 18.5 in and can sit on a bench or hang on a wall.",
     "bestFor": "DIYers, crafters and anyone sorting screws, nails, beads or electronic parts by size. It is not meant for hand tools or power tools, and it is a poor fit for bulky items that will not fit a 4.2 x 5.5 in drawer.",

@@ -516,5 +516,145 @@
   "price": 79.99,
   "vid": "2117616325036019714",
   "inStock": true
+ },
+ {
+  "sku": "cat-litter-box-enclosure-32-inch-barn-door-cabinet:2130896146843242498",
+  "name": "Cat Litter Box Enclosure, Barn Door Cabinet, 32 in. (Black)",
+  "price": 67.99,
+  "vid": "2130896146843242498",
+  "inStock": true
+ },
+ {
+  "sku": "cat-litter-box-enclosure-32-inch-barn-door-cabinet:2130896146843242500",
+  "name": "Cat Litter Box Enclosure, Barn Door Cabinet, 32 in. (White)",
+  "price": 67.99,
+  "vid": "2130896146843242500",
+  "inStock": true
+ },
+ {
+  "sku": "solid-wood-cat-tree-45-inch-4-tier-capsule:2095036819447996418",
+  "name": "Cat Tree, 4-Tier Solid Wood Tower with Capsule, 45.7 in.",
+  "price": 112.99,
+  "vid": "2095036819447996418",
+  "inStock": true
+ },
+ {
+  "sku": "modern-cat-tree-tower-48-inch-condo-ladder:2087728896162426882",
+  "name": "Cat Tree Tower with Condo and Ladder, 48.8 in., Natural",
+  "price": 98.99,
+  "vid": "2087728896162426882",
+  "inStock": true
+ },
+ {
+  "sku": "modern-cat-tree-tower-41-inch-acrylic-hammock:2087726253058846721",
+  "name": "Cat Tree Tower with Acrylic Hammock, 41.3 in., Natural",
+  "price": 84.99,
+  "vid": "2087726253058846721",
+  "inStock": true
+ },
+ {
+  "sku": "cat-litter-box-enclosure-2-tier-cabinet-storage:2051600184477908993",
+  "name": "Cat Litter Box Enclosure, 2-Tier Cabinet with Storage, Brown",
+  "price": 106.99,
+  "vid": "2051600184477908993",
+  "inStock": true
+ },
+ {
+  "sku": "sisal-cat-scratcher-bed-wood-lounge-26-inch:2127658842784698371",
+  "name": "Cat Scratcher Bed, Sisal and Wood Lounge, 26.2 in.",
+  "price": 25.99,
+  "vid": "2127658842784698371",
+  "inStock": true
+ },
+ {
+  "sku": "stainless-steel-cat-litter-box-open-top-20-inch:2058790640241270786",
+  "name": "Stainless Steel Cat Litter Box, Open Top, 19.7 in. (Black rim)",
+  "price": 35.99,
+  "vid": "2058790640241270786",
+  "inStock": true
+ },
+ {
+  "sku": "stainless-steel-cat-litter-box-open-top-20-inch:2058790640241270787",
+  "name": "Stainless Steel Cat Litter Box, Open Top, 19.7 in. (Gray rim)",
+  "price": 35.99,
+  "vid": "2058790640241270787",
+  "inStock": true
+ },
+ {
+  "sku": "stainless-steel-cat-litter-box-open-top-20-inch:2058790640241270788",
+  "name": "Stainless Steel Cat Litter Box, Open Top, 19.7 in. (Khaki rim)",
+  "price": 35.99,
+  "vid": "2058790640241270788",
+  "inStock": true
+ },
+ {
+  "sku": "solid-wood-cat-tree-58-inch-4-story-multi-cat:2095036915040378882",
+  "name": "Cat Tree, 4-Story Solid Wood Multi-Cat Tower, 57.9 in.",
+  "price": 150.99,
+  "vid": "2095036915040378882",
+  "inStock": true
+ },
+ {
+  "sku": "solid-wood-cat-tree-56-inch-double-capsule:2095039410294743041",
+  "name": "Cat Tree with Double Capsules, 4-Story Solid Wood, 55.9 in.",
+  "price": 150.99,
+  "vid": "2095039410294743041",
+  "inStock": true
+ },
+ {
+  "sku": "tall-cat-tree-73-inch-metal-frame-rustic:2095036799495692290",
+  "name": "Tall Cat Tree, 73 in. Metal Frame Tower with Cat House (Rustic Brown)",
+  "price": 112.99,
+  "vid": "2095036799495692290",
+  "inStock": true
+ },
+ {
+  "sku": "tall-cat-tree-73-inch-metal-frame-rustic:2095036799495692292",
+  "name": "Tall Cat Tree, 73 in. Metal Frame Tower with Cat House (Brown)",
+  "price": 112.99,
+  "vid": "2095036799495692292",
+  "inStock": true
+ },
+ {
+  "sku": "cat-litter-box-enclosure-fluted-door-metal-legs:2001239048901292034",
+  "name": "Cat Litter Box Enclosure, Fluted Door Cabinet, 31.5 in.",
+  "price": 109.99,
+  "vid": "2001239048901292034",
+  "inStock": true
+ },
+ {
+  "sku": "wall-mounted-cat-tree-climbing-steps-5-level:2035916532580335617",
+  "name": "Wall-Mounted Cat Tree, 5-Step Wood Climbing Shelves",
+  "price": 54.99,
+  "vid": "2035916532580335617",
+  "inStock": true
+ },
+ {
+  "sku": "dog-bowl-feeding-station-cabinet-hidden-drawer-oak:2123279191615643650",
+  "name": "Dog Bowl Feeding Station Cabinet with Hidden Drawer, Oak",
+  "price": 129.99,
+  "vid": "2123279191615643650",
+  "inStock": true
+ },
+ {
+  "sku": "dog-grooming-scissors-kit-4-piece-with-comb:2103038164117336065",
+  "name": "Dog Grooming Scissors Kit, 4 Piece with Comb and Case",
+  "price": 27.99,
+  "vid": "2103038164117336065",
+  "inStock": true
+ },
+ {
+  "sku": "elevated-dog-bowl-feeding-cabinet-pull-out-gray:2132388918745350145",
+  "name": "Elevated Dog Bowl Feeding Cabinet with Pull-Out Tray, Gray",
+  "price": 139.99,
+  "vid": "2132388918745350145",
+  "inStock": true
+ },
+ {
+  "sku": "tilt-out-dog-feeding-station-elevated-bowls-oak:2123280130254741506",
+  "name": "Elevated Dog Bowl Station with Tilt-Out Storage, Oak",
+  "price": 129.99,
+  "vid": "2123280130254741506",
+  "inStock": true
  }
 ]
