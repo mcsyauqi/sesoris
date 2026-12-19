@@ -4,6 +4,10 @@ export interface Product {
   slug: string;
   description: string;
   fullDescription?: string;
+  /** <title> override (<= 50 chars, keyword first). Falls back to name. */
+  seoTitle?: string;
+  /** Meta description override (140-158 chars). Falls back to description. */
+  metaDescription?: string;
   features?: string[];
   specifications?: { label: string; value: string }[];
   price: number;
