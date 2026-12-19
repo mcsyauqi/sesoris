@@ -32,7 +32,7 @@
   "name": "Quilted Padded Dog Mat, 47 x 24 in, Light Blue",
   "price": 31.99,
   "vid": "2084562501707141121",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "snug-fit-dog-wrap-vest-heather-gray:2407180220271602000",
@@ -74,14 +74,14 @@
   "name": "Rocking Cardboard Cat Scratcher Lounge with Wood Frame (Large (23.6 in))",
   "price": 24.99,
   "vid": "2082396641147617283",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "cat-rocking-scratcher-lounge:2082396641147617282",
   "name": "Rocking Cardboard Cat Scratcher Lounge with Wood Frame (Small (19.7 in))",
   "price": 24.99,
   "vid": "2082396641147617282",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "cat-tree-tower-71-in-hammock-condos:1990349309760151555",
@@ -102,7 +102,7 @@
   "name": "Christmas Tree Cat Scratching Post, 31.5 in",
   "price": 44.99,
   "vid": "2083116638857719809",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "christmas-tree-cat-tower-59-in:2083123687242579969",
@@ -116,7 +116,7 @@
   "name": "Floor-to-Ceiling Cat Tree, 4 Tiers with Condo, Light Gray",
   "price": 74.99,
   "vid": "2003460552287625218",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "floor-to-ceiling-cat-tree-5-level-beige:2003459968327262210",
@@ -179,14 +179,14 @@
   "name": "Round Faux Fur Donut Pet Bed, 30 Inch (Brown, 30 in (L))",
   "price": 39.99,
   "vid": "1892422200763478019",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "round-faux-fur-donut-pet-bed-30-inch:1892422200763478023",
   "name": "Round Faux Fur Donut Pet Bed, 30 Inch (Grey, 30 in (L))",
   "price": 39.99,
   "vid": "1892422200763478023",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "elevated-steel-frame-dog-cot-xl-48-inch:1992955595767717889",
@@ -214,7 +214,7 @@
   "name": "Gothic Cat Tree with Coffin Bed and 2 Condos, 77.6 Inch",
   "price": 114.99,
   "vid": "2013441243340009473",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "elevated-mesh-dog-cot-xl-carry-bag:2034276442445107201",
@@ -242,14 +242,14 @@
   "name": "Elevated Wood Frame Plush Cat Sofa (Cream White)",
   "price": 42.99,
   "vid": "2095428999919321090",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "elevated-wood-frame-plush-cat-sofa:2095428999919321091",
   "name": "Elevated Wood Frame Plush Cat Sofa (Khaki)",
   "price": 42.99,
   "vid": "2095428999919321091",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "no-pull-dog-harness-and-leash-set-large:2001887101057282049",
@@ -277,63 +277,63 @@
   "name": "Dog Tie-Out Spiral Stake with 30 ft Lead (Fluorescent green, 30 ft)",
   "price": 22.99,
   "vid": "1996510667518697473",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "dog-tie-out-stake-with-30-ft-lead:1996510667518697477",
   "name": "Dog Tie-Out Spiral Stake with 30 ft Lead (Orange, 30 ft)",
   "price": 22.99,
   "vid": "1996510667518697477",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "dog-tie-out-stake-with-30-ft-lead:1996510667518697475",
   "name": "Dog Tie-Out Spiral Stake with 30 ft Lead (Purple, 30 ft)",
   "price": 22.99,
   "vid": "1996510667518697475",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "dog-tie-out-stake-with-30-ft-lead:1996510667518697474",
   "name": "Dog Tie-Out Spiral Stake with 30 ft Lead (Navy blue, 30 ft)",
   "price": 22.99,
   "vid": "1996510667518697474",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "dog-poop-bags-270-count-refill-rolls:2001203216836390914",
   "name": "Dog Poop Bags, 270 Count Refill Rolls, Unscented",
   "price": 13.99,
   "vid": "2001203216836390914",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "collapsible-silicone-slow-feeder-travel-bowl:2001621559511793666",
   "name": "Collapsible Silicone Travel Bowl with Slow Feeder Base (Green, 450 ml)",
   "price": 15.99,
   "vid": "2001621559511793666",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "collapsible-silicone-slow-feeder-travel-bowl:2001621559511793672",
   "name": "Collapsible Silicone Travel Bowl with Slow Feeder Base (Yellow, 650 ml)",
   "price": 15.99,
   "vid": "2001621559511793672",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "collapsible-silicone-slow-feeder-travel-bowl:2001621559511793670",
   "name": "Collapsible Silicone Travel Bowl with Slow Feeder Base (Green, 650 ml)",
   "price": 15.99,
   "vid": "2001621559511793670",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "collapsible-silicone-slow-feeder-travel-bowl:2001621559511793671",
   "name": "Collapsible Silicone Travel Bowl with Slow Feeder Base (Blue, 650 ml)",
   "price": 15.99,
   "vid": "2001621559511793671",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "stackable-pet-supplies-storage-bin-3-tier:2060534519429705730",
@@ -347,14 +347,14 @@
   "name": "Folding Dog Bike Trailer with 20 in Air Tires (Black and Gray)",
   "price": 156.99,
   "vid": "1915581082503475205",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "folding-dog-bike-trailer-with-20-in-wheels:1915581082503475203",
   "name": "Folding Dog Bike Trailer with 20 in Air Tires (Black and Orange)",
   "price": 156.99,
   "vid": "1915581082503475203",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "extra-long-folding-dog-car-ramp:1991248375826124801",
@@ -396,49 +396,49 @@
   "name": "Front and Top Entry Cat Litter Box with Drawer (Black)",
   "price": 35.99,
   "vid": "2044312856439451650",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "enclosed-cat-litter-box-with-pull-out-drawer:2044312856439451651",
   "name": "Front and Top Entry Cat Litter Box with Drawer (Gray)",
   "price": 35.99,
   "vid": "2044312856439451651",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "enclosed-cat-litter-box-with-pull-out-drawer:2044312856439451652",
   "name": "Front and Top Entry Cat Litter Box with Drawer (Blue)",
   "price": 35.99,
   "vid": "2044312856439451652",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "enclosed-cat-litter-box-with-pull-out-drawer:2044312856439451653",
   "name": "Front and Top Entry Cat Litter Box with Drawer (Pink)",
   "price": 35.99,
   "vid": "2044312856439451653",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "enclosed-cat-litter-box-with-sifting-grate-drawer:2044312910826991617",
   "name": "Enclosed Cat Litter Box with Sifting Grate and Drawer",
   "price": 37.99,
   "vid": "2044312910826991617",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "self-cleaning-pet-dematting-comb:2053062428164935683",
   "name": "Self-Cleaning Pet Dematting Comb (Orange)",
   "price": 12.99,
   "vid": "2053062428164935683",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "self-cleaning-pet-dematting-comb:2053062428164935682",
   "name": "Self-Cleaning Pet Dematting Comb (Green)",
   "price": 12.99,
   "vid": "2053062428164935682",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "indoor-dog-potty-tray-with-mesh-grate:2067485139369426946",

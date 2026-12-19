@@ -5,6 +5,7 @@ import ProductPageClient from './ProductPageClient';
 import { ProductGuideSection } from '@/components/product';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
 import { buildProductSchema } from '@/lib/product-schema';
+import { getProductGuide } from '@/data/productGuides';
 
 export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
@@ -18,21 +19,21 @@ export async function generateMetadata(
   if (!product) return {};
 
   return {
-    title: product.name,
-    description: product.description,
+    title: product.seoTitle ?? product.name,
+    description: product.metaDescription ?? product.description,
     alternates: selfReferencingAlternates(`/product/${slug}`),
     openGraph: {
       url: `/product/${slug}`,
       siteName: 'Sesoris',
       title: `${product.name} | Sesoris`,
-      description: product.description,
+      description: product.metaDescription ?? product.description,
       images: [{ url: product.images[0].url, width: 600, height: 600, alt: product.name }],
       type: 'website',
     },
     twitter: {
       card: 'summary_large_image',
       title: `${product.name} | Sesoris`,
-      description: product.description,
+      description: product.metaDescription ?? product.description,
       images: [product.images[0].url],
     },
   };
@@ -46,6 +47,12 @@ export default async function ProductPage(
   if (!product) notFound();
 
   const productSchema = buildProductSchema(product);
+  const guide = getProductGuide(product.slug);
+  const faqSchema = guide && guide.faqs.length > 0 ? {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: guide.faqs.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })),
+  } : null;
 
   // NOTE: No AggregateRating/Review structured data is emitted on purpose.
   // The review entries in src/data/products.ts are seeded placeholder data,
@@ -92,6 +99,12 @@ export default async function ProductPage(
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <ProductPageClient product={product} />
       {/* Rendered on the server, outside the tabbed client view, so the
           long-form content is in the static HTML rather than hidden behind a
