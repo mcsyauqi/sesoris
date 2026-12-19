@@ -656,5 +656,201 @@
   "price": 129.99,
   "vid": "2123280130254741506",
   "inStock": true
+ },
+ {
+  "sku": "cat-stairs-4-step-scratching-posts-25-inch:2003455943368962050",
+  "name": "Cat Stairs, 4-Step with Sisal Scratching Posts, 25 in.",
+  "price": 53.99,
+  "vid": "2003455943368962050",
+  "inStock": true
+ },
+ {
+  "sku": "cat-window-box-catio-acrylic-top-25-41-inch:2130238755960504321",
+  "name": "Cat Window Box Catio, Clear Acrylic, Fits 25 to 41 in.",
+  "price": 118.99,
+  "vid": "2130238755960504321",
+  "inStock": true
+ },
+ {
+  "sku": "wall-mounted-cat-window-catio-47-inch-gray:2122674138796953601",
+  "name": "Cat Window Catio, Wall Mounted Wood Enclosure, 47 in.",
+  "price": 131.99,
+  "vid": "2122674138796953601",
+  "inStock": true
+ },
+ {
+  "sku": "cat-playpen-3-tier-wire-enclosure-litter-box:2084853699869052930",
+  "name": "Cat Playpen, 3-Tier Wire Enclosure with Litter Box, 41 in.",
+  "price": 81.99,
+  "vid": "2084853699869052930",
+  "inStock": true
+ },
+ {
+  "sku": "cat-tree-52-inch-woven-cattail-condo:2123281484944498690",
+  "name": "Cat Tree, 52 in. with Woven Cattail Condo and Top Bed",
+  "price": 98.99,
+  "vid": "2123281484944498690",
+  "inStock": true
+ },
+ {
+  "sku": "rolling-cat-carrier-with-wheels-telescopic-handle:2123403672376442881",
+  "name": "Rolling Cat Carrier with Wheels and Telescopic Handle, Gray",
+  "price": 98.99,
+  "vid": "2123403672376442881",
+  "inStock": true
+ },
+ {
+  "sku": "space-cat-tree-49-inch-ufo-perch-capsule:1903377953091354626",
+  "name": "Cat Tree, 49 in. Space Theme with UFO Perch and Capsule",
+  "price": 162.99,
+  "vid": "1903377953091354626",
+  "inStock": true
+ },
+ {
+  "sku": "large-cat-enclosure-5-tier-wire-playpen-69-inch:2084852932738265089",
+  "name": "Cat Enclosure, Large 5-Tier Wire Playpen, 55 x 41 x 69 in.",
+  "price": 135.99,
+  "vid": "2084852932738265089",
+  "inStock": true
+ },
+ {
+  "sku": "cat-playpen-3-tier-wire-hammock-28-inch:2084853614084259842",
+  "name": "Cat Playpen, 3-Tier Wire Cage with Hammock, 28 x 28 x 41 in.",
+  "price": 62.99,
+  "vid": "2084853614084259842",
+  "inStock": true
+ },
+ {
+  "sku": "dog-crate-furniture-32-inch-double-door-wheels:2094610742063554562",
+  "name": "Dog Crate Furniture, 32 in Double Door End Table on Wheels (Greige)",
+  "price": 142.99,
+  "vid": "2094610742063554562",
+  "inStock": true
+ },
+ {
+  "sku": "dog-crate-furniture-32-inch-double-door-wheels:2094610742063554563",
+  "name": "Dog Crate Furniture, 32 in Double Door End Table on Wheels (Rustic Brown)",
+  "price": 142.99,
+  "vid": "2094610742063554563",
+  "inStock": true
+ },
+ {
+  "sku": "dog-crate-furniture-32-inch-double-door-wheels:2094610742063554564",
+  "name": "Dog Crate Furniture, 32 in Double Door End Table on Wheels (Brown)",
+  "price": 142.99,
+  "vid": "2094610742063554564",
+  "inStock": true
+ },
+ {
+  "sku": "dog-crate-furniture-38-inch-sliding-door:2095036735309582339",
+  "name": "Dog Crate Furniture, 38 in Sliding Door End Table, Large (Brown)",
+  "price": 164.99,
+  "vid": "2095036735309582339",
+  "inStock": true
+ },
+ {
+  "sku": "dog-crate-furniture-38-inch-sliding-door:2095036735309582338",
+  "name": "Dog Crate Furniture, 38 in Sliding Door End Table, Large (Greige)",
+  "price": 164.99,
+  "vid": "2095036735309582338",
+  "inStock": true
+ },
+ {
+  "sku": "human-dog-bed-72-x-44-inch-foldable-plush:2132770028401631234",
+  "name": "Human Dog Bed, 72 x 44 in Foldable Plush Bed with Blanket (Light Gray)",
+  "price": 104.99,
+  "vid": "2132770028401631234",
+  "inStock": true
+ },
+ {
+  "sku": "human-dog-bed-72-x-44-inch-foldable-plush:2132770028401631235",
+  "name": "Human Dog Bed, 72 x 44 in Foldable Plush Bed with Blanket (Brown)",
+  "price": 104.99,
+  "vid": "2132770028401631235",
+  "inStock": true
+ },
+ {
+  "sku": "human-dog-bed-72-x-44-inch-foldable-plush:2132770028401631236",
+  "name": "Human Dog Bed, 72 x 44 in Foldable Plush Bed with Blanket (Dark Gray)",
+  "price": 104.99,
+  "vid": "2132770028401631236",
+  "inStock": true
+ },
+ {
+  "sku": "wooden-dog-crate-furniture-33-inch-with-cushion:2130905301998047235",
+  "name": "Wooden Dog Crate Furniture, 33 in End Table with Cushion (Rustic Brown, 33 in)",
+  "price": 110.99,
+  "vid": "2130905301998047235",
+  "inStock": true
+ },
+ {
+  "sku": "wooden-dog-crate-furniture-33-inch-with-cushion:2130905301998047236",
+  "name": "Wooden Dog Crate Furniture, 33 in End Table with Cushion (Wooden Gray, 33 in)",
+  "price": 110.99,
+  "vid": "2130905301998047236",
+  "inStock": true
+ },
+ {
+  "sku": "double-door-wire-dog-crate-36-inch-folding:1872174575557050372",
+  "name": "Double Door Wire Dog Crate, 36 in Folding with Divider",
+  "price": 68.99,
+  "vid": "1872174575557050372",
+  "inStock": true
+ },
+ {
+  "sku": "extra-tall-pet-gate-44-to-79-inch-walk-through:2123278835343941633",
+  "name": "Extra Tall Pet Gate, 44 to 79 in High, Walk-Through, Black",
+  "price": 153.99,
+  "vid": "2123278835343941633",
+  "inStock": true
+ },
+ {
+  "sku": "dog-car-stairs-4-step-folding-aluminum-wide:2054384402926108674",
+  "name": "Dog Stairs for Car, 4 Step Folding Aluminum, Extra Wide",
+  "price": 93.99,
+  "vid": "2054384402926108674",
+  "inStock": true
+ },
+ {
+  "sku": "dog-crate-furniture-42-inch-double-door-large:2094610782359314433",
+  "name": "Dog Crate Furniture, 42 in Large Double Door, Greige",
+  "price": 175.99,
+  "vid": "2094610782359314433",
+  "inStock": true
+ },
+ {
+  "sku": "xl-hooded-cat-litter-box-with-flip-lid-22-inch-gray:2042071582629142529",
+  "name": "XL Hooded Cat Litter Box with Flip Lid, 22 in., Gray",
+  "price": 43.99,
+  "vid": "2042071582629142529",
+  "inStock": true
+ },
+ {
+  "sku": "rolling-cat-carrier-for-2-cats-expandable-black:2057278346917355521",
+  "name": "Rolling Cat Carrier for 2 Cats, Expandable, Black",
+  "price": 97.99,
+  "vid": "2057278346917355521",
+  "inStock": true
+ },
+ {
+  "sku": "dog-bike-trailer-with-16-inch-wheels-gray:2041775112522846209",
+  "name": "Dog Bike Trailer with 16 in. Wheels, Gray and Black",
+  "price": 124.99,
+  "vid": "2041775112522846209",
+  "inStock": true
+ },
+ {
+  "sku": "cardboard-cat-scratcher-house-2-tier-wood-grain:2058805316257767425",
+  "name": "Cardboard Cat Scratcher House, 2-Tier, Wood Grain (Cat Face Doors, 22 in.)",
+  "price": 33.99,
+  "vid": "2058805316257767425",
+  "inStock": true
+ },
+ {
+  "sku": "cardboard-cat-scratcher-house-2-tier-wood-grain:2058805316257767427",
+  "name": "Cardboard Cat Scratcher House, 2-Tier, Wood Grain (TV Window, 20 in.)",
+  "price": 33.99,
+  "vid": "2058805316257767427",
+  "inStock": true
  }
 ]

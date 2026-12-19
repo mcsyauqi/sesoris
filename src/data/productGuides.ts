@@ -35,6 +35,414 @@ export interface ProductGuide {
  *    published shipping and returns policy, not from an outside claim.
  */
 export const productGuides: Record<string, ProductGuide> = {
+  "bathroom-organizer-slim-cabinet-black-gold-legs": {
+    "overview": "This is a slim black bathroom organizer cabinet, 7.87 x 7.87 x 32.4 in., with 2 open shelves, a drawer, an arched door and gold metal legs.",
+    "bestFor": "Small bathrooms, powder rooms and narrow corners where a regular cabinet does not fit, especially in black, gold or modern decor. It holds toiletries, tissues and small towels, not bulk supplies.",
+    "howToUse": "Assemble it with the numbered parts, set the inner shelf height, then fix the anti-tip kit to the wall. Put daily items on the open shelves and small loose items in the drawer. A common mistake is skipping the anti-tip kit on a tall, narrow cabinet.",
+    "care": "Wipe with a dry or slightly damp cloth and dry spills right away. Particleboard swells if it stays wet, so keep it out of the shower splash zone.",
+    "compare": {
+      "heading": "Cabinet on legs vs flat-base cabinet",
+      "text": "Legs lift the cabinet off a damp bathroom floor and make it easier to clean underneath. A flat-base cabinet sits lower and holds a little more inside for the same height. In a bathroom, the raised base helps keep the bottom panel dry."
+    },
+    "faqs": [
+      {
+        "question": "How big is this cabinet?",
+        "answer": "It measures 7.87 x 7.87 x 32.4 in. (20 x 20 x 82.5 cm)."
+      },
+      {
+        "question": "Does it have a drawer?",
+        "answer": "Yes. There is a drawer below the open shelves, about 6.88 x 6.69 x 3.93 in. inside."
+      },
+      {
+        "question": "Is an anti-tip kit included?",
+        "answer": "Yes. An anti-tip kit comes with the cabinet."
+      }
+    ]
+  },
+  "bathroom-shelf-mirror-cabinet-double-door-22-inch-white": {
+    "overview": "This is a white wall-mounted bathroom shelf cabinet, 22 x 5.1 x 22.8 in., with 2 mirrored doors, an adjustable inner shelf and an open bottom shelf.",
+    "bestFor": "Bathrooms without a medicine cabinet, or rentals where you want a mirror and storage above the toilet or sink. It suits toiletries, skincare and medicine bottles. At 5.1 in. deep, it is not meant for towels.",
+    "howToUse": "Mark the mounting height, fix the cabinet into wall studs or rated anchors, then set the inner shelf height. Keep heavier bottles on the open bottom shelf. A common mistake is hanging it on drywall alone, which can pull out once it is full.",
+    "care": "Clean the mirrors with glass cleaner and wipe the MDF with a dry or slightly damp cloth. Run the bathroom fan after showers so the panels stay dry.",
+    "compare": {
+      "heading": "Double-door vs single-door mirror cabinet",
+      "text": "A double-door cabinet is wider, gives you a larger mirror area and holds more behind the doors. A single-door cabinet fits narrow walls. Measure the space above the sink or toilet first; this one needs about 22 in. of width."
+    },
+    "faqs": [
+      {
+        "question": "How big is this cabinet?",
+        "answer": "It measures 22 x 5.1 x 22.8 in. (56 x 13 x 58 cm)."
+      },
+      {
+        "question": "Is the inside shelf adjustable?",
+        "answer": "Yes. The inner shelf can be set at one of three heights."
+      },
+      {
+        "question": "How do the doors stay closed?",
+        "answer": "Each door has a magnetic catch that holds it shut."
+      }
+    ]
+  },
+  "bathroom-shelf-mirror-cabinet-single-door-13-inch-white": {
+    "overview": "This is a narrow white wall-mounted bathroom shelf cabinet, 13.4 x 5.9 x 20.9 in., with one mirrored door and an adjustable middle shelf.",
+    "bestFor": "Small bathrooms, powder rooms and the gap beside a vanity mirror. It holds toiletries, makeup and medicine. It is too shallow for towels or large bottles.",
+    "howToUse": "Mount it at eye level into studs or rated anchors, then set the middle shelf for your tallest bottles. Keep heavier items on the bottom level. A common mistake is mounting it where the door swings into a light fixture or towel bar, so check the door clearance first.",
+    "care": "Clean the mirror with glass cleaner and wipe the MDF with a dry or slightly damp cloth. Good ventilation after showers helps keep the panels dry.",
+    "compare": {
+      "heading": "Single-door vs double-door mirror cabinet",
+      "text": "A single-door cabinet fits narrow walls and opens with one hand. A double-door cabinet gives a wider mirror and more storage but needs about 22 in. of width. Choose by the wall space you have."
+    },
+    "faqs": [
+      {
+        "question": "How wide is this cabinet?",
+        "answer": "It is 13.4 in. wide, 5.9 in. deep and 20.9 in. tall."
+      },
+      {
+        "question": "Can I move the shelf?",
+        "answer": "Yes. The middle shelf can be set at one of three heights."
+      },
+      {
+        "question": "Does the door stay shut?",
+        "answer": "Yes. A magnetic catch holds the mirrored door closed."
+      }
+    ]
+  },
+  "corner-shelf-polygonal-6-tier-chrome-with-wheels": {
+    "overview": "This is a 6-tier chrome-plated wire corner shelf with a polygonal shape, 26.77 x 26.77 x 70.87 in., with PP shelf panels and 5 wheels.",
+    "bestFor": "Pantries, garages, laundry rooms, closets and shop corners where a square rack would leave wasted space. It suits bins, canned goods, small appliances and supplies. It is not meant to hold more than 88 lb on any single tier.",
+    "howToUse": "Assemble the frame loosely, set all six shelves, then tighten once everything is level. Lay the PP panels on the shelves and put the heaviest items on the lowest tiers. A common mistake is loading the top shelves first, which makes a tall rack on wheels less stable.",
+    "care": "Wipe the chrome with a dry cloth and remove the PP panels to wash them. Lock or block the wheels once the rack is in place, and check joints after moving it.",
+    "compare": {
+      "heading": "Polygonal corner rack vs square wire rack",
+      "text": "A polygonal rack fills the corner itself, so you gain storage without losing floor space along the walls. A square rack of the same footprint sticks out of the corner and leaves gaps. For a dedicated corner, the polygonal shape stores more."
+    },
+    "faqs": [
+      {
+        "question": "How big is this corner shelf?",
+        "answer": "It measures 26.77 x 26.77 x 70.87 in. (68 x 68 x 180 cm)."
+      },
+      {
+        "question": "How much can each shelf hold?",
+        "answer": "Each tier is rated for up to 88 lb (40 kg)."
+      },
+      {
+        "question": "Does it come with wheels?",
+        "answer": "Yes. The kit includes 5 wheels, plus 6 PP panels to cover the wire shelves."
+      }
+    ]
+  },
+  "corner-shelf-wire-shelving-l-shaped-5-tier-58-inch": {
+    "overview": "This is a black 5-tier wire shelving kit, 58 x 13.78 x 71 in. as a straight double rack, that can also be built as an L-shaped corner shelf.",
+    "bestFor": "Pantries, garages, laundry rooms and storage rooms with an empty corner or a long wall. It suits bins, small appliances, canned goods and boxes. Small loose items fall through wire, so use bins or shelf liners for those.",
+    "howToUse": "Decide on straight or L-shaped first, then set the sleeves at the heights you want and tap each shelf down with a rubber mallet. Put the heaviest items on the lowest shelves. A common mistake is placing clips at uneven grooves, which leaves a shelf tilted.",
+    "care": "Wipe the shelves and posts with a damp cloth. In damp garages, dry spills quickly so the coating stays intact, and check the leveling feet after moving the rack.",
+    "compare": {
+      "heading": "L-shaped wire rack vs two separate shelving units",
+      "text": "An L-shaped rack shares posts in the corner, so it uses the corner space that two separate units leave empty. Two separate units are easier to move later. If the corner is the only free space, the L shape holds more."
+    },
+    "faqs": [
+      {
+        "question": "How big is it as a straight rack?",
+        "answer": "It measures 58 x 13.78 x 71 in. (147 x 35 x 180 cm) as a double rack."
+      },
+      {
+        "question": "Can it be built as a corner shelf?",
+        "answer": "Yes. The kit can be assembled as an L-shaped corner unit, with sides of about 29.6 in. and 42.2 in."
+      },
+      {
+        "question": "Are the shelves adjustable?",
+        "answer": "Yes. Each shelf height is set with clip sleeves along the posts."
+      }
+    ]
+  },
+  "plastic-drawers-rolling-cart-4-drawer-black-clear": {
+    "overview": "This is a 4-drawer plastic rolling cart with clear drawers of about 17 L each, a black frame, a flat top and detachable wheels.",
+    "bestFor": "Craft rooms, home offices, classrooms, closets and bathrooms where you want to see what is in each drawer. It is meant for light to medium items such as paper, art supplies, toiletries and small toys, not heavy tools.",
+    "howToUse": "Assemble the frame, slide in the drawers and attach the wheels if you want it mobile. Sort one category per drawer and put heavier items at the bottom. A common mistake is overloading the top drawer, which makes the cart wobble when it rolls.",
+    "care": "Wipe with a damp cloth and mild soap. Keep it away from direct heat sources, which can warp plastic, and check the wheels are pushed fully into place now and then.",
+    "compare": {
+      "heading": "Rolling drawer cart vs stackable plastic bins",
+      "text": "A drawer cart lets you open any drawer without lifting the ones above it, and it rolls. Stackable bins hold more per unit and cost less, but you have to unstack them to reach the bottom one. For items used every day, drawers are easier."
+    },
+    "faqs": [
+      {
+        "question": "How many drawers does it have?",
+        "answer": "It has 4 clear plastic drawers, each about 17 L."
+      },
+      {
+        "question": "Can I remove the wheels?",
+        "answer": "Yes. The wheels are detachable, so the cart can roll or sit fixed on the floor."
+      },
+      {
+        "question": "Can I see what is inside each drawer?",
+        "answer": "Yes. The drawer fronts are clear, so the contents are visible without opening them."
+      }
+    ]
+  },
+  "toy-storage-montessori-bookshelf-3-tier-scalloped": {
+    "overview": "This is a natural scalloped Montessori bookshelf, 29.53 x 10.63 x 27.56 in., with 3 front-facing tiers, 2 side hooks and an anti-tip kit.",
+    "bestFor": "Toddler rooms, nurseries, playrooms and daycare reading corners. It suits picture books, board books and small toys. It is not built for large toy bins or adult books.",
+    "howToUse": "Assemble it, fix the anti-tip kit to the wall, then put a few books face out on each tier. Rotate the books every week or two so the shelf stays inviting. A common mistake is overfilling it; a Montessori shelf works best with fewer, visible choices.",
+    "care": "Wipe with a dry or slightly damp cloth and dry spills right away. Check the anti-tip strap now and then, since kids may pull on the tiers.",
+    "compare": {
+      "heading": "Front-facing Montessori shelf vs regular bookcase",
+      "text": "A front-facing shelf shows covers, which helps young children who cannot read spines pick a book themselves. A regular bookcase holds more books in less space but hides the covers. For toddlers, the front-facing layout is easier to use."
+    },
+    "faqs": [
+      {
+        "question": "How big is the bookshelf?",
+        "answer": "It measures 29.53 x 10.63 x 27.56 in. (750 x 270 x 700 mm)."
+      },
+      {
+        "question": "Does it include an anti-tip kit?",
+        "answer": "Yes. An anti-tip kit is included to secure it to the wall."
+      },
+      {
+        "question": "What are the side hooks for?",
+        "answer": "The two side hooks can hold a small bag, a cloth or a dress-up item."
+      }
+    ]
+  },
+  "clothes-rack-industrial-rolling-2-wood-shelves-69-inch": {
+    "overview": "This is a slim industrial-style clothes rack: a hanging rod over two wood shelves, with side hooks and two wheels. It fits a 24 in. gap in a bedroom, entryway or laundry room.",
+    "bestFor": "It suits small bedrooms, studios and guest rooms that need open hanging space plus a shelf for shoes. It is not a heavy-duty garment rack for a whole wardrobe; the total limit is 120 lb.",
+    "howToUse": "Assemble it, level the foot pads, then attach the anti-tip device. To move it, tilt it onto the two wheels rather than dragging it. A common mistake is loading only the side hooks with heavy bags, which pulls the rack sideways.",
+    "care": "Dust the frame and wipe the shelves with a slightly damp cloth, then dry. Keep wet laundry off the wood shelves, since standing water swells engineered wood.",
+    "compare": {
+      "heading": "Open clothes rack vs a portable fabric wardrobe",
+      "text": "A fabric wardrobe hides clothes from dust but feels cramped and sags over time. An open metal rack with wood shelves shows off what you own, is easier to reach into and looks more like furniture."
+    },
+    "faqs": [
+      {
+        "question": "How tall is the clothes rack?",
+        "answer": "It is 69 in. tall, 24 in. wide and 12 in. deep, with 43.5 in. of hanging space under the rod."
+      },
+      {
+        "question": "How much weight can it hold?",
+        "answer": "The rack holds up to 120 lb overall."
+      },
+      {
+        "question": "Does it have wheels?",
+        "answer": "Yes, it has two wheels for moving it, plus adjustable foot pads to keep it steady."
+      }
+    ]
+  },
+  "kids-closet-organizer-dress-up-wardrobe-mirror-door-pink": {
+    "overview": "This is a house-shaped kids wardrobe for dress-up clothes. One side is an open hanging section, the other is shelving behind a mirror door, and a top shelf sits under the roof.",
+    "bestFor": "It suits toddlers and preschoolers who love dress-up and a bedroom or playroom with a free wall. It is not a full-size wardrobe for school clothes on adult hangers or for older kids.",
+    "howToUse": "Assemble it, push it against the wall and secure it before kids use it. A common mistake is letting children pull themselves up on the door or shelves; it is storage, so supervise young children.",
+    "care": "Dust panels with a dry cloth and wipe sticky marks with a damp cloth, then dry. Keep it away from humidifiers, since moisture swells engineered wood.",
+    "compare": {
+      "heading": "House-style dress-up wardrobe vs an open costume rack",
+      "text": "An open rack is simple and shows every outfit at once. A house-style wardrobe adds a door, closed shelves and a mirror, which hides clutter and makes the dress-up corner feel like a play space."
+    },
+    "faqs": [
+      {
+        "question": "Does it have a mirror?",
+        "answer": "Yes, the cabinet door has a mirror on the front."
+      },
+      {
+        "question": "Where do the clothes hang?",
+        "answer": "The open side has a hanging rod with a shoe shelf below it; the other side has shelves behind the door."
+      },
+      {
+        "question": "Does it need assembly?",
+        "answer": "Yes, it ships flat and needs to be assembled."
+      }
+    ]
+  },
+  "shoe-rack-bench-16-cubby-cushion-55-inch-oak": {
+    "overview": "This is the light oak version of a 16-cubby shoe rack bench: one compartment per pair under a cushioned seat, 55 in. wide.",
+    "bestFor": "Good for entryways and mudrooms with warm wood floors or furniture where a white bench would stand out. Not meant for tall boots, which will not fit the 5.1 in. high cubbies.",
+    "howToUse": "Assemble on a level floor and check that all six pads touch the ground. Avoid stacking two pairs per cubby, which bends the thin dividers and scuffs shoes.",
+    "care": "Dry-dust the wood-grain boards and wipe spills quickly; particle board edges swell with water. Let wet shoes dry on a mat before they go into a cubby.",
+    "compare": {
+      "heading": "Oak vs white cubby shoe bench",
+      "text": "White brightens a dark hallway and matches painted trim. The oak finish hides dust and scuffs better and blends with wood floors, which suits busy family entryways."
+    },
+    "faqs": [
+      {
+        "question": "What color is this bench?",
+        "answer": "It has a light oak wood-grain finish with a gray linen cushion."
+      },
+      {
+        "question": "How big are the cubbies?",
+        "answer": "Each of the 16 cubbies is 10.6 x 9.25 x 5.1 in."
+      },
+      {
+        "question": "How long is the bench?",
+        "answer": "It is 55.1 in. long, 11.8 in. deep and 23 in. tall."
+      }
+    ]
+  },
+  "kids-closet-organizer-costume-rack-with-mirror-white": {
+    "overview": "This is a white open wardrobe for kids: hanging rod, mirror, top shelf and three fabric drawers in a 42 in. tall MDF frame.",
+    "bestFor": "Good for nurseries, shared kids rooms and playrooms with a neutral color scheme. Not suited to teens or full-length adult clothing, since the rod sits at child height.",
+    "howToUse": "Put it together near its final spot and push it flush to the wall. Show kids which drawer holds what so tidying up becomes routine; a frequent mistake is overfilling the drawers so they sag and stop sliding.",
+    "care": "Wipe white panels promptly when they get marker or food on them, using a damp cloth and then a dry one. Harsh cleaners can dull the finish.",
+    "compare": {
+      "heading": "White vs pink kids costume rack",
+      "text": "The pink version leans toward a dress-up corner. The white version blends into any room scheme and stays useful as the everyday wardrobe once the dress-up phase passes."
+    },
+    "faqs": [
+      {
+        "question": "What are the dimensions?",
+        "answer": "It measures 23.6 x 11.8 x 42.1 in. (60 x 30 x 107 cm)."
+      },
+      {
+        "question": "How many drawers does it have?",
+        "answer": "Three removable gray fabric drawers sit in the base."
+      },
+      {
+        "question": "Is there a mirror?",
+        "answer": "Yes, a mirror is built into the side panel."
+      }
+    ]
+  },
+  "garment-rack-heavy-duty-3-rods-wire-shelves-black": {
+    "overview": "This is a heavy-duty freestanding garment rack that acts as an open closet. Three hanging sections, adjustable wire shelves and a top shelf fit in a 41.6 in. wide, 76.5 in. tall steel frame.",
+    "bestFor": "It suits apartments and bedrooms without enough closet space, seasonal wardrobe overflow and laundry rooms. It is not for anyone who wants clothes hidden from view or protected from dust.",
+    "howToUse": "Build it standing near its final spot, set shelf heights for your longest garments first, then level the feet. A common mistake is pushing shelves down unevenly; press each shelf down at all four corners so it locks flat.",
+    "care": "Dust the pipes and wipe them with a damp cloth, then dry. Check the shelf clips now and then on a fully loaded rack, and re-seat any shelf that has slipped.",
+    "compare": {
+      "heading": "Heavy duty garment rack vs a rolling single-rod rack",
+      "text": "A single-rod rolling rack is easy to move but holds one row of clothes. A three-section rack with shelves stores a whole wardrobe, shoes and boxes in one footprint, though it stays where you build it."
+    },
+    "faqs": [
+      {
+        "question": "How much weight can it hold?",
+        "answer": "The rack is rated for up to 700 lb."
+      },
+      {
+        "question": "What are the dimensions?",
+        "answer": "It is 41.6 in. wide, 15.5 in. deep and 76.5 in. tall."
+      },
+      {
+        "question": "Do I need tools to assemble it?",
+        "answer": "No. The pipes connect with clips and the shelves press into place without tools."
+      }
+    ]
+  },
+  "kids-clothes-rack-dress-up-storage-2-drawers-pink": {
+    "overview": "This is a child-height clothes rack built for dress-up storage. It has an open hanging rod, a scalloped top shelf, a side mirror and two fabric drawers in the base.",
+    "bestFor": "It suits toddlers and preschoolers with a growing costume collection and parents who want kids to put things away themselves. It is not designed for adult clothes or for kids who have outgrown a low rod.",
+    "howToUse": "Assemble, place it against a wall and secure it. Load the rod evenly and keep the drawers for small items. A common mistake is letting kids hang or climb on the rod; supervise young children around it.",
+    "care": "Dust the frame with a dry cloth and wipe marks with a damp cloth, then dry. Wash or brush the fabric drawers when they get dusty, and keep the rack out of humid rooms.",
+    "compare": {
+      "heading": "Kids rack with drawers vs a rack with an open shelf",
+      "text": "An open base shelf is quick for shoes but small accessories end up scattered. Fabric drawers hide hair clips, gloves and wands, which keeps a dress-up corner looking tidy."
+    },
+    "faqs": [
+      {
+        "question": "Does it have drawers?",
+        "answer": "Yes, two removable fabric drawers sit in the base."
+      },
+      {
+        "question": "Is there a mirror?",
+        "answer": "Yes, a mirror is mounted on the side panel."
+      },
+      {
+        "question": "Does it need assembly?",
+        "answer": "Yes, it ships flat with hardware for assembly."
+      }
+    ]
+  },
+  "clothes-rack-4-in-1-closet-organizer-shelves-hooks-black": {
+    "overview": "This is a 4-in-1 clothes rack: a coat rack, clothes rail, shoe shelf and storage shelves in one 39.4 in. wide steel frame. A side tower holds long garments while the main section takes shirts and shelves.",
+    "bestFor": "It suits bedrooms and entryways that need both hanging space and shelving but have no closet. It is not the right pick if you need a rack that rolls, since it stands on adjustable feet.",
+    "howToUse": "Plan where long and short clothes go before setting shelf heights, then build without tools and level the feet. A common mistake is stacking heavy bins on the top shelf only; put the heaviest items low to keep the rack steady.",
+    "care": "Wipe the coated steel with a damp cloth and dry it. Recheck shelf locks after the first week of use, once the frame has settled under load.",
+    "compare": {
+      "heading": "4-in-1 rack with side tower vs a 3-rod garment rack",
+      "text": "A 3-rod garment rack maximizes hanging space. The 4-in-1 layout trades one rod for a side tower with shelves and hooks, which suits people who own as many shoes, bags and folded items as hanging clothes."
+    },
+    "faqs": [
+      {
+        "question": "How much weight does it hold?",
+        "answer": "It is rated for 670 lb in total, about 90 lb per rail and 88 lb per shelf."
+      },
+      {
+        "question": "How big is it?",
+        "answer": "About 39.4 in. wide, 15.7 in. deep and 75.6 in. tall (100 x 40 x 192 cm)."
+      },
+      {
+        "question": "Do I need tools?",
+        "answer": "No. The shelves slide in and lock without a drill or wrench."
+      }
+    ]
+  },
+  "garment-rack-rolling-2-rods-3-shelves-8-hooks-black": {
+    "overview": "This is a rolling garment rack with two hanging rods, three shelves and eight hooks on a 35.4 in. wide steel frame. It works as a movable closet for a bedroom, dorm or laundry room.",
+    "bestFor": "It suits renters and anyone who needs extra hanging space that can move between rooms or be rolled aside for cleaning. It is not ideal on thick carpet, where casters roll poorly, or for people who want enclosed storage.",
+    "howToUse": "Assemble with the shelves set for your longest garments, then load the lower rod before the upper one so the rack stays balanced. A common mistake is rolling it fully loaded over thresholds; unload heavy items or lift slightly at the edge.",
+    "care": "Wipe the frame with a damp cloth and dry it. Check that the caster stems are tight every few months, especially if you move the rack often.",
+    "compare": {
+      "heading": "Rolling garment rack vs a fixed 3-rod rack",
+      "text": "A fixed rack with more rods hangs more clothes but stays put. A rolling rack with two rods and three shelves holds a bit less hanging space yet moves easily, which helps in small rooms and for cleaning behind it."
+    },
+    "faqs": [
+      {
+        "question": "How much weight can it hold?",
+        "answer": "450 lb in total, with 88 lb per shelf, 66 lb per hanging rod and 26 lb per row of hooks, spread evenly."
+      },
+      {
+        "question": "Do the wheels lock?",
+        "answer": "Yes. It has four swivel casters, and two of them lock."
+      },
+      {
+        "question": "How tall is it?",
+        "answer": "It is 78.7 in. tall, 35.4 in. wide and 15.8 in. deep."
+      }
+    ]
+  },
+  "wine-rack-bar-cabinet-2-door-glass-holder-white": {
+    "overview": "This is a white wine bar cabinet with a removable 9-bottle wine rack, a stemware holder and two side cabinets. It is about 47 inches long and 34 inches tall, sized as a buffet or coffee bar.",
+    "bestFor": "Dining rooms, kitchens and entryways that need a sideboard with a small wine and glass station. It is not built for large collections; it stores 9 bottles in the rack.",
+    "howToUse": "Assemble it close to its final spot, since the package is heavy, and have two people lift it into place. Level it on the floor before loading. A common mistake is placing a heavy espresso machine near one edge of the top; center heavy items.",
+    "care": "Dust and wipe with a dry or slightly damp cloth and dry it right away. Standing water, steam from a coffee machine without a mat and direct sun wear the finish on MDF and particle board.",
+    "compare": {
+      "heading": "Wine bar cabinet vs freestanding wine rack",
+      "text": "A wine bar cabinet stores a few bottles plus glasses, plates and bar tools behind doors, and doubles as a buffet. A freestanding wine rack holds many more bottles in less floor space, but offers no closed storage or serving surface."
+    },
+    "faqs": [
+      {
+        "question": "How many bottles does it hold?",
+        "answer": "The removable wine rack has 9 slots."
+      },
+      {
+        "question": "What are the dimensions?",
+        "answer": "About 47.2 x 15.4 x 34.3 inches (120 x 39 x 87 cm)."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "MDF and particle board."
+      }
+    ]
+  },
+  "wine-rack-cabinet-35-bottle-wrought-iron-lockable-black": {
+    "overview": "This is a black wrought iron wine cabinet that holds 35 bottles behind a lockable scrollwork door. It measures 17.5 x 14 x 38.5 inches and holds up to 65 lb.",
+    "bestFor": "Homes with children or shared spaces where wine and spirits should be latched away, and anyone who likes an old-world look in a dining room or bar. It is not a climate-controlled cooler and does not protect bottles from light.",
+    "howToUse": "Assemble it on a level floor, check the door swings and latches freely, then load the lower cradles first. Add your own padlock to the latch if you want it locked. A common mistake is filling only the top rows, which makes a narrow 38.5 inch cabinet less steady.",
+    "care": "Dust it with a dry cloth and wipe any spills right away, then dry. Damp rooms and water left on the iron can lead to marks on the finish.",
+    "compare": {
+      "heading": "Lockable iron wine cabinet vs open wine rack",
+      "text": "A lockable cabinet keeps bottles behind a door and adds a decorative piece, but you open the door each time. An open rack is quicker to load and usually cheaper per bottle, but offers no way to keep bottles out of reach."
+    },
+    "faqs": [
+      {
+        "question": "How many bottles does it hold?",
+        "answer": "35 bottles, each in its own round cradle about 4 inches across."
+      },
+      {
+        "question": "Does it lock?",
+        "answer": "The door has a slide-lock latch that takes a padlock. The padlock is not included."
+      },
+      {
+        "question": "How big is it?",
+        "answer": "17.5 x 14 x 38.5 inches (44.5 x 35.5 x 98 cm)."
+      }
+    ]
+  },
   "bathroom-organizer-slim-cabinet-31-5-inch-white": {
     "overview": "This is a slim white bathroom organizer cabinet, 7.9 x 7.1 x 31.5 in., with an open top compartment and a door cabinet holding 2 adjustable shelves.",
     "bestFor": "Small bathrooms with a narrow gap next to the toilet, sink or tub. It suits toiletries, cotton pads and spare toilet paper. It is not sized for bath towels or large bottles of cleaning supplies.",
