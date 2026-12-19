@@ -56,12 +56,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "kitchen-dining": {
     "seoTitle": "Kitchen Organizers, Spice Racks & Bread Boxes",
-    "seoDescription": "Shop 31 spice racks, bread boxes, kitchen carts and cabinet organizers at Sesoris, priced $20.99 to $116.99. Every item ships from a US warehouse to US addres",
-    "intro": "Kitchen & Pantry at Sesoris is a collection of 31 spice racks, bread boxes, kitchen carts and cabinet organizers, priced from $20.99 to $116.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 42 spice racks, bread boxes, kitchen carts and cabinet organizers at Sesoris, priced $20.99 to $116.99. Every item ships from a US warehouse to US addres",
+    "intro": "Kitchen & Pantry at Sesoris is a collection of 42 spice racks, bread boxes, kitchen carts and cabinet organizers, priced from $20.99 to $116.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Kitchen & Pantry collection",
-        "text": "The collection covers spice racks, bread boxes, kitchen carts and cabinet organizers. Examples include the Rotating Snack Tray Food Storage Container, 6 Compartments ($20.99), the Over-the-Door Pantry Organizer, 8 Tier ($44.99), the Wine Rack Cabinet, 35 Bottle Wrought Iron, Lockable, Black ($116.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers spice racks, bread boxes, kitchen carts and cabinet organizers. Examples include the Rotating Snack Tray Food Storage Container, 6 Compartments ($20.99), the Slide-Out Cabinet Drawer, Black Steel ($49.99), the Wine Rack Cabinet, 35 Bottle Wrought Iron, Lockable, Black ($116.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -79,7 +79,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Kitchen & Pantry?",
-        "answer": "There are 31 products in stock in this collection right now, priced from $20.99 to $116.99."
+        "answer": "There are 42 products in stock in this collection right now, priced from $20.99 to $116.99."
       }
     ],
     "relatedCategories": [
@@ -158,12 +158,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "closet-storage": {
     "seoTitle": "Closet Organizers, Garment Racks & Wardrobes",
-    "seoDescription": "Shop 8 garment racks, wardrobes, closet shelves and clothes storage at Sesoris, priced $16.99 to $92.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Closet & Wardrobe at Sesoris is a collection of 8 garment racks, wardrobes, closet shelves and clothes storage, priced from $16.99 to $92.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 9 garment racks, wardrobes, closet shelves and clothes storage at Sesoris, priced $16.99 to $92.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Closet & Wardrobe at Sesoris is a collection of 9 garment racks, wardrobes, closet shelves and clothes storage, priced from $16.99 to $92.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Closet & Wardrobe collection",
-        "text": "The collection covers garment racks, wardrobes, closet shelves and clothes storage. Examples include the Compression Storage Bag for Bedding, Medium, Gray ($16.99), the Garment Rack on Wheels, 2 Rods, 3 Shelves, 8 Hooks, Black ($77.99), the Clothes Rack 4-in-1 with Shelves and Hooks, Black ($92.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers garment racks, wardrobes, closet shelves and clothes storage. Examples include the Compression Storage Bag for Bedding, Medium, Gray ($16.99), the Portable Wardrobe Closet, 8 Shelves, 49 in., Black ($41.99), the Clothes Rack 4-in-1 with Shelves and Hooks, Black ($92.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -181,7 +181,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Closet & Wardrobe?",
-        "answer": "There are 8 products in stock in this collection right now, priced from $16.99 to $92.99."
+        "answer": "There are 9 products in stock in this collection right now, priced from $16.99 to $92.99."
       }
     ],
     "relatedCategories": [
@@ -226,8 +226,8 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "bathroom-storage": {
     "seoTitle": "Bathroom Cabinets, Shower Caddies & Storage",
-    "seoDescription": "Shop 9 bathroom cabinets, shower caddies and toilet paper storage at Sesoris, priced $17.99 to $65.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Bathroom Storage at Sesoris is a collection of 9 bathroom cabinets, shower caddies and toilet paper storage, priced from $17.99 to $65.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 10 bathroom cabinets, shower caddies and toilet paper storage at Sesoris, priced $17.99 to $65.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Bathroom Storage at Sesoris is a collection of 10 bathroom cabinets, shower caddies and toilet paper storage, priced from $17.99 to $65.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Bathroom Storage collection",
@@ -249,7 +249,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Bathroom Storage?",
-        "answer": "There are 9 products in stock in this collection right now, priced from $17.99 to $65.99."
+        "answer": "There are 10 products in stock in this collection right now, priced from $17.99 to $65.99."
       }
     ],
     "relatedCategories": [
@@ -260,12 +260,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "laundry-room": {
     "seoTitle": "Laundry Hampers, Laundry Carts & Baskets",
-    "seoDescription": "Shop 3 laundry hampers, laundry carts and drying racks at Sesoris, priced $35.99 to $136.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Laundry Room at Sesoris is a collection of 3 laundry hampers, laundry carts and drying racks, priced from $35.99 to $136.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 5 laundry hampers, laundry carts and drying racks at Sesoris, priced $35.99 to $136.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Laundry Room at Sesoris is a collection of 5 laundry hampers, laundry carts and drying racks, priced from $35.99 to $136.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Laundry Room collection",
-        "text": "The collection covers laundry hampers, laundry carts and drying racks. Examples include the Foldable Laundry Hamper with Lid, Brown ($35.99), the Laundry Hamper with Shelf, 2 Pull-Out Bags, 24.3 Gal ($42.99), the Laundry Basket Cart on Wheels, Wire, 4.5 Bushel, Chrome ($136.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers laundry hampers, laundry carts and drying racks. Examples include the Foldable Laundry Hamper with Lid, Brown ($35.99), the Clothes Drying Rack, 4-Tier Rolling, 24 Rods and Side Wings ($43.99), the Laundry Basket Cart on Wheels, Wire, 4.5 Bushel, Chrome ($136.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -283,7 +283,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Laundry Room?",
-        "answer": "There are 3 products in stock in this collection right now, priced from $35.99 to $136.99."
+        "answer": "There are 5 products in stock in this collection right now, priced from $35.99 to $136.99."
       }
     ],
     "relatedCategories": [
@@ -294,12 +294,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "garage-storage": {
     "seoTitle": "Garage Shelving & Tool Organizers",
-    "seoDescription": "Shop 6 garage shelving, wall racks and tool organizers at Sesoris, priced $28.99 to $129.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Garage & Tools at Sesoris is a collection of 6 garage shelving, wall racks and tool organizers, priced from $28.99 to $129.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 12 garage shelving, wall racks and tool organizers at Sesoris, priced $28.99 to $206.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Garage & Tools at Sesoris is a collection of 12 garage shelving, wall racks and tool organizers, priced from $28.99 to $206.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Garage & Tools collection",
-        "text": "The collection covers garage shelving, wall racks and tool organizers. Examples include the Tool Organizer Wall Rack, 49.5 in., 3 Rails and 9 Hooks ($28.99), the Wire Garage Storage Shelves, 4 ft, Set of 2, White ($54.99), the Garage Storage Wall Shelves, 1.64 x 4 ft, 2-Tier, Black ($129.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers garage shelving, wall racks and tool organizers. Examples include the Tool Organizer Wall Rack, 49.5 in., 3 Rails and 9 Hooks ($28.99), the Wire Shelving Unit, 4 Tier, 46 x 17.7 x 65 in., Wheels ($107.99), the Rolling Tool Chest, 5 Drawers, 20.8 in., Green and Black ($206.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -317,7 +317,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Garage & Tools?",
-        "answer": "There are 6 products in stock in this collection right now, priced from $28.99 to $129.99."
+        "answer": "There are 12 products in stock in this collection right now, priced from $28.99 to $206.99."
       }
     ],
     "relatedCategories": [
@@ -328,12 +328,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "home-office": {
     "seoTitle": "Desk Organizers & Monitor Stands",
-    "seoDescription": "Shop 1 desk organizers, monitor stands and drawer organizers at Sesoris, priced $28.99 to $28.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Home Office at Sesoris is a collection of 1 desk organizers, monitor stands and drawer organizers, priced from $28.99 to $28.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 4 desk organizers, monitor stands and drawer organizers at Sesoris, priced $17.99 to $163.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Home Office at Sesoris is a collection of 4 desk organizers, monitor stands and drawer organizers, priced from $17.99 to $163.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Home Office collection",
-        "text": "The collection covers desk organizers, monitor stands and drawer organizers. Examples include the Mesh Desk Organizer with Drawer, 9 Compartments, Green ($28.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers desk organizers, monitor stands and drawer organizers. Examples include the Foldable Laptop Stand, Aluminum, 7 Heights, Black ($17.99), the Rolling File Cabinet, 2 Drawers, Wood Printer Stand ($79.99), the Lateral File Cabinet, 2 Drawers, Steel with Lock, Black ($163.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -351,7 +351,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Home Office?",
-        "answer": "There are 1 products in stock in this collection right now, priced from $28.99 to $28.99."
+        "answer": "There are 4 products in stock in this collection right now, priced from $17.99 to $163.99."
       }
     ],
     "relatedCategories": [
@@ -362,12 +362,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "kids-toy-storage": {
     "seoTitle": "Toy Storage, Kids Bookshelves & Costume Racks",
-    "seoDescription": "Shop 7 toy storage, kids bookshelves and costume racks at Sesoris, priced $57.99 to $95.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Kids & Toy Storage at Sesoris is a collection of 7 toy storage, kids bookshelves and costume racks, priced from $57.99 to $95.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 8 toy storage, kids bookshelves and costume racks at Sesoris, priced $53.99 to $95.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Kids & Toy Storage at Sesoris is a collection of 8 toy storage, kids bookshelves and costume racks, priced from $53.99 to $95.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Kids & Toy Storage collection",
-        "text": "The collection covers toy storage, kids bookshelves and costume racks. Examples include the Kids Closet Organizer Cube Wardrobe, 12 Cubes, Blue ($57.99), the Kids Clothes Rack Dress-Up Storage with 2 Drawers, Pink ($84.99), the Kids Closet Organizer Costume Rack with Mirror, White ($95.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers toy storage, kids bookshelves and costume racks. Examples include the Stuffed Animal Storage Bookshelf with Fabric Bin, White ($53.99), the Kids Clothes Rack Dress-Up Storage with 2 Drawers, Pink ($84.99), the Kids Closet Organizer Costume Rack with Mirror, White ($95.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -385,7 +385,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Kids & Toy Storage?",
-        "answer": "There are 7 products in stock in this collection right now, priced from $57.99 to $95.99."
+        "answer": "There are 8 products in stock in this collection right now, priced from $53.99 to $95.99."
       }
     ],
     "relatedCategories": [

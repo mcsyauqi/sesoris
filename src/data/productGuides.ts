@@ -35,6 +35,606 @@ export interface ProductGuide {
  *    published shipping and returns policy, not from an outside claim.
  */
 export const productGuides: Record<string, ProductGuide> = {
+  "bike-rack-floor-stand-3-bikes-galvanized-steel": {
+    "overview": "This is a galvanized steel floor bike rack that holds 3 bikes upright by their front or rear wheel. It is a simple way to stop bikes from tipping over in a garage or shed.",
+    "bestFor": "It suits households with 2 or 3 bikes in the 22 to 28 in. wheel range, including older kids' bikes and adult road or hybrid bikes. It is not a fit for fat-tire bikes, most 29 in. mountain bikes or anyone who wants bikes off the floor.",
+    "howToUse": "Bolt the loops to the base rails on a flat surface, then place the rack where bikes can roll straight in. Anchor it to the floor if the bikes are heavy or the floor is smooth. A common mistake is pushing tires wider than 2.15 in. into the slots, which can scuff the rim or tire.",
+    "care": "Wipe off mud, water and road salt after wet rides and let the rack dry. Standing water and salt are what shorten the life of galvanized steel. Recheck the bolts every few months.",
+    "compare": {
+      "heading": "Floor bike rack vs vertical bike stand",
+      "text": "A floor rack is fast to use because you just roll the wheel in, and it works for kids who cannot lift a bike. A vertical stand saves floor space by standing bikes up on end, but you have to lift the front wheel. Choose the floor rack for daily use and mixed family bikes."
+    },
+    "faqs": [
+      {
+        "question": "What wheel sizes does this bike rack fit?",
+        "answer": "Bikes with 22 to 28 in. wheels and tires up to about 2.15 in. wide."
+      },
+      {
+        "question": "How big is the rack?",
+        "answer": "About 29.4 in. long, 13.5 in. deep and 10.9 in. tall (74.6 x 34.3 x 27.6 cm)."
+      },
+      {
+        "question": "Does it need to be bolted down?",
+        "answer": "No, it can stand freely, but floor screws and wall plugs are included if you want to anchor it."
+      }
+    ]
+  },
+  "bike-rack-freestanding-5-bikes-adjustable-hooks-black": {
+    "overview": "This is a freestanding steel bike rack that hangs up to 5 bikes vertically by the front wheel. It is a garage or shed storage frame for households with several bikes and no good wall to drill into.",
+    "bestFor": "It suits families and riders with 3 to 5 bikes who want them off the floor in a garage, shed or basement. It is not a good fit for low ceilings, since hooks reach about 79 in., or for heavy e-bikes that riders cannot lift by the front wheel.",
+    "howToUse": "Build the frame on a level floor and set the hooks at alternating heights before loading. Lift each bike by the front wheel onto a hook so the rear tire rests on the lower bar. A common mistake is setting all hooks at the same height, which makes handlebars and pedals collide.",
+    "care": "Wipe the frame and hooks with a damp cloth and dry them. Mud, standing water and overloading a single hook past about 60 lb are what shorten its life. Retighten bolts every few months.",
+    "compare": {
+      "heading": "Freestanding 5-bike rack vs floor bike rack",
+      "text": "A floor rack holds bikes upright by one wheel and takes a strip of floor about the length of the bikes. This freestanding rack hangs bikes vertically, so 5 bikes need far less floor depth, but you must lift each bike onto a hook. Choose the vertical rack when floor space matters most."
+    },
+    "faqs": [
+      {
+        "question": "How many bikes can this rack hold?",
+        "answer": "Up to 5 bikes, one per hook."
+      },
+      {
+        "question": "How much weight can each hook hold?",
+        "answer": "About 60 lb (27 kg) per hook and about 300 lb (136 kg) in total."
+      },
+      {
+        "question": "Can the hook height be changed?",
+        "answer": "Yes, the hooks adjust from about 15 to 79 in. (38 to 200.7 cm) high and slide along the frame."
+      }
+    ]
+  },
+  "bike-rack-freestanding-vertical-4-bikes-black": {
+    "overview": "This is a freestanding vertical bike rack that hangs up to 4 bikes by their frames on a floor-standing steel pole. It stores bikes upright in a small footprint without any wall mounting.",
+    "bestFor": "It suits renters, apartment dwellers and families with 2 to 4 adult or teen bikes who are short on floor space. It is not ideal for very heavy e-bikes, since the rack's total rating is about 154 lb, or for low ceilings under about 7.5 ft.",
+    "howToUse": "Assemble the base and pole on a level floor, then set the arms at heights that clear the bike below. Hang the heaviest bike on the lower level and load both sides so the rack stays balanced. A common mistake is loading all bikes on one side, which can make the rack tip.",
+    "care": "Wipe dust and road grime from the pole and arms with a damp cloth and dry it. Recheck the arm locks and base bolts every few months. Moisture left on the base and overloading past the rated weight are what shorten its life.",
+    "compare": {
+      "heading": "Freestanding vertical rack vs wall-mounted bike hooks",
+      "text": "Wall hooks are cheaper and take no floor space, but they need studs and leave holes. A freestanding vertical rack holds several bikes on one pole, can be moved when you rearrange, and suits renters. Choose wall hooks for a permanent garage setup and the freestanding rack when drilling is not an option."
+    },
+    "faqs": [
+      {
+        "question": "How many bikes does this rack hold?",
+        "answer": "Up to 4 bikes, two on each level, with about 154 lb (70 kg) total load."
+      },
+      {
+        "question": "How tall is the rack?",
+        "answer": "About 85.4 in. (217 cm) tall on a 29.5 x 29.1 in. base."
+      },
+      {
+        "question": "Do I need to drill into the wall?",
+        "answer": "No, the rack is freestanding on its own base."
+      }
+    ]
+  },
+  "file-cabinet-lateral-2-drawer-steel-lockable-black": {
+    "overview": "This is a 2-drawer steel lateral file cabinet with a single key lock for both drawers. It stores hanging files side to side, so it is wider and shorter than a vertical cabinet and fits under a window or beside a desk.",
+    "bestFor": "It suits home offices and small businesses with years of tax records, client files or legal-size paperwork to lock away. It is not meant to roll around, and it is too wide for a narrow under-desk gap.",
+    "howToUse": "Set the cabinet on a level floor, adjust the hanging rods for your folder size, and fill the bottom drawer first. A common mistake is overfilling the top drawer while the bottom is empty, which makes the cabinet less stable.",
+    "care": "Wipe the steel with a damp cloth and dry it. Keep the slides free of paper clips and dust, and do not exceed about 110 lb per drawer, since overloading is what wears the slides fastest.",
+    "compare": {
+      "heading": "Lateral vs vertical file cabinet",
+      "text": "A vertical file cabinet is narrow and deep, so it fits beside a desk but you reach into a long drawer. A lateral cabinet like this one is wide and shallow, files sit side to side and the top doubles as a printer or credenza surface. Choose lateral when wall space is easier to find than floor depth."
+    },
+    "faqs": [
+      {
+        "question": "What file sizes fit in this cabinet?",
+        "answer": "Letter, legal, A4 and F4 hanging folders, using the adjustable hanging rods."
+      },
+      {
+        "question": "How much weight can each drawer hold?",
+        "answer": "About 110 lb (50 kg) per drawer and about 220 lb (100 kg) in total."
+      },
+      {
+        "question": "Do both drawers lock?",
+        "answer": "Yes, one lock with 2 keys secures both drawers at once."
+      }
+    ]
+  },
+  "file-cabinet-rolling-2-drawer-wood-printer-stand": {
+    "overview": "This is a compact rolling file cabinet with 2 drawers and a top that holds a printer. It is a small home office filing and printer solution that tucks under a desk.",
+    "bestFor": "It suits remote workers, students and small home offices with a few drawers' worth of files and a desktop printer. It is not suited to heavy archives or legal-size folders, and it does not have a drawer lock.",
+    "howToUse": "Follow the pre-marked parts during assembly, set the hanging rails to letter or A4 width, and lock the front casters once it is in place. A common mistake is putting a large office printer on top; keep it to a desktop model.",
+    "care": "Wipe with a soft damp cloth and dry it right away. Water soaking into panel edges and overloaded drawers are what shorten the life of engineered wood furniture.",
+    "compare": {
+      "heading": "Rolling wood file cabinet vs fabric file cart",
+      "text": "A fabric file cart is lighter and cheaper but sags with heavy files and cannot hold a printer. A wood rolling cabinet has rigid drawers and a solid top for a printer, but it weighs more and needs assembly. Choose wood when the cabinet will also be your printer stand."
+    },
+    "faqs": [
+      {
+        "question": "What size is this file cabinet?",
+        "answer": "About 15.7 in. wide, 16.5 in. deep and 27.6 in. tall (40 x 42 x 70 cm)."
+      },
+      {
+        "question": "What folders fit the hanging rails?",
+        "answer": "The rails adjust for letter size (12.2 in.) and A4 (13 in.) hanging folders."
+      },
+      {
+        "question": "Can it be kept from rolling?",
+        "answer": "Yes, it has 5 swivel casters and the front casters lock."
+      }
+    ]
+  },
+  "laptop-stand-foldable-aluminum-7-heights-black": {
+    "overview": "This is a compact foldable laptop stand made of aluminum that lifts a laptop or tablet to one of 7 heights. It is built for people who work from more than one spot and want a raised screen without a bulky riser.",
+    "bestFor": "It suits remote workers, students and travelers with laptops from 8 to 16 in. who carry their setup around. It is not the right pick if you want a solid platform for a heavy 17 in. gaming laptop or a stand that holds a monitor on top.",
+    "howToUse": "Open both arms fully before setting the laptop down, then choose the same height notch on each side so the stand sits level. Rest the laptop's bottom edge against the front lips. A common mistake is typing directly on a laptop raised to the top setting, which strains the wrists; use an external keyboard at higher settings.",
+    "care": "Wipe the frame with a soft cloth. Dust and oil on the silicone pads reduce grip, so clean them with a damp cloth and let them dry. Do not force the hinges past their stops, and fold the stand before packing it so the arms are not bent in a bag.",
+    "compare": {
+      "heading": "Foldable aluminum stand vs solid desk riser",
+      "text": "A foldable stand like this one weighs about half a pound and goes in a bag, but it only supports the laptop at its edges. A solid riser gives a full platform and room underneath for a keyboard, but it stays on one desk. Choose the foldable stand if you move between rooms or offices."
+    },
+    "faqs": [
+      {
+        "question": "What laptop sizes does this stand fit?",
+        "answer": "It is designed for laptops and notebooks from 8 to 16 in. and also holds tablets, phones and books."
+      },
+      {
+        "question": "How high does it raise the laptop?",
+        "answer": "It has 7 height settings from about 2 to 5.7 in. (5 to 14.5 cm)."
+      },
+      {
+        "question": "How much does the stand weigh?",
+        "answer": "About 7.9 oz (224 g), and it folds flat so it fits in a laptop bag."
+      }
+    ]
+  },
+  "toilet-paper-holder-stand-with-storage-box-black": {
+    "overview": "This is a freestanding toilet paper holder stand with a roll arm, 2 spare roll posts and a lidded box on top. It replaces a wall-mounted holder and a separate shelf in one piece.",
+    "bestFor": "It suits renters, small bathrooms and anyone who wants spare rolls and wipes within reach without drilling. It is not ideal for homes with toddlers or large dogs who may knock over a freestanding stand.",
+    "howToUse": "Assemble the poles tightly, set the stand on a flat floor close enough to reach while seated, and load the spares on the base posts. A common mistake is leaving the pole joints loose, which makes the top box wobble.",
+    "care": "Wipe with a damp cloth and dry it, especially near the shower or a wet floor. Abrasive pads and standing water are what wear the black finish. Retighten the poles if the stand starts to lean.",
+    "compare": {
+      "heading": "Freestanding toilet paper stand vs wall-mounted holder",
+      "text": "A wall-mounted holder takes no floor space but needs drilling and holds only one roll. A freestanding stand moves anywhere, holds spares and adds a small storage box, but it uses a little floor next to the toilet. Choose the stand when drilling is not an option or you want spares at hand."
+    },
+    "faqs": [
+      {
+        "question": "How many rolls does this stand hold?",
+        "answer": "One roll on the side arm and two spare rolls on the base posts."
+      },
+      {
+        "question": "Does it need to be mounted on the wall?",
+        "answer": "No, it is freestanding and sits on non-slip silicone feet."
+      },
+      {
+        "question": "What is the top box for?",
+        "answer": "It has a lift-up lid and holds small items such as wipes, a phone or toiletries."
+      }
+    ]
+  },
+  "tool-cabinet-rolling-7-drawer-24-inch-red": {
+    "overview": "This is a 24 in. rolling tool cabinet with 7 lockable drawers on ball-bearing slides. It turns a pile of hand tools into a sorted, mobile cabinet for a home garage.",
+    "bestFor": "It suits DIYers and car hobbyists with a growing set of sockets, wrenches and pliers. It is not built for storing large power tools, since the deepest drawers are about 3.1 in., and it is not a professional shop's full-size roll cabinet.",
+    "howToUse": "Mount the casters and handle, set the braking casters where you push from, and line each drawer. Group tools by drawer so the top drawers hold small items. A common mistake is loading the top drawers heaviest, which makes the cabinet tip-prone when drawers are open.",
+    "care": "Wipe the cabinet with a damp cloth and dry it. Metal shavings and grit in the slides and spilled solvents on the paint are what wear it fastest, so vacuum drawers now and then.",
+    "compare": {
+      "heading": "7-drawer tool cabinet vs 5-drawer tool chest",
+      "text": "A 5-drawer chest usually has deeper drawers for bulkier tools. A 7-drawer cabinet trades depth for more shallow drawers, which keeps sockets and wrenches in single layers that are easier to find. Choose 7 drawers if your collection is mostly hand tools."
+    },
+    "faqs": [
+      {
+        "question": "How big is this tool cabinet?",
+        "answer": "About 24.4 in. wide, 13 in. deep and 29.6 in. tall (62 x 33 x 75.2 cm)."
+      },
+      {
+        "question": "How deep are the drawers?",
+        "answer": "The top 2 drawers are about 2 in. deep and the lower 5 are about 3.1 in. deep, all about 20.8 x 10.8 in."
+      },
+      {
+        "question": "Can it be locked in place?",
+        "answer": "Yes, 2 of its 4 swivel casters have brakes, and a key lock secures the drawers."
+      }
+    ]
+  },
+  "tool-chest-rolling-5-drawer-20-inch-green": {
+    "overview": "This is a compact rolling tool chest with 5 lockable steel drawers on ball-bearing slides. It brings a home tool collection together in one cabinet you can move around the garage.",
+    "bestFor": "It suits DIYers, car hobbyists and homeowners whose tools have outgrown a carry box. It is not sized for a professional mechanic's full set of large power tools or long pry bars, and it is not a bench-height workbench.",
+    "howToUse": "Attach the casters and handle, set the two braking casters at the front, and load heavy tools low. Close all drawers before turning the key. A common mistake is filling the top drawers with heavy sockets, which makes the chest top-heavy when you roll it.",
+    "care": "Wipe the body with a damp cloth and dry it. Grit in the slides and standing moisture are what wear the chest fastest, so vacuum the drawers now and then and keep it off wet floors.",
+    "compare": {
+      "heading": "Rolling tool chest vs plastic tool box",
+      "text": "A plastic tool box is light and cheap to carry to a job, but tools pile on top of each other. A steel rolling chest keeps tools sorted in shallow drawers you can see at once and locks them up, but it stays in the shop. Choose the chest when you have more tools than a box can sort."
+    },
+    "faqs": [
+      {
+        "question": "How big is this tool chest?",
+        "answer": "About 20.8 in. wide, 13 in. deep and 28.9 in. tall (52.8 x 33 x 73.4 cm)."
+      },
+      {
+        "question": "Do the drawers lock?",
+        "answer": "Yes, one key lock secures all 5 drawers when they are fully closed."
+      },
+      {
+        "question": "Can it be locked in place?",
+        "answer": "Yes, it has 4 swivel casters and 2 of them have brakes."
+      }
+    ]
+  },
+  "wire-shelving-unit-4-tier-46-inch-with-wheels-black": {
+    "overview": "This is a 46 in. wide, 4-tier wire shelving unit on casters rated for about 200 lb per shelf. It is a rolling storage rack for garages, pantries and basements that need more width than a standard 36 in. unit.",
+    "bestFor": "It suits homeowners storing bins, tools, paint, small appliances or bulk food who want to move the rack for cleaning. It is not the best pick for very narrow closets or for small items that can slip through wire gaps without shelf liners.",
+    "howToUse": "Assemble the posts, decide the shelf heights, and clamp the sleeves at matching marks on all 4 posts so each shelf sits level. Lock the 2 braking casters once the rack is in place. A common mistake is loading a single shelf with more than about 200 lb or concentrating the weight in one corner.",
+    "care": "Wipe the wire with a damp cloth and dry it. Standing water and road salt from cars are what cause rust in garages, so keep it away from puddles. Check that the clamps are still seated after moving the rack.",
+    "compare": {
+      "heading": "Wire shelving vs plastic shelving",
+      "text": "Plastic shelving does not rust and suits damp sheds, but each shelf holds far less and can bow over time. Wire shelving holds much more weight, lets air circulate and is easy to see through, but small items need a liner. Choose wire for heavier loads in a dry garage or pantry."
+    },
+    "faqs": [
+      {
+        "question": "How much weight can each shelf hold?",
+        "answer": "About 200 lb (90.7 kg) per shelf when evenly distributed, about 800 lb total."
+      },
+      {
+        "question": "What are the dimensions?",
+        "answer": "About 46.06 in. wide, 17.7 in. deep and 64.96 in. tall (117 x 45 x 165 cm)."
+      },
+      {
+        "question": "Does it need tools to assemble?",
+        "answer": "No, the posts screw together and the shelves clamp onto the posts."
+      }
+    ]
+  },
+  "portable-wardrobe-closet-8-shelves-49-inch-black": {
+    "overview": "This is a freestanding fabric wardrobe closet with a steel frame. It combines one hanging section with 8 shelves and closes with a zippered dust cover.",
+    "bestFor": "It suits renters, dorm rooms and guest rooms that need closet space without installing anything. It is not built for heavy winter coats in bulk or for a garage, where a metal garment rack holds more weight.",
+    "howToUse": "Lay out the tubes and connectors, build the frame from the bottom up, set the shelf panels, then fit the cover and zip it. A common mistake is pushing every tube fully into its connector before the frame is square; leave a little play, square it up, then press the joints firm.",
+    "care": "Wipe shelves and cover with a damp cloth and let them dry. Overloading one shelf or the rod is what bends the tubes and stretches the fabric, so spread the weight.",
+    "compare": {
+      "heading": "Fabric wardrobe closet vs an open garment rack",
+      "text": "An open rack is quicker to reach into and usually holds heavier loads. A covered fabric wardrobe hides clutter and keeps dust off clothes, which matters in a bedroom where the closet is always in view."
+    },
+    "faqs": [
+      {
+        "question": "How big is this wardrobe closet?",
+        "answer": "It measures 49.2 x 17 x 70.9 in. (125 x 43.2 x 180 cm) when assembled."
+      },
+      {
+        "question": "Do I need tools to assemble it?",
+        "answer": "No. The steel tubes push into plastic connectors by hand."
+      },
+      {
+        "question": "How many shelves does it have?",
+        "answer": "It has 8 fabric shelves plus one hanging rod in the center section."
+      }
+    ]
+  },
+  "clothes-drying-rack-2-tier-foldable-21-rods-white": {
+    "overview": "This is a freestanding 2-tier gullwing clothes drying rack. It gives 21 rods of hanging space with sock clips and folds flat when you are done.",
+    "bestFor": "It suits apartments and laundry rooms where clothes are air-dried to save dryer wear, including delicates and activewear. It is not meant for a full load of heavy wet jeans and towels at once; the frame is rated for 22 lb.",
+    "howToUse": "Unfold the legs until they lock, raise each wing to the angle you want, then hang longer items on the wings and small pieces on the lower tier. A common mistake is loading only one wing, which can tip a light rack; balance both sides.",
+    "care": "Wipe the tubes and clips with a cloth. Leaving the rack outdoors in rain or loading it past its 22 lb rating is what loosens the plastic joints.",
+    "compare": {
+      "heading": "Gullwing drying rack vs a tower drying rack",
+      "text": "A gullwing rack spreads clothes wide and low, which dries large items like sheets faster. A tower rack takes less floor space and often has wheels, but its tiers sit closer together, so thick pieces dry more slowly."
+    },
+    "faqs": [
+      {
+        "question": "How much weight can the rack hold?",
+        "answer": "It is rated for up to 22 lb (10 kg) of laundry."
+      },
+      {
+        "question": "How tall can the wings go?",
+        "answer": "The drying height adjusts from about 30.5 in. up to 44.5 in. (113 cm)."
+      },
+      {
+        "question": "Does it fold for storage?",
+        "answer": "Yes. It folds flat to about 41.3 x 25.6 x 3.1 in."
+      }
+    ]
+  },
+  "clothes-drying-rack-4-tier-rolling-24-rods": {
+    "overview": "This is a tall rolling clothes drying rack with four tiers and two side wings. It holds a full load of air-dried laundry and folds flat afterward.",
+    "bestFor": "It suits households that air-dry most of their laundry and want to move the rack between a laundry room, bedroom and balcony. It is less handy for drying long sheets flat, which fit better on a wide gullwing rack.",
+    "howToUse": "Unfold the frame, open each tier until it clicks, lock the two braked casters, then hang shirts on hangers from the wing hooks and lay or drape smaller items on the tiers. A common mistake is loading the top tier heavily while the lower tiers are empty, which makes the tower top-heavy.",
+    "care": "Wipe the rods with a cloth and dry the joints if water collects. Rolling it over door thresholds with a full load is what strains the casters, so move it empty when you can.",
+    "compare": {
+      "heading": "Tower drying rack vs a gullwing drying rack",
+      "text": "A tower rack takes less floor space and rolls on casters, which suits small laundry rooms. A gullwing rack is lower and wider, so bulky items spread out more and dry faster, but it takes more floor."
+    },
+    "faqs": [
+      {
+        "question": "How much does it hold?",
+        "answer": "The frame is rated for up to 77 lb (35 kg) across 24 rods and 14 wing hooks."
+      },
+      {
+        "question": "Can it be moved while loaded?",
+        "answer": "It rolls on four 360 degree casters, and two of them lock to hold it in place."
+      },
+      {
+        "question": "How big is it folded?",
+        "answer": "About 29 x 19.7 x 67.5 in. (73.6 x 50 x 171.5 cm)."
+      }
+    ]
+  },
+  "stuffed-animal-storage-bookshelf-with-fabric-bin-white": {
+    "overview": "This is a child-height storage unit built around a tall wire basket for stuffed animals. Two open shelves and a fabric bin beside it hold books and smaller toys.",
+    "bestFor": "It suits a nursery, playroom or shared kids room where plush toys pile up and children should be able to tidy up themselves. It is not a large bookcase; if you mostly store books, a taller front-facing bookshelf holds more.",
+    "howToUse": "Build the frame on the floor, add the shelves and basket, then fix it to the wall with the anti-tip kit before loading it. A common mistake is skipping the wall strap because the unit is low; kids pull on baskets, so always anchor it.",
+    "care": "Wipe the frame with a damp cloth and spot clean the fabric bin. Overfilling the bin with heavy toys is what stretches the fabric, so keep heavy blocks on the shelves instead.",
+    "compare": {
+      "heading": "Stuffed animal storage basket vs a hanging toy net",
+      "text": "A hanging net costs less and uses corner wall space, but toys are hard for kids to reach and get back in. A floor basket with shelves lets children grab and return toys on their own and adds book storage."
+    },
+    "faqs": [
+      {
+        "question": "How big is the storage unit?",
+        "answer": "It measures 33.31 x 11.81 x 32.28 in. (84.6 x 30 x 82 cm)."
+      },
+      {
+        "question": "Does it come with an anti-tip kit?",
+        "answer": "Yes. An anti-tip kit is included to secure the unit to the wall."
+      },
+      {
+        "question": "What goes in the fabric bin?",
+        "answer": "The beige fabric bin sits in the lower section and holds small toys, blocks or art supplies."
+      }
+    ]
+  },
+  "bakers-rack-23-6-inch-12-hooks-gray-black": {
+    "overview": "This is a tall, narrow bakers rack, 23.6 inches wide and 63.7 inches high, with a worktop, adjustable shelves and 12 hooks. It turns a small corner into a coffee or microwave station.",
+    "bestFor": "Apartments and small kitchens that need vertical storage in a narrow spot. It is not meant for large countertop microwaves wider than about 22 inches or for heavy stand mixers on the upper shelf.",
+    "howToUse": "Assemble on the floor, set the shelf heights, stand it up and fix the anti-tip strap to the wall before loading. A common mistake is putting the heaviest appliance on the top shelf, which raises the center of gravity.",
+    "care": "Wipe with a dry or slightly damp cloth. Spills left on the particle board, steam from a kettle under a shelf and overloading the hooks shorten its life.",
+    "compare": {
+      "heading": "Narrow tall bakers rack vs wide low bakers rack",
+      "text": "A narrow tall rack fits a 24-inch gap and uses wall height, good for a coffee corner. A wide low rack around 35 inches gives a bigger worktop for a microwave and prep, but needs more wall length."
+    },
+    "faqs": [
+      {
+        "question": "What are the dimensions?",
+        "answer": "23.6 inches wide, 15.7 inches deep and 63.7 inches tall (60 x 40 x 161.8 cm)."
+      },
+      {
+        "question": "Are the shelves adjustable?",
+        "answer": "Yes. The middle and lower shelves move in three steps of 3.5 inches."
+      },
+      {
+        "question": "How many hooks come with it?",
+        "answer": "12 metal hooks are included, along with an anti-tip kit."
+      }
+    ]
+  },
+  "bakers-rack-35-4-inch-coffee-station-walnut-black": {
+    "overview": "This is a wide, counter-height bakers rack, 35.4 inches wide and 35.4 inches tall, with a walnut-tone top and two adjustable shelves. It works as a coffee station or a stand for a full-size microwave.",
+    "bestFor": "Kitchens with a free stretch of wall that need extra worktop and open storage at counter height. It is not a fit for very narrow gaps under 36 inches or for anyone who wants closed, dust-free storage.",
+    "howToUse": "Assemble, set the shelf heights, then place the microwave or coffee machine on the top, which carries the highest load. A common mistake is loading the lower shelves past 33 lb with cast iron pans.",
+    "care": "Wipe with a dry or slightly damp cloth. Water left on the panels, steam aimed at the shelves and overloaded hooks shorten its life.",
+    "compare": {
+      "heading": "Bakers rack vs microwave cart on wheels",
+      "text": "A bakers rack stands still on a wide frame and gives a large, steady worktop at counter height. A microwave cart on wheels can move for cleaning or serving but usually has a smaller top and a lighter load rating."
+    },
+    "faqs": [
+      {
+        "question": "How big is the top surface?",
+        "answer": "The rack is 35.4 inches wide and 15.7 inches deep, and the top is rated for 66 lb."
+      },
+      {
+        "question": "Can the shelves be adjusted?",
+        "answer": "Yes. The middle and lower shelves move in three steps of 3.5 inches."
+      },
+      {
+        "question": "How tall is it?",
+        "answer": "35.4 inches (90 cm), about counter height."
+      }
+    ]
+  },
+  "kitchen-trash-can-step-pedal-10l-black-slim": {
+    "overview": "This is a slim black step trash can that holds 10 liters (about 2.6 gallons). Its rectangular body is only about 7.5 inches deep, so it fits in narrow gaps where a round can would stick out.",
+    "bestFor": "Small kitchens, apartments, bathrooms and offices where floor space is tight. It is not large enough to replace a 13-gallon main kitchen can for a busy household.",
+    "howToUse": "Put a bag in the inner bucket, fold it over the rim and push the can flat against the wall or cabinet. A common mistake is placing it under a low shelf, which stops the lid from opening all the way.",
+    "care": "Wipe the outside with a damp cloth and dry it, and wash the bucket in soapy water. Abrasive pads and harsh cleaners wear the black finish.",
+    "compare": {
+      "heading": "Slim rectangular can vs round step can",
+      "text": "A slim rectangular can sits flush against a wall or cabinet and fits narrow gaps, which suits tight kitchens. A round can of the same volume needs more floor space but is easier to wipe out with no corners."
+    },
+    "faqs": [
+      {
+        "question": "How wide is this slim trash can?",
+        "answer": "About 13.1 inches long and 7.5 inches deep, and 15 inches tall."
+      },
+      {
+        "question": "What size bags fit?",
+        "answer": "The inner bucket holds 10 liters, so small bags of about 2 to 3 gallons fit best."
+      },
+      {
+        "question": "Does the inner bucket come out?",
+        "answer": "Yes. It lifts out by a grip groove for bag changes and washing."
+      }
+    ]
+  },
+  "kitchen-trash-can-step-pedal-5l-stainless": {
+    "overview": "This is a small round step trash can that holds 5 liters (about 1.3 gallons). It stands about 10.9 inches tall in brushed stainless steel and has a removable inner bucket.",
+    "bestFor": "Compost scraps by the counter, a small kitchen, bathroom or desk side. It is too small to be the only trash can for a family kitchen, where a 10 to 13 gallon can is the usual choice.",
+    "howToUse": "Fit a small bag into the inner bucket, fold the edge over the rim and set the can on a flat floor. A common mistake is using an oversized bag that bunches under the lid and keeps it from closing.",
+    "care": "Wipe the steel with a damp cloth and dry it, and wash the bucket in warm soapy water. Bleach, salt water and abrasive pads can mark the steel.",
+    "compare": {
+      "heading": "5L step can vs open countertop compost bin",
+      "text": "A 5-liter step can sits on the floor with a lid and pedal, so smells stay in and the counter stays clear. An open countertop bin is quicker to scrape into while cooking but takes counter space and needs emptying more often."
+    },
+    "faqs": [
+      {
+        "question": "How much does this trash can hold?",
+        "answer": "5 liters, which is about 1.3 gallons."
+      },
+      {
+        "question": "Does it have an inner bucket?",
+        "answer": "Yes. The inner bucket lifts out for bag changes and washing."
+      },
+      {
+        "question": "How tall is it?",
+        "answer": "About 10.9 inches (27.8 cm) with the lid closed."
+      }
+    ]
+  },
+  "coffee-bar-cabinet-sliding-barn-door-rustic-brown": {
+    "overview": "This is a rustic brown coffee bar cabinet with a black metal frame, a wide top drawer and a sliding barn door. At about 27.6 inches wide and 11.8 inches deep, it fits along a wall where a full sideboard would be too deep.",
+    "bestFor": "Farmhouse or industrial style kitchens and dining rooms that need a slim coffee station or sideboard. It is less suited to storing large appliances inside, since the shelf depth is under 12 inches.",
+    "howToUse": "Follow the numbered parts in the manual, set the shelf heights before loading, then level it with the foot pads. A common mistake is leaving the feet unadjusted on an uneven floor, which makes the sliding door drift open.",
+    "care": "Dust with a dry cloth and wipe spills right away with a damp cloth, then dry. Standing water, steam from a kettle near the door and harsh cleaners wear the wood-look surface.",
+    "compare": {
+      "heading": "Sliding barn door vs hinged doors",
+      "text": "A sliding barn door needs no swing space, so it works in tight walkways and leaves half the shelves open for display. Hinged doors close off all the storage at once but need clear floor space in front to open."
+    },
+    "faqs": [
+      {
+        "question": "How deep is this coffee bar cabinet?",
+        "answer": "About 11.8 inches (30 cm), with a width of 27.6 inches and a height of 31.5 inches."
+      },
+      {
+        "question": "How big is the drawer?",
+        "answer": "The drawer is about 23.2 x 9.8 x 3.9 inches (59 x 25 x 10 cm)."
+      },
+      {
+        "question": "Does it come with tools?",
+        "answer": "Yes. Tools and a manual are included and the parts are numbered."
+      }
+    ]
+  },
+  "farmhouse-coffee-bar-cabinet-barn-doors-drawer-white": {
+    "overview": "This is a white farmhouse style coffee bar cabinet with a drawer on top and two barn style doors below. It measures 29.5 inches wide and 31.5 inches tall, a counter-like height for a coffee maker.",
+    "bestFor": "Small kitchens, dining nooks and apartments that need a compact coffee station or sideboard. It is not a fit for heavy espresso machines over 33 lb or for anyone who wants open display shelves.",
+    "howToUse": "Assemble it on a soft surface, attach the anti-tip kit to the wall, then set the shelf height to suit your mug or pod storage. A common mistake is skipping the anti-tip kit and then loading the drawer, which can make the cabinet tip forward.",
+    "care": "Wipe with a soft damp cloth and dry it. Water left in the panel seams, steam from a kettle aimed at the doors, and harsh cleaners shorten the life of particle board.",
+    "compare": {
+      "heading": "Closed coffee bar cabinet vs open bakers rack",
+      "text": "A cabinet with doors hides pods, filters and mixed mugs, so the station looks tidy, and the drawer keeps spoons and scoops together. An open bakers rack shows everything and often holds a microwave, but it collects dust and clutter shows."
+    },
+    "faqs": [
+      {
+        "question": "What are the cabinet dimensions?",
+        "answer": "29.5 inches wide, 14.7 inches deep and 31.5 inches tall (75 x 37.5 x 80 cm)."
+      },
+      {
+        "question": "How much weight can the top hold?",
+        "answer": "The listing rates the top at 33 lb (15 kg), each shelf at 22 lb and the drawer at 11 lb."
+      },
+      {
+        "question": "Is assembly required?",
+        "answer": "Yes. It ships flat with hardware and an anti-tip kit."
+      }
+    ]
+  },
+  "dual-trash-can-recycling-bin-2-x-4-gallon-stainless": {
+    "overview": "This is a stainless steel step-on recycling bin with two 4-gallon inner buckets under one soft-close lid. It measures about 16.5 x 12.8 x 19.5 inches, small enough for a kitchen corner or home office.",
+    "bestFor": "Small households and apartments that sort recycling and want both bins in one compact can. It is not big enough for a large family that fills a 13-gallon kitchen bag every day.",
+    "howToUse": "Set the can on a level floor, drop a bag into each bucket and step on the pedal to open. A common mistake is overfilling one bucket so the lid cannot close fully, which wears the soft-close hinge.",
+    "care": "Wipe the steel with a damp cloth along the grain and dry it. Wash the buckets in warm soapy water. Bleach, steel wool and leaving liquid waste in the buckets shorten its life.",
+    "compare": {
+      "heading": "Dual compartment can vs two separate bins",
+      "text": "A dual can puts trash and recycling under one lid and one pedal, so it takes less floor space and looks tidier. Two separate bins can each be larger and placed in different rooms, but they take more floor space and need two lids."
+    },
+    "faqs": [
+      {
+        "question": "How much does each compartment hold?",
+        "answer": "Each removable bucket holds about 4 gallons (15 L), 8 gallons in total."
+      },
+      {
+        "question": "Does the lid close slowly?",
+        "answer": "Yes. The lid has a soft-close mechanism and opens to about 85 degrees."
+      },
+      {
+        "question": "Can the inner buckets be removed?",
+        "answer": "Yes. Both buckets lift out for emptying and washing."
+      }
+    ]
+  },
+  "3-tier-fruit-basket-banana-hangers-black": {
+    "overview": "This is a black metal fruit basket with three stacking wire tiers and two banana hangers. It stands about 17.9 inches tall on a 15.2 x 9.1 inch base and the tiers come apart for separate use.",
+    "bestFor": "Households that keep a lot of fruit and vegetables on the counter and want them in one tidy stand. It does not suit very narrow counters under 9 inches deep or anyone who wants a solid bowl, since the wire base lets small crumbs through.",
+    "howToUse": "Slot the three tiers onto the frame, hang the banana hooks on the top level, then load heavy produce at the bottom. A common mistake is stacking ripe and unripe fruit in the same tier, which speeds up ripening of the whole tier.",
+    "care": "Wipe the wire with a damp cloth and dry it straight away. Standing water, wet produce left for days and abrasive scrubbers wear the black coating.",
+    "compare": {
+      "heading": "3-tier vs 2-tier fruit basket",
+      "text": "A 3-tier stand holds more on the same footprint and suits families who buy produce weekly, but at about 17.9 inches tall it needs open space under upper cabinets. A 2-tier basket is shorter and fits under low cabinets, with less room for potatoes or onions."
+    },
+    "faqs": [
+      {
+        "question": "How tall is the 3-tier fruit basket?",
+        "answer": "About 17.9 inches (45.5 cm) when all three tiers are stacked."
+      },
+      {
+        "question": "Can I use the tiers separately?",
+        "answer": "Yes. The bowls lift off the frame and can be used as single baskets."
+      },
+      {
+        "question": "Are the banana hangers included?",
+        "answer": "Yes. Two banana hangers and two hanging pouches come with the basket."
+      }
+    ]
+  },
+  "pull-out-kitchen-trash-can-35-qt-soft-close": {
+    "overview": "This is a single pull out kitchen trash can that installs on the floor of a base cabinet. It holds one 35-quart bin on soft-close rails and needs a cabinet opening of at least 11.5 inches.",
+    "bestFor": "Kitchens with a free base cabinet, often next to the sink, where an open can is in the way. It does not suit cabinets narrower than 11.5 inches at the opening or homes that want separate trash and recycling bins.",
+    "howToUse": "Measure the opening, depth and height, set the frame on the cabinet floor, mark and screw down the rails, then add the door kit. A common mistake is measuring the cabinet box instead of the face frame opening.",
+    "care": "Wash the bin with warm soapy water and wipe the frame and rails. Liquid leaking into the rails, and loads over the 55 lb rail rating, shorten their life.",
+    "compare": {
+      "heading": "Pull out cabinet trash can vs freestanding kitchen trash can",
+      "text": "A pull out can hides the bin and frees floor space but needs a base cabinet and installation. A freestanding can holds more, sets up in seconds and can move, but stays on view."
+    },
+    "faqs": [
+      {
+        "question": "What cabinet opening do I need?",
+        "answer": "A minimum cabinet opening of 11.5 inches. The unit is about 10.9 in. wide, 16.1 in. deep and 19.2 in. high."
+      },
+      {
+        "question": "Is the trash bin included?",
+        "answer": "Yes. One 35-quart gray bin comes with the frame."
+      },
+      {
+        "question": "Can it open with the cabinet door?",
+        "answer": "Yes. A door mount kit is included so the bin can slide out with the door."
+      }
+    ]
+  },
+  "rotating-fruit-basket-cart-5-tier-white": {
+    "overview": "This is a white metal fruit and vegetable cart with five square baskets that rotate out independently. It is about 37.4 inches tall on a 10.6-inch square footprint and rolls on wheels.",
+    "bestFor": "Small kitchens with an empty corner or a gap beside the fridge, and anyone storing potatoes, onions and fruit off the counter. It does not suit very heavy loads such as large melons in the top baskets.",
+    "howToUse": "Build it from the bottom up, load the heaviest produce low and swing each basket out to reach items at the back. A common mistake is swinging several full top baskets out at once, which shifts the weight to one side.",
+    "care": "Wipe with a dry or slightly damp cloth and dry it. Wet produce left in the mesh and juice from soft fruit can mark the white coating.",
+    "compare": {
+      "heading": "Rotating basket cart vs countertop fruit basket",
+      "text": "A rotating floor cart holds five baskets of produce off the counter and fits a narrow corner. A countertop fruit basket keeps fruit within reach while cooking but uses counter space and holds less."
+    },
+    "faqs": [
+      {
+        "question": "How tall is the cart?",
+        "answer": "About 37.4 inches (95 cm) tall on a 10.6 x 10.6 inch footprint."
+      },
+      {
+        "question": "Do the baskets rotate?",
+        "answer": "Yes. Each square basket swings out on its own."
+      },
+      {
+        "question": "Does it have wheels?",
+        "answer": "Yes. The base rolls on wheels."
+      }
+    ]
+  },
+  "tilt-out-trash-can-cabinet-10-gallon-antique-white": {
+    "overview": "This is a freestanding tilt out cabinet that hides a kitchen trash can of up to 10 gallons. It is 36.2 inches tall with a small drawer and a wood-tone top you can use as counter space.",
+    "bestFor": "Kitchens and laundry rooms where an open trash can looks messy, and homes with pets that tip bins. It does not fit a standard 13-gallon kitchen can, so households that fill a large bag daily may find it small.",
+    "howToUse": "Assemble it on a flat floor, place a 10-gallon or smaller can inside and test that the door tilts closed. A common mistake is buying a can that is too tall, which stops the door from closing.",
+    "care": "Wipe with a damp cloth and dry it. Leaks from the trash bag, standing water at the base and heavy weight on the open door shorten its life.",
+    "compare": {
+      "heading": "Tilt out cabinet vs open step trash can",
+      "text": "A tilt out cabinet hides the bin, adds counter space and keeps pets out, but it costs more and needs assembly. An open step can is cheaper and ready to use, but it stays on view and has no storage."
+    },
+    "faqs": [
+      {
+        "question": "Is a trash can included?",
+        "answer": "No. The cabinet holds a trash can of up to 10 gallons, sold separately."
+      },
+      {
+        "question": "What are the cabinet dimensions?",
+        "answer": "21.7 inches long, 13.4 inches wide and 36.2 inches tall (55.1 x 34 x 92 cm)."
+      },
+      {
+        "question": "Does it need assembly?",
+        "answer": "Yes. It ships flat in one box with the hardware."
+      }
+    ]
+  },
   "bathroom-organizer-slim-cabinet-black-gold-legs": {
     "overview": "This is a slim black bathroom organizer cabinet, 7.87 x 7.87 x 32.4 in., with 2 open shelves, a drawer, an arched door and gold metal legs.",
     "bestFor": "Small bathrooms, powder rooms and narrow corners where a regular cabinet does not fit, especially in black, gold or modern decor. It holds toiletries, tissues and small towels, not bulk supplies.",
