@@ -4062,5 +4062,31 @@
     "date": "2026-12-23",
     "status": "published",
     "note": "Created content/blog/pallet-wall-shelf-ideas.json (dated 2026-12-23). Hand-written by Claude Code (cycle #118 /cek-daily-artikel runway fill, generator paused by API spend cap). Images: Wikimedia Commons photos with visible credits and Sesoris branded graphics rendered with Playwright."
+  },
+  {
+    "keyword": "storage bench living room ideas",
+    "volume": 40,
+    "category": "living room storage ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 959,
+    "slug": "storage-bench-living-room-ideas",
+    "date": "2026-12-25",
+    "status": "published",
+    "note": "Created content/blog/storage-bench-living-room-ideas.json. Hand-written by Claude Code (cycle #119 /cek-daily-artikel runway fill, generator paused by API spend cap). Images: Wikimedia Commons photos with visible credits and Sesoris branded graphics rendered with Playwright."
+  },
+  {
+    "keyword": "wall sconce shelf ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 864,
+    "slug": "wall-sconce-shelf-ideas",
+    "date": "2026-12-26",
+    "status": "published",
+    "note": "Created content/blog/wall-sconce-shelf-ideas.json. Hand-written by Claude Code (cycle #119 /cek-daily-artikel runway fill, generator paused by API spend cap). Images: Wikimedia Commons photos with visible credits and Sesoris branded graphics rendered with Playwright."
   }
 ]
