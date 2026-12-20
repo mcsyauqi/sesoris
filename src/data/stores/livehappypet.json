@@ -1139,5 +1139,117 @@
   "price": 110.99,
   "vid": "2122284834125901825",
   "inStock": true
+ },
+ {
+  "sku": "outdoor-cat-house-4-tier-pine-wood-45-inch:2037378125739495425",
+  "name": "Outdoor Cat House, 4-Tier Pine Wood Tower, 45.5 in.",
+  "price": 182.99,
+  "vid": "2037378125739495425",
+  "inStock": true
+ },
+ {
+  "sku": "litter-box-enclosure-black-cabinet-36-inch:2099696125719314434",
+  "name": "Litter Box Enclosure Cabinet with Scratch Pad, 35.8 in.",
+  "price": 136.99,
+  "vid": "2099696125719314434",
+  "inStock": true
+ },
+ {
+  "sku": "pet-gate-with-cat-door-pressure-mount-29-to-44-inch:2099696508827041793",
+  "name": "Pet Gate with Cat Door, Pressure Mount, 29.5 to 44.1 in.",
+  "price": 79.99,
+  "vid": "2099696508827041793",
+  "inStock": true
+ },
+ {
+  "sku": "floor-to-ceiling-cat-tree-102-to-118-inch-wood:2095036780650008577",
+  "name": "Floor-to-Ceiling Cat Tree, 102 to 118 in., Wood, 5 Tiers",
+  "price": 95.99,
+  "vid": "2095036780650008577",
+  "inStock": true
+ },
+ {
+  "sku": "dog-grooming-table-46-inch-folding-with-basket:1864949982525542400",
+  "name": "Dog Grooming Table, 46 in. Folding with Arm and Basket",
+  "price": 156.99,
+  "vid": "1864949982525542400",
+  "inStock": true
+ },
+ {
+  "sku": "dog-grooming-table-hydraulic-24-inch-round:2132393468197847042",
+  "name": "Hydraulic Dog Grooming Table, 24 in. Round Top",
+  "price": 165.99,
+  "vid": "2132393468197847042",
+  "inStock": true
+ },
+ {
+  "sku": "dog-couch-chesterfield-tufted-40-inch-blue:2016086848339619842",
+  "name": "Tufted Dog Couch, Chesterfield Style, 40 in., Blue",
+  "price": 184.99,
+  "vid": "2016086848339619842",
+  "inStock": true
+ },
+ {
+  "sku": "outdoor-dog-house-tent-4x4-ft-shade-shelter:2119889589262217217",
+  "name": "Outdoor Dog House Tent, 4 x 4 ft Shade Shelter, Gray",
+  "price": 62.99,
+  "vid": "2119889589262217217",
+  "inStock": true
+ },
+ {
+  "sku": "dog-playpen-8-panel-24-inch-with-waterproof-pad:2099696661457764354",
+  "name": "Dog Playpen, 8 Panel 24 in. with Waterproof Floor Pad",
+  "price": 65.99,
+  "vid": "2099696661457764354",
+  "inStock": true
+ },
+ {
+  "sku": "wooden-pet-gate-3-panel-63-x-30-inch-gray:2097114340113276929",
+  "name": "Wooden Pet Gate, 3 Panel Freestanding, 63 x 30 in., Gray",
+  "price": 79.99,
+  "vid": "2097114340113276929",
+  "inStock": true
+ },
+ {
+  "sku": "dog-grooming-table-36-inch-folding-3-nooses:2132418668851347457",
+  "name": "Dog Grooming Table, 36 in. Folding with 3 Nooses, Black",
+  "price": 130.99,
+  "vid": "2132418668851347457",
+  "inStock": true
+ },
+ {
+  "sku": "dog-grooming-table-42-inch-folding-blue:1864947752003063808",
+  "name": "Dog Grooming Table, 42 in. Folding with Arm, Blue",
+  "price": 141.99,
+  "vid": "1864947752003063808",
+  "inStock": true
+ },
+ {
+  "sku": "dog-ramp-for-couch-ottoman-2-in-1-light-gray:2082745066710417409",
+  "name": "Dog Ramp for Couch, 2-in-1 Ottoman, Light Gray",
+  "price": 102.99,
+  "vid": "2082745066710417409",
+  "inStock": true
+ },
+ {
+  "sku": "pet-stairs-ottoman-4-step-17-9-inch-gray:2082744970694410241",
+  "name": "Pet Stairs 4 Step, 2-in-1 Ottoman, 17.9 in., Gray",
+  "price": 102.99,
+  "vid": "2082744970694410241",
+  "inStock": true
+ },
+ {
+  "sku": "dog-ramp-for-car-telescoping-aluminum-63-inch:2122679466708078593",
+  "name": "Dog Ramp for Car, Telescoping Aluminum, 63.6 in.",
+  "price": 143.99,
+  "vid": "2122679466708078593",
+  "inStock": true
+ },
+ {
+  "sku": "dog-playpen-40-inch-8-panel-decorative-metal:2132398118284279810",
+  "name": "Dog Playpen 40 in., 8 Panel Decorative Metal with Door",
+  "price": 148.99,
+  "vid": "2132398118284279810",
+  "inStock": true
  }
 ]

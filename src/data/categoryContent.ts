@@ -90,8 +90,8 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "bags-pouches": {
     "seoTitle": "Makeup Bags, Toiletry Bags & Purse Organizers",
-    "seoDescription": "Shop 6 makeup bags, toiletry bags and purse organizers at Sesoris, priced $13.99 to $31.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Bags & Pouches at Sesoris is a collection of 6 makeup bags, toiletry bags and purse organizers, priced from $13.99 to $31.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 7 makeup bags, toiletry bags and purse organizers at Sesoris, priced $13.99 to $31.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Bags & Pouches at Sesoris is a collection of 7 makeup bags, toiletry bags and purse organizers, priced from $13.99 to $31.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Bags & Pouches collection",
@@ -113,7 +113,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Bags & Pouches?",
-        "answer": "There are 6 products in stock in this collection right now, priced from $13.99 to $31.99."
+        "answer": "There are 7 products in stock in this collection right now, priced from $13.99 to $31.99."
       }
     ],
     "relatedCategories": [
@@ -158,12 +158,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "closet-storage": {
     "seoTitle": "Closet Organizers, Garment Racks & Wardrobes",
-    "seoDescription": "Shop 11 garment racks, wardrobes, closet shelves and clothes storage at Sesoris, priced $16.99 to $92.99. Every item ships from a US warehouse to US addresses",
-    "intro": "Closet & Wardrobe at Sesoris is a collection of 11 garment racks, wardrobes, closet shelves and clothes storage, priced from $16.99 to $92.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 13 garment racks, wardrobes, closet shelves and clothes storage at Sesoris, priced $16.99 to $92.99. Every item ships from a US warehouse to US addresses",
+    "intro": "Closet & Wardrobe at Sesoris is a collection of 13 garment racks, wardrobes, closet shelves and clothes storage, priced from $16.99 to $92.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Closet & Wardrobe collection",
-        "text": "The collection covers garment racks, wardrobes, closet shelves and clothes storage. Examples include the Compression Storage Bag for Bedding, Medium, Gray ($16.99), the Cube Organizer, 8 Cubes with Doors and Hanging Rod, White ($40.99), the Clothes Rack 4-in-1 with Shelves and Hooks, Black ($92.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers garment racks, wardrobes, closet shelves and clothes storage. Examples include the Compression Storage Bag for Bedding, Medium, Gray ($16.99), the Wardrobe Closet, Portable 41 in., 6 Shelves and Cover, Black ($40.99), the Clothes Rack 4-in-1 with Shelves and Hooks, Black ($92.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -181,7 +181,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Closet & Wardrobe?",
-        "answer": "There are 11 products in stock in this collection right now, priced from $16.99 to $92.99."
+        "answer": "There are 13 products in stock in this collection right now, priced from $16.99 to $92.99."
       }
     ],
     "relatedCategories": [
@@ -192,8 +192,8 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "shoe-storage": {
     "seoTitle": "Shoe Racks, Shoe Benches & Shoe Organizers",
-    "seoDescription": "Shop 10 shoe racks, shoe benches and over-the-door shoe organizers at Sesoris, priced $16.99 to $116.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Shoe Storage at Sesoris is a collection of 10 shoe racks, shoe benches and over-the-door shoe organizers, priced from $16.99 to $116.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 12 shoe racks, shoe benches and over-the-door shoe organizers at Sesoris, priced $16.99 to $116.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Shoe Storage at Sesoris is a collection of 12 shoe racks, shoe benches and over-the-door shoe organizers, priced from $16.99 to $116.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Shoe Storage collection",
@@ -215,7 +215,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Shoe Storage?",
-        "answer": "There are 10 products in stock in this collection right now, priced from $16.99 to $116.99."
+        "answer": "There are 12 products in stock in this collection right now, priced from $16.99 to $116.99."
       }
     ],
     "relatedCategories": [
@@ -328,8 +328,8 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "home-office": {
     "seoTitle": "Desk Organizers & Monitor Stands",
-    "seoDescription": "Shop 4 desk organizers, monitor stands and drawer organizers at Sesoris, priced $17.99 to $163.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Home Office at Sesoris is a collection of 4 desk organizers, monitor stands and drawer organizers, priced from $17.99 to $163.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 5 desk organizers, monitor stands and drawer organizers at Sesoris, priced $17.99 to $163.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Home Office at Sesoris is a collection of 5 desk organizers, monitor stands and drawer organizers, priced from $17.99 to $163.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Home Office collection",
@@ -351,7 +351,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Home Office?",
-        "answer": "There are 4 products in stock in this collection right now, priced from $17.99 to $163.99."
+        "answer": "There are 5 products in stock in this collection right now, priced from $17.99 to $163.99."
       }
     ],
     "relatedCategories": [
@@ -362,8 +362,8 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "kids-toy-storage": {
     "seoTitle": "Toy Storage, Kids Bookshelves & Costume Racks",
-    "seoDescription": "Shop 8 toy storage, kids bookshelves and costume racks at Sesoris, priced $53.99 to $95.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Kids & Toy Storage at Sesoris is a collection of 8 toy storage, kids bookshelves and costume racks, priced from $53.99 to $95.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 10 toy storage, kids bookshelves and costume racks at Sesoris, priced $53.99 to $95.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Kids & Toy Storage at Sesoris is a collection of 10 toy storage, kids bookshelves and costume racks, priced from $53.99 to $95.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Kids & Toy Storage collection",
@@ -385,7 +385,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Kids & Toy Storage?",
-        "answer": "There are 8 products in stock in this collection right now, priced from $53.99 to $95.99."
+        "answer": "There are 10 products in stock in this collection right now, priced from $53.99 to $95.99."
       }
     ],
     "relatedCategories": [
@@ -396,12 +396,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "jewelry-makeup": {
     "seoTitle": "Jewelry Boxes, Jewelry Armoires & Makeup",
-    "seoDescription": "Shop 10 jewelry boxes, jewelry armoires, watch boxes and makeup organizers at Sesoris, priced $14.99 to $107.99. Every item ships from a US warehouse to US ad",
-    "intro": "Jewelry & Makeup at Sesoris is a collection of 10 jewelry boxes, jewelry armoires, watch boxes and makeup organizers, priced from $14.99 to $107.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 15 jewelry boxes, jewelry armoires, watch boxes and makeup organizers at Sesoris, priced $14.99 to $107.99. Every item ships from a US warehouse to US ad",
+    "intro": "Jewelry & Makeup at Sesoris is a collection of 15 jewelry boxes, jewelry armoires, watch boxes and makeup organizers, priced from $14.99 to $107.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Jewelry & Makeup collection",
-        "text": "The collection covers jewelry boxes, jewelry armoires, watch boxes and makeup organizers. Examples include the Silicone Makeup Brush Holder with Sponge Case, Pink ($14.99), the Rotating Jewelry Organizer Box, 5 Drawers, White ($56.99), the Standing Jewelry Armoire with Full-Length Mirror, Brown ($107.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers jewelry boxes, jewelry armoires, watch boxes and makeup organizers. Examples include the Silicone Makeup Brush Holder with Sponge Case, Pink ($14.99), the Jewelry Box, 5 Layer, Glass Window and Side Drawers, White ($43.99), the Standing Jewelry Armoire with Full-Length Mirror, Brown ($107.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -419,7 +419,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Jewelry & Makeup?",
-        "answer": "There are 10 products in stock in this collection right now, priced from $14.99 to $107.99."
+        "answer": "There are 15 products in stock in this collection right now, priced from $14.99 to $107.99."
       }
     ],
     "relatedCategories": [
