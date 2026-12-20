@@ -22,12 +22,12 @@ export interface CategorySEOContent {
 export const categoryContent: Record<string, CategorySEOContent> = {
   "home-living": {
     "seoTitle": "Bookshelves, Storage Cabinets & Wall Shelves",
-    "seoDescription": "Shop 16 bookshelves, storage cabinets, benches and shelving at Sesoris, priced $13.99 to $128.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Shelves & Furniture at Sesoris is a collection of 16 bookshelves, storage cabinets, benches and shelving, priced from $13.99 to $128.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 17 bookshelves, storage cabinets, benches and shelving at Sesoris, priced $13.99 to $146.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Shelves & Furniture at Sesoris is a collection of 17 bookshelves, storage cabinets, benches and shelving, priced from $13.99 to $146.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Shelves & Furniture collection",
-        "text": "The collection covers bookshelves, storage cabinets, benches and shelving. Examples include the Hanging Wall Organizer, 3 Pockets, Yellow ($13.99), the Bed Risers, Adjustable 8-Piece Set, Black ($44.99), the Corner Shelf, Polygonal Wire Rack, 6-Tier, Chrome, Wheels ($128.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers bookshelves, storage cabinets, benches and shelving. Examples include the Hanging Wall Organizer, 3 Pockets, Yellow ($13.99), the Bed Risers, Adjustable 8-Piece Set, Black ($44.99), the Metal Storage Cabinet, 61 in. Tall, Arched Doors, White ($146.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -45,7 +45,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Shelves & Furniture?",
-        "answer": "There are 16 products in stock in this collection right now, priced from $13.99 to $128.99."
+        "answer": "There are 17 products in stock in this collection right now, priced from $13.99 to $146.99."
       }
     ],
     "relatedCategories": [
@@ -56,12 +56,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "kitchen-dining": {
     "seoTitle": "Kitchen Organizers, Spice Racks & Bread Boxes",
-    "seoDescription": "Shop 50 spice racks, bread boxes, kitchen carts and cabinet organizers at Sesoris, priced $15.99 to $124.99. Every item ships from a US warehouse to US addres",
-    "intro": "Kitchen & Pantry at Sesoris is a collection of 50 spice racks, bread boxes, kitchen carts and cabinet organizers, priced from $15.99 to $124.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 53 spice racks, bread boxes, kitchen carts and cabinet organizers at Sesoris, priced $15.99 to $126.99. Every item ships from a US warehouse to US addres",
+    "intro": "Kitchen & Pantry at Sesoris is a collection of 53 spice racks, bread boxes, kitchen carts and cabinet organizers, priced from $15.99 to $126.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Kitchen & Pantry collection",
-        "text": "The collection covers spice racks, bread boxes, kitchen carts and cabinet organizers. Examples include the Glass Storage Container, Pumpkin Jar with Bamboo Lid ($15.99), the Over-the-Sink Dish Rack with Covered Top Tier, 25.6 in. ($54.99), the Kitchen Trash Can, 17 Gallon Stainless Steel Swing Top ($124.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers spice racks, bread boxes, kitchen carts and cabinet organizers. Examples include the Glass Storage Container, Pumpkin Jar with Bamboo Lid ($15.99), the 2-Tier Rolling Bar Cart with Wine Rack, Gold and White ($55.99), the Kitchen Trash Can, 13 Gallon Open Top, Stainless Steel ($126.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -79,7 +79,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Kitchen & Pantry?",
-        "answer": "There are 50 products in stock in this collection right now, priced from $15.99 to $124.99."
+        "answer": "There are 53 products in stock in this collection right now, priced from $15.99 to $126.99."
       }
     ],
     "relatedCategories": [
@@ -158,12 +158,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "closet-storage": {
     "seoTitle": "Closet Organizers, Garment Racks & Wardrobes",
-    "seoDescription": "Shop 15 garment racks, wardrobes, closet shelves and clothes storage at Sesoris, priced $16.99 to $92.99. Every item ships from a US warehouse to US addresses",
-    "intro": "Closet & Wardrobe at Sesoris is a collection of 15 garment racks, wardrobes, closet shelves and clothes storage, priced from $16.99 to $92.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 16 garment racks, wardrobes, closet shelves and clothes storage at Sesoris, priced $16.99 to $112.99. Every item ships from a US warehouse to US addresse",
+    "intro": "Closet & Wardrobe at Sesoris is a collection of 16 garment racks, wardrobes, closet shelves and clothes storage, priced from $16.99 to $112.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Closet & Wardrobe collection",
-        "text": "The collection covers garment racks, wardrobes, closet shelves and clothes storage. Examples include the Compression Storage Bag for Bedding, Medium, Gray ($16.99), the Wardrobe Closet, Portable 41 in., 6 Shelves and Cover, Black ($40.99), the Clothes Rack 4-in-1 with Shelves and Hooks, Black ($92.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers garment racks, wardrobes, closet shelves and clothes storage. Examples include the Compression Storage Bag for Bedding, Medium, Gray ($16.99), the Clothes Rack, Double Rod with Storage Bag and Shoe Shelf ($40.99), the Clothes Rack, Wooden A-Frame Folding with Shoe Shelf, Walnut ($112.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -181,7 +181,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Closet & Wardrobe?",
-        "answer": "There are 15 products in stock in this collection right now, priced from $16.99 to $92.99."
+        "answer": "There are 16 products in stock in this collection right now, priced from $16.99 to $112.99."
       }
     ],
     "relatedCategories": [
@@ -328,8 +328,8 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "home-office": {
     "seoTitle": "Desk Organizers & Monitor Stands",
-    "seoDescription": "Shop 6 desk organizers, monitor stands and drawer organizers at Sesoris, priced $17.99 to $163.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Home Office at Sesoris is a collection of 6 desk organizers, monitor stands and drawer organizers, priced from $17.99 to $163.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 7 desk organizers, monitor stands and drawer organizers at Sesoris, priced $17.99 to $163.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Home Office at Sesoris is a collection of 7 desk organizers, monitor stands and drawer organizers, priced from $17.99 to $163.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Home Office collection",
@@ -351,7 +351,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Home Office?",
-        "answer": "There are 6 products in stock in this collection right now, priced from $17.99 to $163.99."
+        "answer": "There are 7 products in stock in this collection right now, priced from $17.99 to $163.99."
       }
     ],
     "relatedCategories": [

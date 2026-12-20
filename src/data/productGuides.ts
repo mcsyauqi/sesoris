@@ -35,6 +35,150 @@ export interface ProductGuide {
  *    published shipping and returns policy, not from an outside claim.
  */
 export const productGuides: Record<string, ProductGuide> = {
+  "kitchen-trash-can-13-gallon-open-top-stainless": {
+    "overview": "This is a 13 gallon round stainless steel trash can with an open top and a removable inner bucket. It takes trash hands-free in kitchens, entryways and offices.",
+    "bestFor": "It suits busy kitchens, home offices and entryways where people drop trash often. It is not for food waste that needs a sealed lid to hold odors.",
+    "howToUse": "Lift off the dome top, fit a bag in the inner bucket, fold it over the rim and set the top back on. Empty by lifting the bucket out by its handle. A common mistake is overfilling, which jams the bag under the dome, so empty it when the bucket is full.",
+    "care": "Wipe the steel with mild soap along the grain and dry it. Bleach and scouring pads are what dull and spot stainless steel, so skip them.",
+    "compare": {
+      "heading": "Open top vs swing top trash can",
+      "text": "An open top trash can has a fixed opening and nothing to push, so it is the fastest to use. A swing top adds a flap that covers trash between uses. Choose open top for paper and dry waste in busy spots, and a swing or step lid for kitchen food waste."
+    },
+    "faqs": [
+      {
+        "question": "How big is this trash can?",
+        "answer": "It holds 13 gallons (50 L) and is about 13.8 in. across and 25.6 in. tall."
+      },
+      {
+        "question": "Does it have an inner bucket?",
+        "answer": "Yes. A removable galvanized inner bucket with a handle lifts out for emptying."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "The supplier lists it for indoor and outdoor use."
+      }
+    ]
+  },
+  "kitchen-trash-can-13-gallon-step-soft-close-black": {
+    "overview": "This is a black 13.2 gallon step pedal kitchen trash can with a soft-close lid, a liner rim and a rear handle. It keeps trash covered and fits under standard counters.",
+    "bestFor": "It suits kitchens, laundry rooms and home offices that use standard 13 gallon bags and want a quiet, covered can. It is not for outdoor use or for heavy wet loads that need an inner bucket.",
+    "howToUse": "Open the lid, fit a 13 gallon bag and tuck it under the liner rim, then close. Step on the pedal to open, or push the lid past 95 degrees to keep it open while cleaning. A common mistake is letting the bag slip inside, so make sure it is secured under the rim.",
+    "care": "Wipe the body and lid with a damp cloth and mild soap. Spills around the pedal are what make the hinge stick, so wipe them right away.",
+    "compare": {
+      "heading": "Step trash can vs open top trash can",
+      "text": "A step trash can keeps the lid closed and hides odors, opening only when you press the pedal. An open top can is faster for frequent drops but leaves trash exposed. Choose a step can for kitchen food waste, and an open top for paper in busy areas."
+    },
+    "faqs": [
+      {
+        "question": "How big is this kitchen trash can?",
+        "answer": "It holds 13.2 gallons and is about 13.8 x 15.2 x 24 in."
+      },
+      {
+        "question": "Can the lid stay open?",
+        "answer": "Yes. Push the lid to about 95 degrees and it stays open."
+      },
+      {
+        "question": "Does it have an inner bucket?",
+        "answer": "No. A built-in liner rim holds the bag in place instead."
+      }
+    ]
+  },
+  "kitchen-trash-can-8-gallon-step-stainless-steel": {
+    "overview": "This is an 8 gallon step pedal trash can with a soft-close lid, a removable inner bucket and a fingerprint-proof steel finish. Its slim square shape suits small kitchens and bathrooms.",
+    "bestFor": "It suits small kitchens, bathrooms, bedrooms and home offices where a full 13 gallon can is too big. It is not meant for outdoor use or for households that fill a large can every day.",
+    "howToUse": "Set the inner bucket in place, fit a bag over its rim and close the lid. Step on the pedal to open and lift your foot to let the lid close softly. A common mistake is overfilling the bag so the lid cannot seal, so empty it before it reaches the top.",
+    "care": "Wipe the outside with a soft damp cloth and mild soap. Lift out the inner bucket and rinse it when spills reach the bottom.",
+    "compare": {
+      "heading": "8 gallon vs 13 gallon kitchen trash can",
+      "text": "An 8 gallon can takes up less floor space and fits narrow spots, but needs emptying more often. A 13 gallon can holds a full day or more of kitchen waste and uses standard tall kitchen bags. Choose 8 gallons for small spaces or second rooms, and 13 gallons for a main family kitchen."
+    },
+    "faqs": [
+      {
+        "question": "How big is this trash can?",
+        "answer": "It holds 8 gallons (30 L) and is about 13.4 x 11 x 26.8 in."
+      },
+      {
+        "question": "Does it have an inner bucket?",
+        "answer": "Yes. A removable inner bucket lifts out for emptying and cleaning."
+      },
+      {
+        "question": "Does the lid slam shut?",
+        "answer": "No. The soft-close lid lowers quietly."
+      }
+    ]
+  },
+  "storage-cabinet-metal-61-inch-arched-doors-white": {
+    "overview": "This is a 61 in. tall white steel storage cabinet with two arched doors and adjustable shelves. It works as a pantry, linen or general storage cabinet.",
+    "bestFor": "It suits kitchens without a built-in pantry, bedrooms that need closed storage, and hallways or home offices. It is not meant for outdoor use or damp spaces such as an unheated shed.",
+    "howToUse": "Assemble the cabinet on a flat floor, then set the shelf heights before loading. Put heavy items on the lower shelves and lighter ones up top. A common mistake is skipping the wall anchor on a tall cabinet, so secure it to the wall if you have children or pets.",
+    "care": "Wipe the steel with a soft damp cloth and dry it. Avoid abrasive pads, which can scratch the finish.",
+    "compare": {
+      "heading": "Metal vs wood storage cabinet",
+      "text": "A steel cabinet resists warping and scratches and holds heavy items well, while a wood or MDF cabinet looks warmer but can swell in humid rooms. Choose metal for pantries and busy spaces, and wood for a furniture look in living areas."
+    },
+    "faqs": [
+      {
+        "question": "How big is this storage cabinet?",
+        "answer": "It is about 27.6 in. wide, 13.8 in. deep and 61 in. tall."
+      },
+      {
+        "question": "Are the shelves adjustable?",
+        "answer": "Yes. The shelves inside can be moved to different heights."
+      },
+      {
+        "question": "Does it come assembled?",
+        "answer": "No. It ships flat and needs assembly."
+      }
+    ]
+  },
+  "file-cabinet-rolling-3-drawer-wood-open-shelf-white": {
+    "overview": "This is a rolling three drawer file cabinet with open shelves on one side. It works as a printer stand and a filing drawer in one, and it rolls under or beside a desk.",
+    "bestFor": "Great for a home office that needs letter files, supplies and a printer close at hand. It is wood, not steel, and has no lock, so it suits everyday papers rather than documents that must be secured.",
+    "howToUse": "Assemble it on a soft surface, fit the casters last, then set the shelf height. Put hanging folders in the bottom drawer and small supplies in the top two. A common mistake is loading the printer before the casters are locked.",
+    "care": "Wipe the surface with a dry or slightly damp cloth and dry it straight away. Keep it away from heaters and wet floors, which can swell the wood edges.",
+    "compare": {
+      "heading": "3 drawer rolling cabinet vs 2 drawer printer stand",
+      "text": "A 3 drawer cabinet adds a second small drawer for supplies on top of the file drawer, and keeps two open shelves for a basket or router. A 2 drawer stand is simpler and a little cheaper. Choose the 3 drawer if you keep many small items at the desk."
+    },
+    "faqs": [
+      {
+        "question": "What size folders does the file drawer take?",
+        "answer": "Letter and A4 hanging folders, using the adjustable rail in the bottom drawer."
+      },
+      {
+        "question": "Does it have wheels?",
+        "answer": "Yes. Four swivel casters, and two of them lock."
+      },
+      {
+        "question": "How big is it?",
+        "answer": "About 31.3 x 15.7 x 24.6 in."
+      }
+    ]
+  },
+  "clothes-rack-wooden-a-frame-folding-shoe-shelf-walnut": {
+    "overview": "This is a solid wood A-frame clothes rack with one hanging rod and a shoe shelf below. At 33 in wide and 58 in tall it fits a bedroom corner or entryway, and it folds flat when not in use.",
+    "bestFor": "Great for guest rooms, small apartments and entryways that need a tidy place for coats and outfits, or for laying out clothes for the week. It is a single rod, so it holds a light to medium wardrobe rather than a full closet.",
+    "howToUse": "Unfold the frame fully, place it on a level floor and load hangers evenly along the rod. Keep shoes or a storage box on the bottom shelf. A common mistake is hanging all the heavy coats in the middle of the rod.",
+    "care": "Wipe with a soft dry cloth and dry any spills right away. Keep it out of direct sun and away from heaters. Check the joints now and then and tighten them if the frame wobbles.",
+    "compare": {
+      "heading": "Wooden A-frame rack vs metal rolling rack",
+      "text": "A wooden A-frame rack looks like furniture and folds flat, which suits a bedroom or entryway on view. A metal rolling rack holds more weight and moves on wheels but looks more utilitarian. Choose wood for a visible spot."
+    },
+    "faqs": [
+      {
+        "question": "How big is this clothes rack?",
+        "answer": "Unfolded it is 33 x 18 x 58 in; folded it is 33 x 3 x 59 in."
+      },
+      {
+        "question": "Does it fold?",
+        "answer": "Yes. The A-frame folds flat to about 3 in deep for storage."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "Solid rubber wood with a walnut finish. It weighs about 9 lb."
+      }
+    ]
+  },
   "bathroom-cabinet-wall-mounted-rattan-door-white": {
     "overview": "This is a compact wall mounted bathroom cabinet with a white wooden frame, a woven rattan door and an open bottom shelf. It adds closed and open storage on the wall without using floor space.",
     "bestFor": "It suits small bathrooms, powder rooms and apartments that need storage above the toilet or sink. It is not for heavy loads over 33 lb or for a spot that gets direct shower spray.",
