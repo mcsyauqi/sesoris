@@ -4,7 +4,7 @@
  "description": "U.S. furniture spending statistics from BEA, BLS, Census and the Fed: $260.6B spent in 2025, household spending, 2026 store sales and prices. Charts and CSV.",
  "updated": "2026-12-12",
  "updatedLabel": "December 12, 2026",
- "hero": "/images/stats/furniture-spending-statistics/ilustrasi-hero-v1.webp",
+ "hero": "/images/stats/furniture-spending-statistics/featured-v2.webp",
  "jsonLd": {
   "@context": "https://schema.org",
   "@graph": [
@@ -16,7 +16,7 @@
     "datePublished": "2026-12-12",
     "dateModified": "2026-12-12",
     "mainEntityOfPage": "https://www.sesoris.com/blog/furniture-spending-statistics",
-    "image": "https://www.sesoris.com/images/stats/furniture-spending-statistics/ilustrasi-hero-v1.webp",
+    "image": "https://www.sesoris.com/images/stats/furniture-spending-statistics/featured-v2.webp",
     "inLanguage": "en-US",
     "author": {
      "@id": "https://www.sesoris.com/#organization"

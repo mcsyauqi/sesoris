@@ -4,7 +4,7 @@
  "description": "Home organization statistics from primary sources: BLS time use 2025, YouGov 2025 survey, Census new home size and spending. Charts, CSV and embed codes.",
  "updated": "2026-12-06",
  "updatedLabel": "December 6, 2026",
- "hero": "/images/stats/home-organization-statistics/ilustrasi-hero-v1.webp",
+ "hero": "/images/stats/home-organization-statistics/featured-v2.webp",
  "jsonLd": {
   "@context": "https://schema.org",
   "@graph": [
@@ -16,7 +16,7 @@
     "datePublished": "2026-12-06",
     "dateModified": "2026-12-06",
     "mainEntityOfPage": "https://www.sesoris.com/blog/home-organization-statistics",
-    "image": "https://www.sesoris.com/images/stats/home-organization-statistics/ilustrasi-hero-v1.webp",
+    "image": "https://www.sesoris.com/images/stats/home-organization-statistics/featured-v2.webp",
     "inLanguage": "en-US",
     "author": {
      "@id": "https://www.sesoris.com/#organization"
