@@ -35,6 +35,246 @@ export interface ProductGuide {
  *    published shipping and returns policy, not from an outside claim.
  */
 export const productGuides: Record<string, ProductGuide> = {
+  "laptop-stand-for-bed-foldable-aluminum-mouse-board": {
+    "overview": "This is a foldable aluminum laptop stand that doubles as a small bed or sofa table. Its jointed legs set the height and angle, and a clip-on mouse board gives you room for a mouse.",
+    "bestFor": "Good for working or watching in bed or on the couch, and for raising a laptop on a desk. It is not a full desk for a large monitor, and the top fits a laptop up to about 18.9 in wide.",
+    "howToUse": "Unfold the legs, press each joint button to set the angle, then release to lock. Fit the stoppers before tilting the top, and clip on the mouse board on the side you use. A common mistake is leaving one joint unlocked, which lets the top sag.",
+    "care": "Wipe the top and legs with a dry cloth. Keep grit out of the joints and do not force a joint without pressing its button, which wears the locking teeth.",
+    "compare": {
+      "heading": "Aluminum folding laptop stand vs wooden lap desk",
+      "text": "An aluminum stand adjusts height and tilt and folds small, so it works in bed, on a sofa and on a desk. A wooden lap desk rests on your legs at one height and is simpler. Choose aluminum if you change positions often."
+    },
+    "faqs": [
+      {
+        "question": "How big is the laptop stand top?",
+        "answer": "The top is 18.9 x 10.24 in (48 x 26 cm), plus a 7.07 x 6.3 in mouse board."
+      },
+      {
+        "question": "How much weight does it hold?",
+        "answer": "Up to 44 lb (20 kg)."
+      },
+      {
+        "question": "What comes in the box?",
+        "answer": "The folding table, a mouse board, an adjusting knob, two movable stoppers and a user manual."
+      }
+    ]
+  },
+  "mobile-laptop-stand-rolling-desk-adjustable-height-black": {
+    "overview": "This is a mobile laptop stand in the form of a small rolling desk with an adjustable height top. It goes from about 27 in to 38.6 in, so it works next to a chair, over a sofa or as a short standing desk.",
+    "bestFor": "Suits people who move between the couch, bed and a corner workspace with a laptop, or need a spare side desk. It is not a full computer desk for two monitors, and the top does not tilt.",
+    "howToUse": "Build it on the floor, fit the casters last, then set the height with the leg knobs and tighten them firmly. Roll the base under the sofa so the top sits over your lap. A common mistake is setting the two legs at different heights.",
+    "care": "Wipe the top with a dry cloth and dry spills quickly. Retighten the height knobs and screws now and then; loose joints are what make a rolling desk wobble over time.",
+    "compare": {
+      "heading": "Rolling laptop stand desk vs desktop laptop stand",
+      "text": "A rolling stand desk is its own small table that moves around the room. A desktop laptop stand only raises the screen on an existing desk. Choose the rolling desk if you work from the sofa or bed."
+    },
+    "faqs": [
+      {
+        "question": "How tall does this laptop stand go?",
+        "answer": "The height adjusts from 27.16 in to 38.58 in (69 to 98 cm)."
+      },
+      {
+        "question": "How big is the top?",
+        "answer": "The top is 31.5 x 15.75 in (80 x 40 cm)."
+      },
+      {
+        "question": "Does it have wheels?",
+        "answer": "Yes, four casters so it rolls between rooms."
+      }
+    ]
+  },
+  "tool-chest-8-drawer-rolling-with-top-box-blue": {
+    "overview": "This is a two-piece rolling tool chest: a top box with drawers that lifts off, and a bottom cart with more drawers and a cabinet. It gives a home garage 8 drawers of organized tool storage on wheels.",
+    "bestFor": "Good for a home garage or hobby workshop that needs drawers for hand tools and a carry box for small jobs. It is not a professional 1,000 lb shop cabinet, so it suits hand and light power tools rather than heavy equipment.",
+    "howToUse": "Open the bottom cabinet and take out the top box first, then fit the casters and hooks. Put heavy tools in the lowest drawers and small bits in the shallow top drawers. A common mistake is rolling it with the casters still locked.",
+    "care": "Wipe it with a dry cloth and keep it out of standing water. Damp floors and scratched paint invite rust, so touch up chips and keep the liners in the drawers.",
+    "compare": {
+      "heading": "Two-piece tool chest vs single rolling cabinet",
+      "text": "A two-piece chest lets you carry the top box to a job and still roll the base. A single cabinet has no lift-off box but a lower work height. Choose the two-piece chest if you often work away from the bench."
+    },
+    "faqs": [
+      {
+        "question": "How big is the tool chest?",
+        "answer": "About 24.4 x 13 x 42.5 in assembled. The top box is about 23.6 x 10.3 x 13.5 in and the bottom cart about 24.4 x 13 x 29.3 in."
+      },
+      {
+        "question": "How many drawers does it have?",
+        "answer": "8 drawers in total, 3 small and 5 large, plus a lower cabinet."
+      },
+      {
+        "question": "Does it need assembly?",
+        "answer": "Only a little. Take the top box out of the bottom cabinet, then install the casters and side hooks."
+      }
+    ]
+  },
+  "medicine-cabinet-arched-doors-wall-mounted-white-24-inch": {
+    "overview": "This is a wall mounted medicine cabinet with two arched doors and two inner shelves. It is about 2 ft square and 7.9 in deep, so it fits over a toilet or beside a vanity mirror.",
+    "bestFor": "Suits bathrooms with a modern or soft farmhouse look that need closed storage for light toiletries. It is not built for heavy loads (22 lb total) and has no mirror or lock.",
+    "howToUse": "Assemble the body and doors, then hang it level into studs or anchors. Put taller bottles on the bottom tier and small jars on top. A common mistake is overloading one shelf, which can make the doors sag.",
+    "care": "Dust and wipe it with a slightly damp cloth, then dry. Run the fan after a shower; long exposure to steam and spray is what wears out MDF edges.",
+    "compare": {
+      "heading": "Arched door cabinet vs open bathroom shelf",
+      "text": "A closed arched cabinet hides clutter and keeps dust off toiletries. An open shelf is cheaper and quicker to reach but shows everything. Choose the cabinet if you want the wall to look tidy."
+    },
+    "faqs": [
+      {
+        "question": "What are the dimensions of this medicine cabinet?",
+        "answer": "It is 23.6 in wide, 7.9 in deep and 23.6 in tall (60 x 20 x 60 cm)."
+      },
+      {
+        "question": "How much weight can it hold?",
+        "answer": "Up to 6.6 lb on each shelf and 22 lb for the whole cabinet."
+      },
+      {
+        "question": "Is assembly required?",
+        "answer": "Yes. It ships flat with the hardware and must be mounted to the wall."
+      }
+    ]
+  },
+  "medicine-cabinet-wall-mounted-towel-bars-white-gold": {
+    "overview": "This is a wall mounted medicine cabinet that combines a closed 2-door cupboard, an open shelf and two towel bars in one piece. It frees up the vanity top in a small bathroom.",
+    "bestFor": "Good for small bathrooms where towels and toiletries both need a home above the sink or toilet. It has no mirror, so it does not replace a vanity mirror, and it is not lockable for medicines that must be kept from children.",
+    "howToUse": "Find the studs or use anchors rated for the loaded weight, mark the height so the towel bars clear the toilet tank or faucet, then fix the cabinet level. A common mistake is loading the top board before the screws are fully tightened.",
+    "care": "Wipe it with a soft damp cloth and dry it straight away. Run the exhaust fan after showers; steady moisture on cut edges is what shortens the life of engineered wood.",
+    "compare": {
+      "heading": "Medicine cabinet with towel bars vs mirrored cabinet",
+      "text": "A cabinet with towel bars adds open shelf space and towel storage but no mirror. A mirrored cabinet replaces the mirror over the sink but usually has no towel rail. Pick this one if you already have a mirror and need towel space."
+    },
+    "faqs": [
+      {
+        "question": "How big is this medicine cabinet?",
+        "answer": "It measures 21.5 x 8 x 31.5 in (55 x 20 x 80 cm)."
+      },
+      {
+        "question": "How much weight do the towel bars hold?",
+        "answer": "Each towel bar is rated for up to 11 lb, each shelf for 22 lb and the top board for 44 lb."
+      },
+      {
+        "question": "Does it need assembly?",
+        "answer": "Yes. It ships flat with an instruction sheet and is mounted to the wall."
+      }
+    ]
+  },
+  "pull-out-recycling-bin-dual-27-qt-under-sink": {
+    "overview": "This is a pull-out recycling bin system with two 27 qt bins on a metal slide that screws into a kitchen base cabinet. It turns an under-sink or base cabinet into a hidden trash and recycling station.",
+    "bestFor": "Good for kitchens with a base cabinet at least 11.5 in wide inside the door opening and about 22 in deep. It is not a fit for shallow vanity cabinets or for households that fill a 13 gallon bag daily, since each bin is 27 qt.",
+    "howToUse": "Measure the narrowest point of the door opening, the depth past any hinges and the height under the sink trap. Screw the frame to the cabinet floor, check that the doors clear the handle, then drop in the bins. A common mistake is skipping the pipe measurement under the sink.",
+    "care": "Lift out and wash the bins with warm soapy water, and use liners to keep them clean. Wipe spills off the rails quickly; sticky residue and crumbs wear the bearings.",
+    "compare": {
+      "heading": "Pull-out dual bin vs freestanding recycling can",
+      "text": "A pull-out dual bin frees floor space and hides trash inside a cabinet, but it needs a cabinet that fits and a short install. A freestanding can needs no tools and holds more, but it takes floor space. Choose the pull-out for small kitchens."
+    },
+    "faqs": [
+      {
+        "question": "What cabinet size does this recycling bin need?",
+        "answer": "A cabinet opening of at least 11.5 in wide. The unit is about 21.9 in deep, 10.6 in wide and 18.9 in tall."
+      },
+      {
+        "question": "How much does each bin hold?",
+        "answer": "Each bin holds 27 qt (about 25 L), and the slide is rated for 55 lb."
+      },
+      {
+        "question": "How is it installed?",
+        "answer": "It is bottom mounted: the frame screws to the cabinet floor and the bins sit in the sliding basket."
+      }
+    ]
+  },
+  "hitch-bike-rack-2-bike-folding-steel-2-inch": {
+    "overview": "This is a compact hanging-style hitch bike rack for two bikes. It fits a 2 in receiver, folds when empty and comes with a hitch tightener and straps.",
+    "bestFor": "Good for one or two riders carrying standard bikes with a top tube. It is not made for e-bikes, fat tire bikes or bikes over 35 lb, and it does not fit 1.25 in receivers.",
+    "howToUse": "Slide the rack in, fit the hitch tightener and fold up the arms. Hang the heavier bike first, nearest the vehicle, and face the second bike the other way. A common mistake is leaving the cradle straps loose, which lets the frames knock together.",
+    "care": "Rinse and dry the rack after wet or salty roads. Keep the tightener snug and swap worn rubber straps, since wear there is what causes rattling.",
+    "compare": {
+      "heading": "2 bike vs 4 bike hitch rack",
+      "text": "A 2 bike rack is shorter, lighter and sticks out less behind the vehicle, which helps with parking. A 4 bike rack carries the whole family but is longer and heavier. Choose the 2 bike rack if you rarely carry more than two."
+    },
+    "faqs": [
+      {
+        "question": "How much weight does this hitch bike rack hold?",
+        "answer": "Up to 35 lb per bike, 70 lb in total."
+      },
+      {
+        "question": "What hitch receiver does it need?",
+        "answer": "A 2 in hitch receiver."
+      },
+      {
+        "question": "Can I open the trunk with the rack installed?",
+        "answer": "Yes. The rack tilts down for trunk access, and the arms fold down when it is empty."
+      }
+    ]
+  },
+  "hitch-bike-rack-4-bike-folding-steel-2-inch": {
+    "overview": "This is a hanging-style hitch bike rack that carries up to four bikes on two fold-down arms. It fits a 2 in receiver and comes with a hitch tightener and straps.",
+    "bestFor": "Good for families and groups carrying regular bikes with a top tube. It is not suited to heavy e-bikes, fat tire bikes or bikes over 35 lb, and it does not fit 1.25 in receivers.",
+    "howToUse": "Insert the rack, fit the hitch tightener, then fold up the arms. Load the heaviest bike closest to the vehicle and alternate the direction of the handlebars so bikes nest. A common mistake is skipping the long tie-down strap, which lets bikes swing.",
+    "care": "Rinse off road salt and dirt and dry it before folding. Re-tighten the hitch tightener and replace cracked rubber straps, since loose parts are what cause rattling and wear.",
+    "compare": {
+      "heading": "Hanging hitch rack vs platform hitch rack",
+      "text": "A hanging rack carries more bikes for less money and weighs less, but bikes hang by the top tube and can touch. A platform rack holds bikes by the wheels and suits e-bikes, but costs more and usually carries two. Choose hanging for several light bikes."
+    },
+    "faqs": [
+      {
+        "question": "How many bikes does this hitch bike rack carry?",
+        "answer": "Up to four bikes, with up to 35 lb on each bike position."
+      },
+      {
+        "question": "What receiver size does it fit?",
+        "answer": "A 2 in hitch receiver."
+      },
+      {
+        "question": "Does it fold?",
+        "answer": "Yes. The carry arms fold down when not in use and the rack tilts down for trunk access."
+      }
+    ]
+  },
+  "hitch-bike-rack-2-ebike-platform-foldable-tilting": {
+    "overview": "This is a platform hitch bike rack that carries two bikes, including e-bikes and fat tire bikes, on wheel cradles. It mounts in a 2 in hitch receiver, tilts for trunk access and folds up when empty.",
+    "bestFor": "Good for riders with heavy e-bikes or mixed bike sizes who have a 2 in receiver. It does not fit 1.25 in receivers, and it is not made for tandem bikes or tricycles.",
+    "howToUse": "Slide the rack into the receiver, insert and lock the hitch pin, then unfold the trays. Load the heavier bike closest to the vehicle and tighten the frame arms and wheel straps. A common mistake is driving before re-checking strap tension after the first few miles.",
+    "care": "Rinse off road salt and grit after trips and let it dry before folding. Keep the hitch pin lock lubricated and replace worn straps, since loose straps are what let bikes shift.",
+    "compare": {
+      "heading": "Platform hitch rack vs hanging hitch rack",
+      "text": "A platform rack holds bikes by the wheels, so heavy e-bikes and bikes with odd frames load easily and frames do not touch. A hanging rack is lighter and cheaper but needs a top tube and lifting the bike high. Choose the platform rack for e-bikes."
+    },
+    "faqs": [
+      {
+        "question": "What hitch size does this bike rack need?",
+        "answer": "A 2 in hitch receiver."
+      },
+      {
+        "question": "How much weight can it carry?",
+        "answer": "Up to 180 lb in total across the two bikes."
+      },
+      {
+        "question": "What wheel and tire sizes fit?",
+        "answer": "Wheels from 17 to 29 in, tires up to 5.5 in wide, and a wheelbase up to 63 in."
+      }
+    ]
+  },
+  "mobile-laptop-stand-desk-with-storage-shelves-white": {
+    "overview": "This is a rolling laptop stand desk with three storage shelves under a height adjustable top. It works as a bedside laptop table, a small study desk or a short standing desk.",
+    "bestFor": "Good for bedrooms, dorms and small home offices that need a movable desk with some storage. It is not a full-size desk for two monitors, and at 33.4 in maximum it suits sitting more than tall standing users.",
+    "howToUse": "Assemble the frame and shelves, fit the casters, then set the height with the leg knobs and tighten them. Lock the casters before use. A common mistake is setting the two legs to slightly different heights, which tilts the top.",
+    "care": "Wipe it with a damp cloth and dry it. Keep heavy items on the lower shelves, and retighten the knobs and screws now and then so the desk stays steady.",
+    "compare": {
+      "heading": "Laptop desk with shelves vs plain rolling laptop desk",
+      "text": "A desk with shelves keeps books, a basket or a desktop tower within reach, which helps in a small room. A plain rolling desk is lighter and slides further under a bed or sofa. Choose shelves if the desk is also your storage."
+    },
+    "faqs": [
+      {
+        "question": "How tall does this laptop stand desk adjust?",
+        "answer": "From 23.6 in to 33.4 in (60 to 85 cm), with stepless knobs on the legs."
+      },
+      {
+        "question": "How big is the top?",
+        "answer": "31.5 x 15.7 in (80 x 40 cm)."
+      },
+      {
+        "question": "Does it have wheels that lock?",
+        "answer": "Yes. It rolls on large casters that lock in place."
+      }
+    ]
+  },
   "kitchen-trash-can-13-gallon-open-top-stainless": {
     "overview": "This is a 13 gallon round stainless steel trash can with an open top and a removable inner bucket. It takes trash hands-free in kitchens, entryways and offices.",
     "bestFor": "It suits busy kitchens, home offices and entryways where people drop trash often. It is not for food waste that needs a sealed lid to hold odors.",

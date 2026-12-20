@@ -56,12 +56,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "kitchen-dining": {
     "seoTitle": "Kitchen Organizers, Spice Racks & Bread Boxes",
-    "seoDescription": "Shop 53 spice racks, bread boxes, kitchen carts and cabinet organizers at Sesoris, priced $15.99 to $126.99. Every item ships from a US warehouse to US addres",
-    "intro": "Kitchen & Pantry at Sesoris is a collection of 53 spice racks, bread boxes, kitchen carts and cabinet organizers, priced from $15.99 to $126.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 54 spice racks, bread boxes, kitchen carts and cabinet organizers at Sesoris, priced $15.99 to $126.99. Every item ships from a US warehouse to US addres",
+    "intro": "Kitchen & Pantry at Sesoris is a collection of 54 spice racks, bread boxes, kitchen carts and cabinet organizers, priced from $15.99 to $126.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Kitchen & Pantry collection",
-        "text": "The collection covers spice racks, bread boxes, kitchen carts and cabinet organizers. Examples include the Glass Storage Container, Pumpkin Jar with Bamboo Lid ($15.99), the 2-Tier Rolling Bar Cart with Wine Rack, Gold and White ($55.99), the Kitchen Trash Can, 13 Gallon Open Top, Stainless Steel ($126.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers spice racks, bread boxes, kitchen carts and cabinet organizers. Examples include the Glass Storage Container, Pumpkin Jar with Bamboo Lid ($15.99), the 3-Tier Kitchen Utility Cart, Microwave Stand, Rustic Brown ($55.99), the Kitchen Trash Can, 13 Gallon Open Top, Stainless Steel ($126.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -79,7 +79,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Kitchen & Pantry?",
-        "answer": "There are 53 products in stock in this collection right now, priced from $15.99 to $126.99."
+        "answer": "There are 54 products in stock in this collection right now, priced from $15.99 to $126.99."
       }
     ],
     "relatedCategories": [
@@ -124,12 +124,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "outdoor-travel": {
     "seoTitle": "Packing Cubes & Travel Organizers",
-    "seoDescription": "Shop 2 packing cubes, travel bottles and document organizers at Sesoris, priced $13.99 to $14.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Travel Organizers at Sesoris is a collection of 2 packing cubes, travel bottles and document organizers, priced from $13.99 to $14.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 5 packing cubes, travel bottles and document organizers at Sesoris, priced $13.99 to $155.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Travel Organizers at Sesoris is a collection of 5 packing cubes, travel bottles and document organizers, priced from $13.99 to $155.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Travel Organizers collection",
-        "text": "The collection covers packing cubes, travel bottles and document organizers. Examples include the Zippered Travel Document Organizer, 12 Pockets, Silver Gray ($13.99), the Packing Cubes, 9-Piece Set ($14.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers packing cubes, travel bottles and document organizers. Examples include the Zippered Travel Document Organizer, 12 Pockets, Silver Gray ($13.99), the Hitch Bike Rack for 2 Bikes, Folding Steel, 2 in. Receiver ($129.99), the Hitch Bike Rack for 2 E-Bikes, Foldable Platform, Black ($155.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -147,7 +147,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Travel Organizers?",
-        "answer": "There are 2 products in stock in this collection right now, priced from $13.99 to $14.99."
+        "answer": "There are 5 products in stock in this collection right now, priced from $13.99 to $155.99."
       }
     ],
     "relatedCategories": [
@@ -226,12 +226,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "bathroom-storage": {
     "seoTitle": "Bathroom Cabinets, Shower Caddies & Storage",
-    "seoDescription": "Shop 19 bathroom cabinets, shower caddies and toilet paper storage at Sesoris, priced $17.99 to $96.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Bathroom Storage at Sesoris is a collection of 19 bathroom cabinets, shower caddies and toilet paper storage, priced from $17.99 to $96.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 21 bathroom cabinets, shower caddies and toilet paper storage at Sesoris, priced $17.99 to $113.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Bathroom Storage at Sesoris is a collection of 21 bathroom cabinets, shower caddies and toilet paper storage, priced from $17.99 to $113.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Bathroom Storage collection",
-        "text": "The collection covers bathroom cabinets, shower caddies and toilet paper storage. Examples include the Toilet Paper Holder with Shelf, Matte Black ($17.99), the Bathroom Organizer Wall Cabinet with Mirror Door, White ($49.99), the Over the Toilet Storage, Arched Wall Cabinet, Oak ($96.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers bathroom cabinets, shower caddies and toilet paper storage. Examples include the Toilet Paper Holder with Shelf, Matte Black ($17.99), the Bathroom Shelf Mirror Cabinet, Double Door, 22 in., White ($54.99), the Medicine Cabinet with 2 Arched Doors, White, 23.6 in. ($113.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -249,7 +249,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Bathroom Storage?",
-        "answer": "There are 19 products in stock in this collection right now, priced from $17.99 to $96.99."
+        "answer": "There are 21 products in stock in this collection right now, priced from $17.99 to $113.99."
       }
     ],
     "relatedCategories": [
@@ -294,12 +294,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "garage-storage": {
     "seoTitle": "Garage Shelving & Tool Organizers",
-    "seoDescription": "Shop 15 garage shelving, wall racks and tool organizers at Sesoris, priced $28.99 to $206.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Garage & Tools at Sesoris is a collection of 15 garage shelving, wall racks and tool organizers, priced from $28.99 to $206.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 16 garage shelving, wall racks and tool organizers at Sesoris, priced $28.99 to $206.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Garage & Tools at Sesoris is a collection of 16 garage shelving, wall racks and tool organizers, priced from $28.99 to $206.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Garage & Tools collection",
-        "text": "The collection covers garage shelving, wall racks and tool organizers. Examples include the Tool Organizer Wall Rack, 49.5 in., 3 Rails and 9 Hooks ($28.99), the Freestanding Vertical Bike Rack for 4 Bikes, 85 in., Black ($102.99), the Rolling Tool Chest, 5 Drawers, 20.8 in., Green and Black ($206.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers garage shelving, wall racks and tool organizers. Examples include the Tool Organizer Wall Rack, 49.5 in., 3 Rails and 9 Hooks ($28.99), the Wire Shelving Unit, 4 Tier, 46 x 17.7 x 65 in., Wheels ($107.99), the Rolling Tool Chest, 5 Drawers, 20.8 in., Green and Black ($206.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -317,7 +317,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Garage & Tools?",
-        "answer": "There are 15 products in stock in this collection right now, priced from $28.99 to $206.99."
+        "answer": "There are 16 products in stock in this collection right now, priced from $28.99 to $206.99."
       }
     ],
     "relatedCategories": [
@@ -328,12 +328,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "home-office": {
     "seoTitle": "Desk Organizers & Monitor Stands",
-    "seoDescription": "Shop 7 desk organizers, monitor stands and drawer organizers at Sesoris, priced $17.99 to $163.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Home Office at Sesoris is a collection of 7 desk organizers, monitor stands and drawer organizers, priced from $17.99 to $163.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 10 desk organizers, monitor stands and drawer organizers at Sesoris, priced $17.99 to $163.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Home Office at Sesoris is a collection of 10 desk organizers, monitor stands and drawer organizers, priced from $17.99 to $163.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Home Office collection",
-        "text": "The collection covers desk organizers, monitor stands and drawer organizers. Examples include the Foldable Laptop Stand, Aluminum, 7 Heights, Black ($17.99), the Rolling File Cabinet, 2 Drawers, Wood Printer Stand ($79.99), the Lateral File Cabinet, 2 Drawers, Steel with Lock, Black ($163.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers desk organizers, monitor stands and drawer organizers. Examples include the Foldable Laptop Stand, Aluminum, 7 Heights, Black ($17.99), the Mobile Laptop Stand Desk, Rolling, Adjustable Height, Black ($69.99), the Lateral File Cabinet, 2 Drawers, Steel with Lock, Black ($163.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -351,7 +351,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Home Office?",
-        "answer": "There are 7 products in stock in this collection right now, priced from $17.99 to $163.99."
+        "answer": "There are 10 products in stock in this collection right now, priced from $17.99 to $163.99."
       }
     ],
     "relatedCategories": [
