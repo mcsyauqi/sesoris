@@ -1,0 +1,324 @@
+{
+ "slug": "home-improvement-statistics",
+ "title": "Home Improvement Statistics 2026: U.S. Spending, Projects and DIY Data",
+ "description": "U.S. home improvement statistics from Census, Harvard JCHS and retailer filings: $383.8B spent on owner-occupied homes in 2025, project types, DIY and 2027 outlook.",
+ "updated": "2026-12-20",
+ "updatedLabel": "December 20, 2026",
+ "hero": "/images/stats/home-improvement-statistics/featured-v2.webp",
+ "jsonLd": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BlogPosting",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#article",
+    "headline": "Home Improvement Statistics 2026: U.S. Spending, Projects and DIY Data",
+    "description": "U.S. home improvement statistics from Census, Harvard JCHS and retailer filings: $383.8B spent on owner-occupied homes in 2025, project types, DIY and 2027 outlook.",
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-20",
+    "mainEntityOfPage": "https://www.sesoris.com/blog/home-improvement-statistics",
+    "image": "https://www.sesoris.com/images/stats/home-improvement-statistics/featured-v2.webp",
+    "inLanguage": "en-US",
+    "author": {
+     "@id": "https://www.sesoris.com/#organization"
+    },
+    "publisher": {
+     "@id": "https://www.sesoris.com/#organization"
+    }
+   },
+   {
+    "@type": "Dataset",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#dataset",
+    "name": "U.S. Home Improvement Statistics 2026 (Sesoris compilation)",
+    "description": "Compilation of U.S. home improvement statistics from primary sources: U.S. Census Bureau value of private residential improvements to owner-occupied homes 2012-2025 and private residential construction totals, Census advance retail sales of building material and garden dealers January-November 2026, Joint Center for Housing Studies of Harvard University tabulations of the 2023 American Housing Survey (spending by project type, DIY versus professional, homeowner age, per-owner spending, disaster repairs, energy-related projects, housing stock age) and its Leading Indicator of Remodeling Activity outlook of October 2026, and Home Depot and Lowe's fiscal 2025 sales and store counts, with derived calculations.",
+    "url": "https://www.sesoris.com/blog/home-improvement-statistics",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "isAccessibleForFree": true,
+    "temporalCoverage": "2002/2027",
+    "spatialCoverage": {
+     "@type": "Place",
+     "name": "United States"
+    },
+    "dateModified": "2026-12-20",
+    "isBasedOn": [
+     "https://www.census.gov/construction/c30/xlsx/private.xlsx",
+     "https://www.census.gov/construction/c30/xlsx/privateha2.xlsx",
+     "https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_Improving_Americas_Housing_2025_Embargoed.pdf",
+     "https://www.jchs.harvard.edu/press-releases/remodeling-spending-continues-stagnate",
+     "https://www.census.gov/retail/marts/www/marts_current.pdf",
+     "https://ir.homedepot.com/news-releases/2026/02-24-2026-110040985",
+     "https://corporate.lowes.com/sites/lowes-corp/files/Quaterly-results/Lowes-Q4-2025-Press-Release-Final.pdf"
+    ],
+    "distribution": [
+     {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://www.sesoris.com/data/home-improvement-statistics.csv"
+     }
+    ],
+    "keywords": [
+     "home improvement statistics",
+     "remodeling spending",
+     "DIY home improvement",
+     "American Housing Survey",
+     "construction spending"
+    ]
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#g1-improvement-spending-trend",
+    "contentUrl": "https://www.sesoris.com/images/stats/home-improvement-statistics/g1-improvement-spending-trend-v1.webp",
+    "name": "Bar chart of U.S. owner-occupied home improvement spending from 2012 to 2025, rising from 115.3 billion dollars in 2012 to 383.8 billion dollars in 2025, with a dip in 2023",
+    "caption": "Value of private residential improvements put in place, owner-occupied homes, current dollars.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/home-improvement-statistics#g1-improvement-spending-trend",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#g2-improvement-share",
+    "contentUrl": "https://www.sesoris.com/images/stats/home-improvement-statistics/g2-improvement-share-v1.webp",
+    "name": "Line chart of owner-occupied improvements as a share of private residential construction spending, 42.1 percent in 2012, falling to 33.7 percent in 2021 and rising to 41.6 percent in 2025",
+    "caption": "Improvements as a share of private residential construction (new single-family, new multifamily and improvements). Our calculation.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/home-improvement-statistics#g2-improvement-share",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#g6-three-measures",
+    "contentUrl": "https://www.sesoris.com/images/stats/home-improvement-statistics/g6-three-measures-v1.webp",
+    "name": "Horizontal bar chart comparing four official measures of U.S. home improvement spending: Census 330.7 billion dollars in 2023, AHS improvements 405 billion dollars, AHS improvements plus repairs 510 billion dollars, and JCHS LIRA outlook of about 525 billion dollars",
+    "caption": "Four official measures of U.S. home improvement spending; scope and year differ.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/home-improvement-statistics#g6-three-measures",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#g7-per-owner",
+    "contentUrl": "https://www.sesoris.com/images/stats/home-improvement-statistics/g7-per-owner-v1.webp",
+    "name": "Grouped bar chart of average annual spending per U.S. homeowner: improvements 3,300 dollars in 2019 and 4,700 dollars in 2023; maintenance 800 dollars in 2019 and 1,200 dollars in 2023",
+    "caption": "Average annual spending per homeowner, owner-occupied homes, current dollars as published.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/home-improvement-statistics#g7-per-owner",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#g3-project-types",
+    "contentUrl": "https://www.sesoris.com/images/stats/home-improvement-statistics/g3-project-types-v1.webp",
+    "name": "Donut chart of U.S. homeowner improvement spending by project type in 2023: replacements 49 percent or 197 billion dollars, discretionary 30 percent or 121 billion dollars, outside property 15 percent or 63 billion dollars, disaster repairs 6 percent or 24 billion dollars",
+    "caption": "Share of homeowner improvement spending by project type, owner-occupied homes, 2023 (total $405 billion).",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/home-improvement-statistics#g3-project-types",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#g10-disaster-repairs",
+    "contentUrl": "https://www.sesoris.com/images/stats/home-improvement-statistics/g10-disaster-repairs-v1.webp",
+    "name": "Bar chart of U.S. homeowner disaster repair spending over two-year periods, inflation-adjusted: 16 billion dollars in 2002-2003 and 49 billion dollars in 2022-2023",
+    "caption": "Homeowner spending on disaster repairs, two-year totals, inflation-adjusted.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/home-improvement-statistics#g10-disaster-repairs",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#g4-diy-vs-pro",
+    "contentUrl": "https://www.sesoris.com/images/stats/home-improvement-statistics/g4-diy-vs-pro-v1.webp",
+    "name": "Bar chart of U.S. homeowner improvement spending by installation type in 2023: professional 84.1 percent and do-it-yourself 15.9 percent; average professional project 7,800 dollars versus typical DIY project 2,600 dollars",
+    "caption": "Share of homeowner improvement spending by installation type, 2023. Professional share is our calculation (100% minus DIY share).",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/home-improvement-statistics#g4-diy-vs-pro",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#g5-spending-by-age",
+    "contentUrl": "https://www.sesoris.com/images/stats/home-improvement-statistics/g5-spending-by-age-v1.webp",
+    "name": "Horizontal bar chart of U.S. home improvement spending share by homeowner age in 2023: 65 and over 27 percent, 55 to 64 24 percent, 45 to 54 20 percent, 35 to 44 21 percent, under 35 8 percent",
+    "caption": "Share of homeowner improvement spending by age of household head, 2023.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/home-improvement-statistics#g5-spending-by-age",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#g9-building-materials-sales",
+    "contentUrl": "https://www.sesoris.com/images/stats/home-improvement-statistics/g9-building-materials-sales-v1.webp",
+    "name": "Bar chart of U.S. building material and garden store sales: 486.8 billion dollars in January to November 2026, up 4.6 percent, and seasonally adjusted November sales of 42,362 million dollars in 2025 and 44,345 million dollars in 2026",
+    "caption": "Retail sales, building material and garden equipment and supplies dealers (NAICS 444).",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/home-improvement-statistics#g9-building-materials-sales",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#g8-retailers",
+    "contentUrl": "https://www.sesoris.com/images/stats/home-improvement-statistics/g8-retailers-v1.webp",
+    "name": "Bar chart of fiscal 2025 net sales: The Home Depot 164.7 billion dollars with 2,359 stores and Lowe's 86.3 billion dollars with 1,759 stores, combined 251.0 billion dollars",
+    "caption": "Net sales, fiscal 2025, as reported by the companies.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/home-improvement-statistics#g8-retailers",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://www.sesoris.com/blog/home-improvement-statistics#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "How much do Americans spend on home improvement each year?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "It depends on the measure. The Census Bureau counts $383,827 million (about $383.8 billion) of improvements to owner-occupied homes in 2025. Harvard's Joint Center for Housing Studies, using the 2023 American Housing Survey, puts homeowner improvement spending at $405 billion in 2023, or $510 billion including repairs (JCHS). Its latest outlook expects owner improvement and repair spending to hover around $525 billion through the third quarter of 2027 (JCHS LIRA)."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Is home improvement spending going up or down in 2026?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Mostly flat. In its October 22, 2026 outlook, Harvard JCHS said annual spending is expected to stay around $525 billion, with year-over-year growth of just 1.5 percent by the third quarter of 2027. Retail sales at building material and garden stores were up 4.6% in January-November 2026 in current dollars (Census Bureau), but that figure includes garden supplies and business buyers and is not adjusted for prices."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How much does the average homeowner spend on home improvements?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "About $4,700 on improvements and $1,200 on maintenance in 2023, averaged across all homeowners (JCHS tabulations of the American Housing Survey). That is up from $3,300 and $800 in 2019. Among owners who actually did a project, the typical DIY project cost $2,600 and the average professional project $7,800."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How many homeowners do home improvement projects?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Almost 26 million households, or 29.7 percent of owners, spent money on improvements in 2023, compared with just over 22 million (28.0 percent) in 2019 (JCHS). About 75 percent of owners (65 million) spent something on maintenance."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What percentage of home improvement is DIY?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "15.9 percent of homeowner improvement spending in 2023, a historic low according to JCHS. DIY spending was $64 billion and counts materials only. In the mid-2000s, DIY was about a quarter of spending."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What are the most common types of home improvement spending?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Replacements of core systems such as roofing, windows and HVAC: 49 percent of homeowner improvement spending ($197 billion) in 2023. Discretionary remodels like kitchens, baths and additions were 30 percent ($121 billion), outside property 15 percent ($63 billion) and disaster repairs 6 percent ($24 billion), per JCHS."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How old is the average U.S. home?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The median age of the U.S. housing stock was 44 years in 2023, according to JCHS analysis of American Housing Survey data. Older homes need more replacement work, which is one reason replacement projects lead spending."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How big are Home Depot and Lowe's?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Home Depot reported fiscal 2025 sales of $164.7 billion and 2,359 retail stores (Home Depot fiscal 2025 results). Lowe's reported fiscal 2025 net sales of $86,286 million and 1,759 stores (Lowe's fiscal 2025 results). Together that is about $251.0 billion (our calculation), including sales to professional contractors and, for Home Depot, stores in Canada and Mexico."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Where does this data come from?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Only from primary publishers: the U.S. Census Bureau (construction spending and retail sales), the Joint Center for Housing Studies of Harvard University (its tabulations of the HUD American Housing Survey and its LIRA outlook), and the annual results of The Home Depot and Lowe's. See the methodology section for editions, links and limitations."
+      }
+     }
+    ]
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.sesoris.com"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.sesoris.com/blog"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Home Improvement Statistics",
+      "item": "https://www.sesoris.com/blog/home-improvement-statistics"
+     }
+    ]
+   }
+  ]
+ }
+}
