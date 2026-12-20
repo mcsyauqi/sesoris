@@ -35,6 +35,198 @@ export interface ProductGuide {
  *    published shipping and returns policy, not from an outside claim.
  */
 export const productGuides: Record<string, ProductGuide> = {
+  "laundry-basket-with-lid-90l-woven-rattan-liner": {
+    "overview": "This is a 90L laundry basket with a lid, hand-woven in PP rattan on a metal frame. A removable cotton liner lifts out for the trip to the washer and goes in the wash itself.",
+    "bestFor": "It suits bedrooms, bathrooms and closets where the hamper is on view and you want a woven look with a lid. It is not built for sorting lights and darks in one basket, since the 90L size has a single compartment.",
+    "howToUse": "Unfold the frame, stand it upright and pull the liner over the rim so it hooks on all sides. A common mistake is skipping the liner and dropping clothes straight onto the weave, which snags delicate fabric. Empty it before the liner is packed past the rim so the lid closes.",
+    "care": "Machine wash the liner and wipe the rattan with a damp cloth, then let both dry fully. Damp towels left inside and direct sun on the weave shorten its life.",
+    "compare": {
+      "heading": "Rattan laundry basket vs fabric laundry hamper",
+      "text": "A woven rattan basket with a frame holds its shape, looks like furniture and has a lid to hide the pile. A fabric hamper is lighter and cheaper, but it slumps when half full and usually has no lid."
+    },
+    "faqs": [
+      {
+        "question": "What are the dimensions?",
+        "answer": "The 90L basket is about 18.1 x 12.9 x 23.6 in. (46 x 32.8 x 60 cm)."
+      },
+      {
+        "question": "Can the liner be washed?",
+        "answer": "Yes. The cotton liner is removable and machine washable."
+      },
+      {
+        "question": "Does it fold?",
+        "answer": "Yes. The basket has a foldable design so it can be stored flat when not in use."
+      }
+    ]
+  },
+  "cube-storage-shelf-9-cube-fabric-steel-black": {
+    "overview": "This is a 9-cube storage shelf made of steel tubes and black fabric panels. It stands about 43 in. tall and 42 in. wide, and gives you nine 12.7 in. cubes for light everyday items.",
+    "bestFor": "It suits dorms, kids rooms, closets and bathrooms where you want open cubbies for folded clothes, shoes, toiletries or fabric bins. It is not the right pick for heavy books in bulk, a TV, or anything that needs a rigid wood surface.",
+    "howToUse": "Lay out all tubes and connectors first, then build one row at a time from the bottom up. A common mistake is pushing every joint fully tight before the frame is square, which makes the last panels hard to fit. Keep heavier things in the bottom row.",
+    "care": "Wipe the fabric panels with a damp cloth and let them dry before loading. Overloading a single cube, or leaving wet items on the fabric, shortens its life.",
+    "compare": {
+      "heading": "Fabric cube shelf vs plastic panel cube organizer",
+      "text": "A fabric and steel cube shelf is lighter and cheaper to move, and the panels are softer on shoes and bins. Plastic panel cube organizers feel more rigid and wipe down faster, but they weigh more and usually cost more for the same number of cubes."
+    },
+    "faqs": [
+      {
+        "question": "How big is each cube?",
+        "answer": "Each cube is about 12.68 x 11.73 x 13.07 in. (32.2 x 29.8 x 33.2 cm)."
+      },
+      {
+        "question": "How large is the whole shelf?",
+        "answer": "Built as a 3 x 3 unit it is about 41.73 in. (106 cm) wide and 43.3 in. (110 cm) tall."
+      },
+      {
+        "question": "Do I need tools to assemble it?",
+        "answer": "The tubes, fabric panels and plastic connectors fit together by hand following the included assembly manual."
+      }
+    ]
+  },
+  "cube-organizer-8-cube-with-doors-and-hanging-rod": {
+    "overview": "This is an 8-cube plastic organizer with doors and a hanging rod that works as a small wardrobe. Assembled it is about 27.6 in. wide, 17.7 in. deep and 56.7 in. tall.",
+    "bestFor": "It suits dorm rooms, kids rooms, rentals and spare rooms that need closed storage plus a short hanging space. It is not meant for long coats or full-length dresses, and it is not a fit for heavy items over 10 lb per cube.",
+    "howToUse": "Sort the panels, connectors and doors before you start and build from the bottom row up. A common mistake is pressing the connectors fully home too early, which makes later panels hard to insert. Fit the hanging rod before you add the top panel.",
+    "care": "Wipe panels and doors with a damp cloth and dry them. Overloading a cube past 10 lb or dragging the unit across the floor when full strains the connectors.",
+    "compare": {
+      "heading": "Cube organizer with doors vs open cube shelf",
+      "text": "Doors hide clutter and keep dust off folded clothes, which suits bedrooms and closets. An open cube shelf is quicker to grab from and better for display, but everything on it stays on view."
+    },
+    "faqs": [
+      {
+        "question": "How big is each cube?",
+        "answer": "Each cube is about 13.8 x 17.7 x 13.8 in. (35 x 45 x 35 cm)."
+      },
+      {
+        "question": "How much weight can each cube hold?",
+        "answer": "The maximum load per cube is 10 lb (4.54 kg)."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "PP plastic panels, ABS connectors and a rust-proof metal frame."
+      }
+    ]
+  },
+  "kitchen-trash-can-pull-out-double-35-qt-soft-close": {
+    "overview": "This is a double pull out kitchen trash can for a base cabinet. Two 35 qt. bins ride on soft close ball-bearing slides so trash and recycling stay hidden behind the cabinet door.",
+    "bestFor": "It suits kitchens with a free base cabinet at least 14.5 in. wide inside the opening and about 22 in. deep. It is not for narrow 12 in. cabinets, and it does not mount to the cabinet door.",
+    "howToUse": "Measure the cabinet opening, interior depth and height first, including any face frame. A common mistake is measuring the cabinet box instead of the opening, which leaves the frame hitting the door hinges. Screw the base to the cabinet floor, then add the bins.",
+    "care": "Wash the bins with warm water and mild soap and wipe the bracket dry. Overloading past 55 lb and leaving liquid under the bins shorten the life of the slides.",
+    "compare": {
+      "heading": "Pull out trash can vs freestanding kitchen trash can",
+      "text": "A pull out trash can frees floor space and hides odors and mess inside a cabinet, but it needs a spare base cabinet and some installation. A freestanding step can installs in seconds and moves anywhere, but it takes up floor space and stays on view."
+    },
+    "faqs": [
+      {
+        "question": "What size cabinet does it need?",
+        "answer": "A minimum cabinet opening of 14.5 in.; the frame is about 13.8 in. wide, 21.7 in. deep and 18.9 in. high."
+      },
+      {
+        "question": "How much do the bins hold?",
+        "answer": "Two 35 qt. (33 L) bins, with a total load of up to 55.12 lb (25 kg)."
+      },
+      {
+        "question": "How is it installed?",
+        "answer": "It mounts to the bottom of the cabinet on steel ball-bearing slides."
+      }
+    ]
+  },
+  "storage-bench-43-inch-folding-ottoman-gray-linen": {
+    "overview": "This is a 43 in. folding storage bench ottoman in gray linen. It gives you a padded seat for two and about 41.6 gal. of hidden storage, and it folds flat when empty.",
+    "bestFor": "It suits the end of a queen or king bed, an entryway or a window wall where you want seating and blanket storage in one piece. It is not the right pick if you need a wipe-clean surface or a bench taller than 15 in.",
+    "howToUse": "Unfold the body on a flat floor, drop the bottom panel in so it sits level, then close the lid. A common mistake is loading it before the bottom panel is seated, which lets the sides bow. Spread heavy items along the length.",
+    "care": "Vacuum the fabric and spot clean with a damp cloth and mild soap, then air dry with the lid open. Standing on the lid and storing damp items inside shorten its life.",
+    "compare": {
+      "heading": "Folding storage bench vs fixed wood storage bench",
+      "text": "A folding fabric bench is light, cheap to ship and packs away when guests leave. A fixed wood bench feels firmer and lasts longer under daily heavy use, but it is heavier and stays out all the time."
+    },
+    "faqs": [
+      {
+        "question": "How big is the bench?",
+        "answer": "About 43.19 in. long, 14.84 in. wide and 15 in. high (110 x 38 x 38 cm)."
+      },
+      {
+        "question": "How much can it store?",
+        "answer": "The interior holds about 41.6 gal. (157.5 L)."
+      },
+      {
+        "question": "How do I set it up?",
+        "answer": "Unfold the body and insert the bottom panel; to store it, remove the panel and fold it flat."
+      }
+    ]
+  },
+  "coffee-bar-cabinet-32-inch-slatted-doors-walnut": {
+    "overview": "This is a 32 in. coffee bar cabinet in walnut with black legs. It holds a coffee maker on top and mugs, beans and dishes behind two slatted doors on an adjustable shelf.",
+    "bestFor": "It suits a kitchen corner, dining room or entryway that needs a compact buffet about 32 in. tall. It is not wide enough to be a full sideboard for a large dining room, and it is not meant to hold more than 66 lb on top.",
+    "howToUse": "Assemble it on a soft surface, set the shelf height before loading, then fix both anti-toppling devices to the wall. A common mistake is skipping the anti-tip kit on a cabinet that will carry a heavy espresso machine. Run cords through the rear cable holes.",
+    "care": "Wipe with a soft, slightly damp cloth and dry right away. Spills left to soak into the MDF edges and overloading the top shorten its life.",
+    "compare": {
+      "heading": "Coffee bar cabinet vs open bakers rack",
+      "text": "A closed cabinet hides supplies behind doors and keeps dust off mugs, which looks tidier in a dining room. An open bakers rack shows everything and gives faster access, but it offers no hidden storage."
+    },
+    "faqs": [
+      {
+        "question": "What are the dimensions?",
+        "answer": "The cabinet is 32 x 16 x 32 in. (81 x 41 x 81 cm)."
+      },
+      {
+        "question": "Is the shelf adjustable?",
+        "answer": "Yes. The shelf is removable and moves between 3 positions in 1.3 in. steps."
+      },
+      {
+        "question": "How much weight can it hold?",
+        "answer": "The top surface is rated for 66 lb and the cabinet for 155 lb overall."
+      }
+    ]
+  },
+  "wire-shelving-5-tier-29-x-13-5-x-59-in-navy-blue": {
+    "overview": "This is a 5-tier wire shelving unit in navy blue steel, about 29 in. wide and 59 in. tall. Each shelf height adjusts along the posts and the feet level the unit on uneven floors.",
+    "bestFor": "It suits pantries, laundry rooms, home offices and living rooms where you want open storage in a color other than chrome or black. It is not a rolling cart, and it is not meant for very deep items, since shelves are about 13.4 in. deep.",
+    "howToUse": "Lay out the posts and shelves, set the bottom shelf first, then work upward and check that each shelf is level. A common mistake is loading before the feet are adjusted, which makes the unit rock. Put heavy items low.",
+    "care": "Wipe with a damp cloth and dry. Rain, standing water and overloading one shelf shorten its life.",
+    "compare": {
+      "heading": "Wire shelving vs solid metal shelving",
+      "text": "Wire shelves let air circulate and dust falls through, which helps in pantries and laundry rooms. Solid shelves keep small items from tipping and are easier for jars and boxes with narrow feet, but they trap dust and moisture."
+    },
+    "faqs": [
+      {
+        "question": "What are the dimensions?",
+        "answer": "About 29.13 in. wide, 13.39 in. deep and 59.06 in. tall (74 x 34 x 150 cm)."
+      },
+      {
+        "question": "Can I change the shelf heights?",
+        "answer": "Yes. Each shelf can be repositioned along the vertical posts."
+      },
+      {
+        "question": "Does it have wheels?",
+        "answer": "No. It stands on adjustable feet and has no casters."
+      }
+    ]
+  },
+  "storage-ottoman-cube-15-inch-faux-leather-brown": {
+    "overview": "This is a 15 in. folding storage ottoman covered in brown faux leather. It works as a footstool or extra seat and hides about 10.6 gal. of odds and ends inside.",
+    "bestFor": "It suits small living rooms, bedrooms, dorms and entryways that need a seat and hidden storage in one compact cube. It is not a good choice if you want a wide bench for two people or a fabric finish.",
+    "howToUse": "Unfold the cube, press the bottom board flat inside, then set the lid on top. A common mistake is skipping the bottom board, which leaves the sides unsupported. Sit in the center of the lid rather than on an edge.",
+    "care": "Wipe the faux leather with a soft damp cloth and dry it right away. Heat, direct sun and sharp objects in your pockets shorten the life of the cover.",
+    "compare": {
+      "heading": "Faux leather vs fabric storage ottoman",
+      "text": "Faux leather wipes clean quickly and resists spills, which helps near a sofa or in a kids room. Fabric feels warmer and hides small scuffs, but it soaks up spills and needs more cleaning."
+    },
+    "faqs": [
+      {
+        "question": "What size is the ottoman?",
+        "answer": "It measures about 15 x 15 x 15 in. (38 x 38 x 38 cm)."
+      },
+      {
+        "question": "How much does it hold inside?",
+        "answer": "The storage space is about 10.6 gal. (40 L)."
+      },
+      {
+        "question": "Can it be folded for storage?",
+        "answer": "Yes. It is a foldable design, so it can be folded flat when not in use."
+      }
+    ]
+  },
   "bike-rack-floor-stand-3-bikes-galvanized-steel": {
     "overview": "This is a galvanized steel floor bike rack that holds 3 bikes upright by their front or rear wheel. It is a simple way to stop bikes from tipping over in a garage or shed.",
     "bestFor": "It suits households with 2 or 3 bikes in the 22 to 28 in. wheel range, including older kids' bikes and adult road or hybrid bikes. It is not a fit for fat-tire bikes, most 29 in. mountain bikes or anyone who wants bikes off the floor.",

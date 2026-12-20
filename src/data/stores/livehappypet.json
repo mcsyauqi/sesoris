@@ -1097,5 +1097,47 @@
   "price": 79.99,
   "vid": "2132392843796004865",
   "inStock": true
+ },
+ {
+  "sku": "large-wooden-catio-with-plant-stands-108-inch:2037376683465150465",
+  "name": "Large Wooden Catio with 2 Plant Stands, 108 in.",
+  "price": 447.99,
+  "vid": "2037376683465150465",
+  "inStock": true
+ },
+ {
+  "sku": "adjustable-wooden-pet-gate-38-to-71-inch-brown:2122673883711967233",
+  "name": "Adjustable Wooden Pet Gate, 38 to 71 in Freestanding Brown",
+  "price": 77.99,
+  "vid": "2122673883711967233",
+  "inStock": true
+ },
+ {
+  "sku": "dog-playpen-16-panel-40-inch-metal-with-door:2030123241837785090",
+  "name": "Dog Playpen, 16 Panel 40 in Heavy Duty Metal with Door",
+  "price": 205.99,
+  "vid": "2030123241837785090",
+  "inStock": true
+ },
+ {
+  "sku": "single-door-wire-dog-crate-24-30-inch-folding:1891761152330952706",
+  "name": "Single Door Wire Dog Crate, Folding, 24 or 30 in (24 in)",
+  "price": 43.99,
+  "vid": "1891761152330952706",
+  "inStock": true
+ },
+ {
+  "sku": "single-door-wire-dog-crate-24-30-inch-folding:1891761152330952705",
+  "name": "Single Door Wire Dog Crate, Folding, 24 or 30 in (30 in)",
+  "price": 43.99,
+  "vid": "1891761152330952705",
+  "inStock": true
+ },
+ {
+  "sku": "aluminum-elevated-dog-bed-42-x-30-inch-mesh:2122284834125901825",
+  "name": "Elevated Dog Bed, Aluminum Frame Mesh Cot, 42 x 30 in",
+  "price": 110.99,
+  "vid": "2122284834125901825",
+  "inStock": true
  }
 ]
