@@ -1272,5 +1272,68 @@
   "price": 184.99,
   "vid": "2123775380156633090",
   "inStock": true
+ },
+ {
+  "sku": "bird-bath-resin-pedestal-lotus-34-inch-bronze:2097025164676194306",
+  "name": "Bird Bath, Resin Pedestal with Lotus Bowl, 34 in, Bronze",
+  "price": 38.99,
+  "vid": "2097025164676194306",
+  "inStock": true
+ },
+ {
+  "sku": "budgie-cage-stackable-flight-cage-24-inch-divider:2132410924224200706",
+  "name": "Budgie Cage, Stackable 24 in Flight Cage with Divider, White",
+  "price": 58.99,
+  "vid": "2132410924224200706",
+  "inStock": true
+ },
+ {
+  "sku": "chicken-nesting-box-3-hole-with-legs-lid:2016371100388933633",
+  "name": "Chicken Nesting Box, 3 Hole with Legs and Egg Lid, Green",
+  "price": 81.99,
+  "vid": "2016371100388933633",
+  "inStock": true
+ },
+ {
+  "sku": "chicken-nesting-box-metal-3-compartment-roll-out:1899355858253881346",
+  "name": "Chicken Nesting Box, 3 Compartment Galvanized Steel Roll Out",
+  "price": 72.99,
+  "vid": "1899355858253881346",
+  "inStock": true
+ },
+ {
+  "sku": "chicken-nesting-box-metal-6-compartment-2-tier:1899356535839498241",
+  "name": "Chicken Nesting Box, 6 Compartment 2 Tier Galvanized Steel",
+  "price": 90.99,
+  "vid": "1899356535839498241",
+  "inStock": true
+ },
+ {
+  "sku": "galvanized-chicken-feeder-with-lid-30-lb:2097012225932025857",
+  "name": "Chicken Feeder, Galvanized Gravity Hopper with Lid, 30 lb",
+  "price": 69.99,
+  "vid": "2097012225932025857",
+  "inStock": true
+ },
+ {
+  "sku": "gazebo-bird-feeder-hanging-2-lb-brown:2026218723766738945",
+  "name": "Gazebo Bird Feeder, Hanging Hexagon, 2.2 lb Seed, Brown",
+  "price": 30.99,
+  "vid": "2026218723766738945",
+  "inStock": true
+ },
+ {
+  "sku": "squirrel-proof-bird-feeder-metal-cage-4-port:1948668720578789378",
+  "name": "Squirrel Proof Bird Feeder, Metal Cage, 4 Port, Green",
+  "price": 32.99,
+  "vid": "1948668720578789378",
+  "inStock": true
+ },
+ {
+  "sku": "wind-chime-hummingbird-feeder-6-port-blue:1963484250650476545",
+  "name": "Wind Chime Hummingbird Feeder, 6 Feeder Balls, 22 in, Blue",
+  "price": 41.99,
+  "vid": "1963484250650476545",
+  "inStock": true
  }
 ]
