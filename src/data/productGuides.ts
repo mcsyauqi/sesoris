@@ -35,6 +35,798 @@ export interface ProductGuide {
  *    published shipping and returns policy, not from an outside claim.
  */
 export const productGuides: Record<string, ProductGuide> = {
+  "bathroom-cabinet-wall-mounted-rattan-door-white": {
+    "overview": "This is a compact wall mounted bathroom cabinet with a white wooden frame, a woven rattan door and an open bottom shelf. It adds closed and open storage on the wall without using floor space.",
+    "bestFor": "It suits small bathrooms, powder rooms and apartments that need storage above the toilet or sink. It is not for heavy loads over 33 lb or for a spot that gets direct shower spray.",
+    "howToUse": "Pick a spot that clears the toilet lid or faucet, find the studs or use suitable wall anchors, mark a level line and fix the cabinet with the included hardware. Set the inner shelf height before loading. A common mistake is putting heavy glass bottles on the open bottom shelf near the edge, so keep heavier items toward the back.",
+    "care": "Wipe the wood with a soft, damp cloth and dry it. Dust the rattan with a dry brush, and keep standing water and direct spray off the cabinet so the finish lasts.",
+    "compare": {
+      "heading": "Rattan door vs mirror door bathroom cabinet",
+      "text": "A rattan door hides clutter while letting air move through, and it adds a natural texture. A mirror door doubles as a vanity mirror but shows smudges. Choose rattan for a decorative look over the toilet, and a mirror door when the cabinet hangs over the sink."
+    },
+    "faqs": [
+      {
+        "question": "How big is this bathroom cabinet?",
+        "answer": "It is about 15.7 in. wide, 7.9 in. deep and 23.6 in. tall (40 x 20 x 60 cm)."
+      },
+      {
+        "question": "How much weight can it hold?",
+        "answer": "The supplier rates the cabinet for up to 33 lb in total."
+      },
+      {
+        "question": "Is mounting hardware included?",
+        "answer": "Yes. Mounting hardware and instructions come in the box."
+      }
+    ]
+  },
+  "bathroom-storage-cabinet-2-shutter-doors-white": {
+    "overview": "This is a white freestanding bathroom storage cabinet with 2 paneled doors, an inner shelf and an open top shelf. It adds closed floor storage for towels and supplies in a footprint of about 2 by 1 ft.",
+    "bestFor": "It suits bathrooms, laundry rooms and hallways that need hidden storage for towels, paper goods and cleaners. It is not for a spot inside the shower area or where it will stand in water.",
+    "howToUse": "Assemble it on a rug or the box so the finish stays clean, attach the doors and adjust the hinges so they close evenly, then set it on a flat floor. A common mistake is overloading the open top shelf with heavy items, so keep heavier bottles behind the doors.",
+    "care": "Wipe with a soft, damp cloth and dry right away. Standing water and steam on the edges are what swell MDF, so keep it out of shower spray and wipe up spills.",
+    "compare": {
+      "heading": "Floor cabinet vs over the toilet storage",
+      "text": "A floor cabinet holds bulky items like towel stacks and paper rolls and needs no wall mounting. Over the toilet storage uses wall space above the tank but holds less weight. Choose a floor cabinet when you have floor space and bulky supplies, and over the toilet storage for very small bathrooms."
+    },
+    "faqs": [
+      {
+        "question": "How big is this bathroom storage cabinet?",
+        "answer": "It is about 23.6 in. wide, 11.8 in. deep and 31.5 in. tall (60 x 30 x 80 cm)."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "The cabinet is made of MDF with a white finish."
+      },
+      {
+        "question": "How much does it weigh?",
+        "answer": "It weighs about 26.8 lb assembled."
+      }
+    ]
+  },
+  "bathroom-storage-cabinet-4-drawers-1-door-white": {
+    "overview": "This is a freestanding bathroom storage cabinet with 4 drawers beside a door-covered shelf section. It gives a bathroom both drawer storage for small things and a cupboard for bulky ones in about 22 in. of floor space.",
+    "bestFor": "It suits bathrooms without a vanity, small apartments and anyone who wants drawers for toiletries next to the sink or toilet. It is not a fit for very narrow gaps under 12 in. deep, or for spaces right next to a shower where it would be splashed every day.",
+    "howToUse": "Assemble it on a flat floor, fit the drawer boxes and set the shelf in the height you need for tall bottles. Load heavy items in the bottom drawer and the cupboard side. A common mistake is overloading the top drawers, which makes the cabinet top heavy, so keep the top drawers for light items.",
+    "care": "Wipe the cabinet with a soft, damp cloth and dry it. Standing water and steam are what shorten the life of MDF, so run the bathroom fan and wipe drips off the top.",
+    "compare": {
+      "heading": "Drawer cabinet vs open bathroom shelf",
+      "text": "A drawer cabinet hides clutter and keeps small items sorted, but you open a drawer to reach things. An open shelf is quicker to grab from and looks lighter, yet everything on it stays in view and collects dust. Choose the drawer cabinet for daily toiletries and an open shelf for towels and decor."
+    },
+    "faqs": [
+      {
+        "question": "How big is the cabinet?",
+        "answer": "It is about 22 in. wide, 11.8 in. deep and 32.3 in. tall (55 x 30 x 81 cm)."
+      },
+      {
+        "question": "Is the shelf adjustable?",
+        "answer": "Yes. The shelf behind the door can be set at 3 heights."
+      },
+      {
+        "question": "How big are the drawers?",
+        "answer": "Each of the 4 drawers is about 8.7 in. wide, 9.8 in. deep and 6.1 in. tall inside."
+      }
+    ]
+  },
+  "bathroom-storage-cabinet-tall-linen-tower-67-inch-white": {
+    "overview": "This is a slim 67 in. white linen tower with open upper shelves and a closed lower cabinet with a reversible door. It adds tall storage in about 1 sq. ft. of floor.",
+    "bestFor": "It suits small bathrooms, laundry rooms and narrow corners that need tall storage for towels and toiletries. It is not for very heavy items on the upper shelves or a spot in direct shower spray.",
+    "howToUse": "Decide which way the door should swing before assembly, build the cabinet, set the shelf heights, then anchor it with the included tip-over restraint. Keep heavy items in the lower cabinet. A common mistake is skipping the wall restraint, which leaves a tall cabinet able to tip.",
+    "care": "Wipe with a soft, damp cloth and dry it. Water pooling at the base is what swells particleboard, so keep the floor around it dry.",
+    "compare": {
+      "heading": "Tall linen tower vs short floor cabinet",
+      "text": "A tall linen tower holds more in a small footprint and keeps decor at eye level. A short floor cabinet offers a top surface and is harder to tip. Choose the tower for narrow corners, and a short cabinet when you want a surface beside the vanity."
+    },
+    "faqs": [
+      {
+        "question": "How tall is this bathroom storage cabinet?",
+        "answer": "It is about 66.9 in. tall, 11.8 in. wide and 11.8 in. deep."
+      },
+      {
+        "question": "Can the door open either way?",
+        "answer": "Yes. The door can be installed to open from the left or the right."
+      },
+      {
+        "question": "Is it safe from tipping?",
+        "answer": "A tip-over restraint is included to fix the cabinet to the wall."
+      }
+    ]
+  },
+  "bathroom-trash-can-10l-step-pedal-white": {
+    "overview": "This is a slim 10 L white step pedal trash can with a removable inner bucket and side handle. It fits beside a toilet, vanity or desk.",
+    "bestFor": "It suits small bathrooms, bedrooms and home offices that need a covered, hands-free bin. It is not big enough for a family kitchen's daily trash.",
+    "howToUse": "Lift out the inner bucket, fit a small bag and fold its edge over the rim, then set the bucket back. Step on the pedal to open the lid. A common mistake is overfilling past the rim, which stops the lid from closing, so change the bag when it is about full.",
+    "care": "Wipe the outside with a soft, damp cloth and rinse the inner bucket with warm soapy water. Moisture left under the bucket is what causes odors and spots, so dry it before reassembling.",
+    "compare": {
+      "heading": "Step trash can vs open bathroom wastebasket",
+      "text": "A step trash can keeps waste covered and opens hands-free. An open wastebasket is cheaper and easier to toss into but leaves trash in view. Choose a step can for bathrooms and bedrooms, and an open basket for paper-only office waste."
+    },
+    "faqs": [
+      {
+        "question": "How big is this bathroom trash can?",
+        "answer": "It holds 10 L (2.6 gal) and is about 13.1 x 7.5 x 15 in."
+      },
+      {
+        "question": "Does it have an inner bucket?",
+        "answer": "Yes. A removable inner bucket with a grip groove lifts out for bag changes."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "The body is 410 stainless steel with ABS and PP parts."
+      }
+    ]
+  },
+  "bed-risers-adjustable-8-piece-set-black": {
+    "overview": "This is a set of 8 adjustable bed risers that lift furniture legs by about 3, 5 or 8 in. It is the simplest way to fit storage bins under a low bed or raise a sofa or table to a more comfortable height.",
+    "bestFor": "It suits beds, sofas and tables with 4 legs that fit inside the top cup of the riser, and anyone who wants more under-bed storage without a new frame. It is not for furniture on center supports or wheels, or for platform beds without separate legs.",
+    "howToUse": "Pick one height for all legs, then lift one side at a time with a helper and center each leg in a riser cup. Stack a small riser into a large one only when you want the full 7.87 in. lift. A common mistake is mixing heights on one piece of furniture, which leaves it tilted and less stable.",
+    "care": "Wipe the risers with a damp cloth and dry them. Dragging or pushing furniture sideways while it sits on risers is what cracks or tips them, so lift furniture to move it.",
+    "compare": {
+      "heading": "Adjustable bed risers vs fixed-height risers",
+      "text": "Adjustable risers like these give 3 height choices from one set and stack for extra lift, so they can move from a bed to a sofa later. Fixed-height risers are a single block at one height, which is simpler but leaves no room to change your mind. Choose adjustable when you are not sure how much clearance you need."
+    },
+    "faqs": [
+      {
+        "question": "How high do these bed risers lift furniture?",
+        "answer": "About 2.95 in. with the small risers, 5.12 in. with the large ones, or 7.87 in. with a small riser stacked in a large one."
+      },
+      {
+        "question": "How many pieces are in the set?",
+        "answer": "There are 8 pieces: 4 large risers and 4 small risers."
+      },
+      {
+        "question": "What are they made of?",
+        "answer": "They are made of PP plastic and are rated by the supplier for up to 1,100 lb per riser."
+      }
+    ]
+  },
+  "coffee-mug-rack-wall-hooks-17-inch-black-metal": {
+    "overview": "This is a wall-mounted metal rack with 5 hooks and a Coffee word sign on top. It keeps favorite mugs off the counter and marks the spot as a coffee station.",
+    "bestFor": "It suits a small coffee bar, a kitchen with little cabinet space or a renter who wants a simple decorative hook rack. It is not meant for heavy cast iron pans, bags or coats loaded onto one hook.",
+    "howToUse": "Hold the rack level against the wall, mark the holes and drill pilot holes before you screw it in with the included hardware. In drywall, use anchors or find a stud. A common mistake is hanging it right above the kettle or coffee maker, where steam and splashes reach the mugs and the metal.",
+    "care": "Dust it now and then and wipe it with a soft cloth. Scouring pads and harsh cleaners wear down the black finish, and constant moisture is what shortens the life of painted metal.",
+    "compare": {
+      "heading": "Wall mug rack vs countertop mug tree",
+      "text": "A wall rack like this one frees counter space and doubles as decor, but it needs screws in the wall. A countertop mug tree needs no installation and can move around, yet it takes up counter space and can tip if loaded on one side. Choose the wall rack for a permanent coffee corner and a mug tree for renters who cannot drill."
+    },
+    "faqs": [
+      {
+        "question": "How many mugs does it hold?",
+        "answer": "It has 5 hooks, so it holds 5 mugs hung by their handles."
+      },
+      {
+        "question": "How big is the rack?",
+        "answer": "It is about 17 in. wide and 5.5 in. tall (43 x 14 cm)."
+      },
+      {
+        "question": "Is mounting hardware included?",
+        "answer": "Yes, mounting hardware is included. Use wall anchors in drywall."
+      }
+    ]
+  },
+  "end-table-with-storage-arch-design-white": {
+    "overview": "This is a small white PVC end table with an arched frame and a storage basket under the top. It works as a nightstand, a sofa side table or a balcony table.",
+    "bestFor": "It suits small bedrooms, apartments and covered patios that need a light table with a place for books or remotes. It is not for heavy lamps or loads, or for spots in full sun all day.",
+    "howToUse": "Slot the side panels and basket together, fit the top, then add the screws from the hardware pack. Place it on a level floor. A common mistake is overtightening the screws in PVC, which can strip the holes, so stop once the joints are snug.",
+    "care": "Wipe with a damp cloth and mild soap. Strong sun over long periods is what fades and warps plastic, so keep it under cover outdoors.",
+    "compare": {
+      "heading": "PVC end table vs wood end table",
+      "text": "A PVC end table is light, handles humidity and spills, and can go on a covered patio. A wood end table feels heavier and more solid but needs to stay dry. Choose PVC for bathrooms, balconies and moving around, and wood for a fixed spot in a dry room."
+    },
+    "faqs": [
+      {
+        "question": "How big is this end table?",
+        "answer": "It is about 17.3 in. wide, 11.8 in. deep and 18.3 in. tall overall, with a top of about 15.75 x 11.8 in."
+      },
+      {
+        "question": "Can it be used outdoors?",
+        "answer": "The supplier lists it for indoor and outdoor use. It is made of PVC, so keep it under cover when not in use."
+      },
+      {
+        "question": "How big is the storage basket?",
+        "answer": "The basket is about 8.5 x 10.2 in. inside and 3.7 in. deep."
+      }
+    ]
+  },
+  "food-storage-containers-glass-coffee-canister-set": {
+    "overview": "This is a set of 3 borosilicate glass canisters in 15, 18.5 and 25 oz sizes, each with a wooden lid and spoon. It keeps coffee, tea and sugar visible and within reach.",
+    "bestFor": "It suits coffee stations, tea corners and pantry shelves that want matching clear jars with built-in scoops. It is not for the microwave, or for anyone who needs a gasket-sealed vacuum canister.",
+    "howToUse": "Wash and fully dry the jars before the first fill. Fill with beans, tea or sugar, set the spoon in the lid notch and close. A common mistake is refilling while the glass is still damp, which makes coffee and sugar clump, so dry the jars completely first.",
+    "care": "Hand wash the glass in warm soapy water and dry it fully. Wipe the wooden lids and spoons with a damp cloth, since soaking and dishwasher heat are what crack and warp wood.",
+    "compare": {
+      "heading": "Glass canisters vs plastic food storage containers",
+      "text": "Glass canisters do not hold odors or stains and look good on an open counter. Plastic containers are lighter and less likely to break if dropped. Choose glass for coffee, tea and spices on display, and plastic for kids' snacks and lunch packing."
+    },
+    "faqs": [
+      {
+        "question": "What sizes are included?",
+        "answer": "The set has 3 jars of about 15 oz, 18.5 oz and 25 oz."
+      },
+      {
+        "question": "Can I put the jars in the microwave?",
+        "answer": "No. The supplier says the jars should not go in the microwave."
+      },
+      {
+        "question": "Do the spoons come with the jars?",
+        "answer": "Yes. Each jar comes with a wooden spoon that rests in a notch in its lid."
+      }
+    ]
+  },
+  "garage-shelving-5-tier-2000-lb-35-x-16-x-71-inch": {
+    "overview": "This is a freestanding 5-tier boltless garage shelving unit with a steel frame and MDF boards. It holds heavy bins and supplies off the floor in about 3 by 1.3 ft of floor space.",
+    "bestFor": "It suits garages, basements and pantries that need tall, heavy-duty storage for bins, tools and bulk goods. It is not for damp areas where water reaches the boards, or for anyone who needs locking doors to keep tools away from kids.",
+    "howToUse": "Lay out the parts, assemble the uprights and connect the beams from the bottom tier up, tapping each beam into its slot with a rubber mallet. Drop in the middle supports and MDF boards, then level the unit. A common mistake is loading the top shelves heavily, which makes the unit top heavy, so keep the heaviest items low and anchor it to the wall.",
+    "care": "Wipe the steel frame with a damp cloth and keep the boards dry. Leaking containers and standing water are what swell and weaken MDF boards, so set liquids on a tray and check the beams are fully seated now and then.",
+    "compare": {
+      "heading": "Boltless MDF shelving vs wire shelving",
+      "text": "Boltless shelving with MDF boards gives solid, flat shelves that small items cannot fall through and builds without bolts. Wire shelving lets air and light through and does not mind dampness as much, but small items can tip on the wire grid. Choose MDF boards for a dry garage or pantry and wire for a damp basement."
+    },
+    "faqs": [
+      {
+        "question": "How much weight can each shelf hold?",
+        "answer": "The supplier rates each shelf for up to 400 lb and the full unit for up to 2000 lb when the weight is spread evenly."
+      },
+      {
+        "question": "How big is the garage shelving unit?",
+        "answer": "It is about 35.4 in. wide, 15.7 in. deep and 71 in. tall (90 x 40 x 180 cm)."
+      },
+      {
+        "question": "Does it need bolts or tools?",
+        "answer": "No bolts are needed. The beams lock into the uprights, and a rubber mallet helps seat them."
+      }
+    ]
+  },
+  "glass-storage-containers-pumpkin-jar-bamboo-lid": {
+    "overview": "This is a single pumpkin-shaped glass jar with a sealed bamboo lid for storing dry foods on the counter. It is part storage container and part decor, so it suits open shelves and coffee stations.",
+    "bestFor": "It suits anyone who wants a good-looking jar for coffee beans, wrapped candy, cookies or tea bags that stay out on display. It is not a match for liquids, the freezer or anyone who needs a stackable set of matching containers for a full pantry.",
+    "howToUse": "Wash and dry the jar and lid, fill it with dry food and press the lid down evenly so the seal ring sits inside the rim. Open it by lifting the knob straight up. A common mistake is filling it while the jar is still damp, which can make coffee, sugar or cookies clump.",
+    "care": "Hand wash the glass and air dry it. Soaking the bamboo lid, running it through a dishwasher or leaving it wet is what cracks and warps bamboo, so wipe it clean and dry it right away.",
+    "compare": {
+      "heading": "Glass jar with bamboo lid vs plastic canister",
+      "text": "A glass jar with a bamboo lid looks good on display, does not hold food smells and lets you see what is inside. A plastic canister is lighter, cheaper and will not break if dropped, but it can scratch and cloud over time. Choose glass for the counter and coffee bar and plastic for kids' snacks or high shelves."
+    },
+    "faqs": [
+      {
+        "question": "What is the jar made of?",
+        "answer": "The jar is high borosilicate glass and the lid is bamboo with a seal ring and a clear faceted knob."
+      },
+      {
+        "question": "How big is it?",
+        "answer": "It ships boxed at about 6.3 x 5.3 x 5.3 in. (16 x 13.5 x 13.5 cm), a countertop size that fits in one hand."
+      },
+      {
+        "question": "Can the lid go in the dishwasher?",
+        "answer": "No. Hand wash the glass and wipe the bamboo lid with a damp cloth, then dry it."
+      }
+    ]
+  },
+  "kitchen-cart-rolling-island-stainless-steel-top-gray": {
+    "overview": "This is a gray rolling kitchen cart with a stainless steel top, a drawer, a bottle rack, a wire basket and a bottom shelf. It works as extra prep space or a serving cart.",
+    "bestFor": "It suits small kitchens and apartments that need more counter space and storage that can move. It is not a full-size island with seating or cabinets with doors.",
+    "howToUse": "Assemble the frame, fit the drawer and basket, then attach the casters and set the top. Roll it where you need it and lock the brakes before cutting or loading. A common mistake is working on it unlocked, which lets it slide, so set the brakes first.",
+    "care": "Wipe the steel top with mild soap and dry it to avoid water spots. Moisture on the pine and MDF is what causes swelling, so wipe spills from the frame quickly.",
+    "compare": {
+      "heading": "Rolling kitchen cart vs fixed kitchen island",
+      "text": "A rolling kitchen cart is smaller, moves for cleaning or serving and needs no installation. A fixed island gives more surface and storage but takes permanent floor space. Choose a cart for small kitchens and rentals, and an island when the space is there."
+    },
+    "faqs": [
+      {
+        "question": "How big is this kitchen cart?",
+        "answer": "It is about 30 in. wide, 15.75 in. deep and 33.35 in. tall."
+      },
+      {
+        "question": "What is the top made of?",
+        "answer": "The top is 20 mm thick 304 stainless steel."
+      },
+      {
+        "question": "Do the wheels lock?",
+        "answer": "Yes. All 4 casters have brakes."
+      }
+    ]
+  },
+  "kitchen-trash-can-17-gallon-stainless-steel-swing-top": {
+    "overview": "This is a 17 gallon brushed stainless steel trash can with a swing lid, side handles and a non-slip base. It suits kitchens and shared spaces that fill a trash can fast.",
+    "bestFor": "It suits large households, home offices and break rooms that want a big, easy-to-use kitchen trash can. It is not for tight spaces under a counter or for anyone who wants a sealed, odor-locking lid.",
+    "howToUse": "Lift off the lid, fit a bag sized for a 17 gallon can, fold the edge over the rim, then set the lid back. Drop trash through the swing flap. A common mistake is using a small 13 gallon bag, which slips down inside, so use bags made for 16 to 18 gallon cans.",
+    "care": "Wipe with a soft cloth and mild soap along the grain and dry it. Bleach and scouring pads are what dull and spot stainless steel, so skip them.",
+    "compare": {
+      "heading": "Swing top vs step trash can",
+      "text": "A swing top trash can takes trash with a push of the flap and has no pedal to wear out. A step can opens with your foot and fully covers the opening between uses. Choose a swing top for quick, frequent use, and a step can when you want the lid closed most of the time."
+    },
+    "faqs": [
+      {
+        "question": "How big is this kitchen trash can?",
+        "answer": "It holds 17 gallons (65 L) and is about 15.4 in. across and 27.6 in. tall."
+      },
+      {
+        "question": "How do I change the bag?",
+        "answer": "Lift the lid off the top, swap the bag, then set the lid back on."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "The body is brushed stainless steel with black trim."
+      }
+    ]
+  },
+  "kitchen-trash-can-automatic-14-5-gallon-gray": {
+    "overview": "This is a 14.5 gallon automatic kitchen trash can in gray stainless steel with a motion sensor lid and a touch switch. It opens hands-free and sits flat against a wall.",
+    "bestFor": "It suits busy kitchens where hands are often messy and households that want a touch-free lid. It is not for outdoor use or spots where water splashes onto the lid.",
+    "howToUse": "Put 4 AA batteries in the lid unit, set the lid on the can, fit a bag and wave a hand about 10 to 14 in. above the sensor to open it. A common mistake is standing the can right next to a walkway, which can trigger the lid as people pass, so place it slightly out of the traffic path.",
+    "care": "Wipe the body with a soft, damp cloth and dry it. Water inside the lid unit is what damages sensors, so never rinse the lid under a tap.",
+    "compare": {
+      "heading": "Sensor trash can vs step trash can",
+      "text": "A sensor trash can opens with a wave and needs no foot pedal, but it runs on batteries. A step can needs no power and opens with your foot. Choose a sensor can for a touch-free kitchen, and a step can if you prefer no batteries."
+    },
+    "faqs": [
+      {
+        "question": "How big is this kitchen trash can?",
+        "answer": "It holds 14.5 gallons (55 L) and is about 16.7 x 11.2 x 24.2 in."
+      },
+      {
+        "question": "What power does it use?",
+        "answer": "It is cordless and runs on 4 AA batteries, which are not included."
+      },
+      {
+        "question": "Can I open it without the sensor?",
+        "answer": "Yes. A touch switch on the lid opens it manually."
+      }
+    ]
+  },
+  "laundry-basket-corner-bamboo-hamper-with-lid-72l": {
+    "overview": "This is a corner-shaped bamboo laundry basket with a lid and a removable cloth liner. It turns a dead corner into a spot for dirty laundry without taking up open floor space.",
+    "bestFor": "It suits one or two people, small bathrooms and bedrooms where a square hamper would stick out into the room. It is not the best fit for families that need to sort lights and darks, or for wet pool towels that sit for days.",
+    "howToUse": "Unfold the hamper, set up the frame as shown in the instructions and tie the liner into the rim before the first use. Push it into a corner so both flat sides touch the walls. A common mistake is skipping the liner, which lets clothes snag on the slats.",
+    "care": "Machine wash the liner and wipe the bamboo with a dry cloth. Damp laundry left for days and wet floors are what cause mildew and warping, so let towels dry first and keep the hamper off a wet bath mat.",
+    "compare": {
+      "heading": "Corner hamper vs square hamper",
+      "text": "A corner hamper uses space that is usually wasted and sits flat against two walls, which suits tight bathrooms. A square hamper of the same height usually holds more and can stand anywhere, but it sticks out into the room. Choose the corner shape when floor space is short and a square one when you need the most capacity."
+    },
+    "faqs": [
+      {
+        "question": "How much laundry does it hold?",
+        "answer": "It holds about 72 L, roughly 19 gallons of clothes or towels."
+      },
+      {
+        "question": "Is the liner washable?",
+        "answer": "Yes. The liner bag is removable and machine washable."
+      },
+      {
+        "question": "Does it fold?",
+        "answer": "Yes. The hamper folds flat for storage or moving when it is not in use."
+      }
+    ]
+  },
+  "laundry-hamper-sorter-3-tier-shelf-3-bags": {
+    "overview": "This is a tall 3 tier laundry hamper that sorts clothes into removable bags and adds a shelf on top. It fits beside a washer, in a bathroom corner or in a closet where floor space is tight.",
+    "bestFor": "It suits couples, roommates or small families who want to keep socks and underwear apart from the main wash, and anyone short on floor space. It is not the best pick for large families who need several full-size bags for lights, darks and towels at once.",
+    "howToUse": "Build the frame on a flat floor, fit the shelf board and casters, then hang each bag on its rails. Lock the 2 braking casters once it is in place. A common mistake is overfilling the small middle bags with heavy items like jeans, so keep those in the large bottom bag.",
+    "care": "Wipe the frame and shelf with a damp cloth. Damp towels left in the bags for days are what cause odors and wear out the fabric, so empty the bags often and let them air dry after cleaning.",
+    "compare": {
+      "heading": "Vertical laundry sorter vs side-by-side sorter",
+      "text": "A vertical sorter like this one uses height instead of floor space and adds a shelf, which suits narrow laundry nooks and bathrooms. A side-by-side sorter has 3 equal full-size bags that are easier to load, but it needs about 30 in. or more of floor width. Choose vertical for tight spaces and side-by-side for bigger households."
+    },
+    "faqs": [
+      {
+        "question": "How many bags does it have?",
+        "answer": "It has 3 removable bags: 2 small bags on the middle tier and 1 large bag of about 100 L on the bottom tier."
+      },
+      {
+        "question": "Does it roll?",
+        "answer": "Yes. It has 4 TPR casters, and 2 of them lock to keep it in place."
+      },
+      {
+        "question": "How tall is it?",
+        "answer": "It stands about 53.5 in. tall with a 23.2 x 11.4 in. footprint."
+      }
+    ]
+  },
+  "outdoor-storage-bins-deck-box-39-gallon-gray": {
+    "overview": "This is a 39 gallon gray deck storage box with a rattan-look body and a lockable wood-look lid. It stores cushions and outdoor gear and doubles as a side table or seat.",
+    "bestFor": "It suits patios, porches, balconies and pool areas that need dry storage in a small footprint, and porches that need a package drop box. It is not a large chest for full-size cushion sets or long tools.",
+    "howToUse": "Snap the panels together on a flat surface, fit the lid, then place it on level ground. Add a padlock to the latch if you want it locked. A common mistake is setting it on uneven ground, which twists the frame so the lid will not close flush.",
+    "care": "Rinse with a hose or wipe with mild soapy water, then dry with the lid open. Trapped moisture is what causes musty cushions, so air it out after rain.",
+    "compare": {
+      "heading": "Small deck box vs large deck box",
+      "text": "A small 39 gallon box fits balconies and doubles as a side table or seat. A large 75 to 120 gallon box holds full cushion sets and long tools but needs more space. Choose the small box for tight patios and a large box for big furniture sets."
+    },
+    "faqs": [
+      {
+        "question": "How big is this deck storage box?",
+        "answer": "It is about 22 x 22 x 24 in. outside and 20 x 20 x 22 in. inside, for 39 gallons."
+      },
+      {
+        "question": "Can I lock it?",
+        "answer": "Yes. The lid latch takes a padlock, which is not included."
+      },
+      {
+        "question": "Can I sit on it?",
+        "answer": "The supplier rates the lid for up to 180 lb, so it can be used as a seat."
+      }
+    ]
+  },
+  "outdoor-storage-bins-deck-box-75-gallon-wheels": {
+    "overview": "This is a 75 gallon plastic outdoor storage box with a wood-effect finish, wheels and a padlock hasp. It keeps cushions, tools and toys dry outside.",
+    "bestFor": "It suits patios, decks, gardens and garages that need a weatherproof chest for cushions and outdoor gear. It is not a bench rated for regular sitting or a cabinet for upright long tools.",
+    "howToUse": "Snap the panels together without tools on a flat surface, fit the lid, then roll it into place on level ground. Add a padlock if needed. A common mistake is storing damp cushions, which traps moisture, so let them dry first.",
+    "care": "Hose it down or wipe with mild soapy water, then leave the lid open to dry. Standing water on the lid and long damp spells inside are what cause mildew, so air it out after storms.",
+    "compare": {
+      "heading": "Large deck box vs small deck box",
+      "text": "A 75 gallon deck box holds a full set of patio cushions and bulky toys. A small 30 to 40 gallon box fits balconies and doubles as a side table. Choose the large box for full patio sets, and a small one for tight spaces."
+    },
+    "faqs": [
+      {
+        "question": "How much does this outdoor storage box hold?",
+        "answer": "It holds 75 gallons (260 L)."
+      },
+      {
+        "question": "Can it be locked?",
+        "answer": "Yes. The lid has a padlock hasp; the padlock is not included."
+      },
+      {
+        "question": "Is it weatherproof?",
+        "answer": "The supplier lists it as water resistant, weatherproof and UV resistant."
+      }
+    ]
+  },
+  "over-the-toilet-storage-arched-wall-cabinet-oak": {
+    "overview": "This is an arched wall mounted cabinet with 2 clear-panel doors and adjustable shelves, sized for over the toilet storage. It stores and displays toiletries, jars or dishes off the floor.",
+    "bestFor": "It suits bathrooms, kitchens and hallways where you want closed storage that still shows what is inside. It is not for a spot with direct shower spray or for heavy items over 30 lb per shelf.",
+    "howToUse": "Assemble the frame using the numbered stickers, set the shelf heights, then hang the cabinet on studs or with suitable wall anchors high enough to clear the toilet lid. A common mistake is hanging it before setting the shelves, which makes adjusting harder, so place the shelves first.",
+    "care": "Wipe the frame and clear panels with a soft, damp cloth and dry them. Keep water off the edges, since standing moisture is what swells particle board.",
+    "compare": {
+      "heading": "Clear doors vs solid doors",
+      "text": "Clear door panels let you see and show off what is inside while keeping dust out. Solid doors hide clutter fully. Choose clear doors for neat displays like jars and dishes, and solid doors for mixed toiletries you would rather keep out of sight."
+    },
+    "faqs": [
+      {
+        "question": "How big is the arched wall cabinet?",
+        "answer": "It is about 23.6 in. wide, 8.7 in. deep and 27.6 in. tall (60 x 22 x 70 cm)."
+      },
+      {
+        "question": "Are the shelves adjustable?",
+        "answer": "Yes. The 2 lower shelves each have 3 height positions."
+      },
+      {
+        "question": "How much weight can each shelf hold?",
+        "answer": "The supplier rates each shelf for up to 30 lb."
+      }
+    ]
+  },
+  "toilet-paper-holder-stand-side-table-magazine-rack": {
+    "overview": "This is a slim black metal toilet paper holder stand with a faux wood top, a 2-roll bar and a magazine basket. It works as a bathroom side table or a narrow end table.",
+    "bestFor": "It suits small bathrooms with a gap beside the toilet and renters who cannot drill a wall-mounted holder. It is not for heavy loads over 33 lb or for a spot where water pools on the floor.",
+    "howToUse": "Assemble the frame with the screws loose, square it, then tighten and set the top. Slide up to 2 rolls onto the bar and put magazines or extra rolls in the basket. A common mistake is overtightening one corner first, which makes the stand wobble, so tighten evenly.",
+    "care": "Wipe with a soft, damp cloth and dry it. Water left on the MDF top is what swells it, so wipe spills and keep it off wet floors.",
+    "compare": {
+      "heading": "Freestanding stand vs wall-mounted toilet paper holder",
+      "text": "A freestanding stand needs no drilling, holds spare rolls and adds a small table surface. A wall-mounted holder takes no floor space but holds only one roll. Choose the stand for rentals and extra storage, and a wall holder for very tight floors."
+    },
+    "faqs": [
+      {
+        "question": "How many rolls does it hold?",
+        "answer": "The bar holds up to 2 rolls, and the basket below has room for more."
+      },
+      {
+        "question": "How big is the stand?",
+        "answer": "It is about 14.6 in. wide, 7.9 in. deep and 21.3 in. tall (37 x 20 x 54 cm)."
+      },
+      {
+        "question": "Does it need drilling?",
+        "answer": "No. It is a freestanding stand that sits on the floor."
+      }
+    ]
+  },
+  "towel-rack-ladder-5-bars-with-shelf-black": {
+    "overview": "This is a leaning metal towel rack ladder with 5 bars and a shelf. It hangs several towels side by side in a small footprint and adds a spot for toiletries near the top.",
+    "bestFor": "It suits small bathrooms without room for a second towel bar, guest baths and renters who want towel space without a long wall rail. It is not the right pick for very heavy wet bath sheets on every rung, or for a spot where it cannot be fixed to the wall.",
+    "howToUse": "Build the ladder on the floor, lean it against the wall at a steady angle and screw the top brackets into the wall, using anchors in drywall. Hang the largest towels on the lower bars and keep light items on the shelf. A common mistake is leaving the top brackets off, which lets the ladder slide when you pull a towel.",
+    "care": "Wipe the frame with a dry cloth and remove soap splashes. Constant moisture and harsh cleaners are what dull and chip the black finish, so let the room air out after showers.",
+    "compare": {
+      "heading": "Towel ladder vs wall-mounted towel bar",
+      "text": "A towel ladder holds several towels at once on 5 bars and needs only 2 small wall fixings at the top, so it is easy to move. A wall-mounted towel bar takes up less space and is the most stable, but holds 1 or 2 towels and needs a full-width installation. Choose the ladder for more towels and the bar for the tightest spaces."
+    },
+    "faqs": [
+      {
+        "question": "How much weight does the towel rack hold?",
+        "answer": "It holds up to about 60 lb in total, with about 10 lb per tier."
+      },
+      {
+        "question": "Does it need to be fixed to the wall?",
+        "answer": "It leans against the wall and has round top brackets for fixing it to the wall, which keeps it from sliding or tipping."
+      },
+      {
+        "question": "Is assembly required?",
+        "answer": "Yes. All hardware and an instruction manual with numbered parts and steps are included."
+      }
+    ]
+  },
+  "under-sink-organizer-pedestal-sink-cabinet-white": {
+    "overview": "This is a freestanding 2-door cabinet built to sit under a pedestal or wall-mounted sink, with a U cutout for the drain pipe. It adds closed storage to bathrooms that have no vanity.",
+    "bestFor": "It suits small bathrooms with a pedestal or wall-hung basin and a clear floor space about 24 in. wide below it. It is not for sinks that already sit in a vanity, and it may not fit if the drain pipe comes out lower than the cutout or the basin is lower than 25 in.",
+    "howToUse": "Measure the width under the basin, the height to its underside and where the pipe enters the wall before assembly. Build the cabinet, set the shelf at the height you need and slide it back until the pipe sits in the U cutout. A common mistake is assembling it before checking the pipe position, so measure first.",
+    "care": "Wipe the painted surface with a soft, damp cloth and dry it. Water pooling on the top or around the base is what shortens the life of particleboard, so dry splashes quickly and keep a bath mat from trapping water against the legs.",
+    "compare": {
+      "heading": "Pedestal sink cabinet vs over the toilet shelf",
+      "text": "A pedestal sink cabinet uses the empty space under the basin and keeps items hidden behind doors, but it only fits sinks without a vanity. An over the toilet shelf works in almost any bathroom and stores items higher up, though everything stays in view. Choose the sink cabinet when floor space under the basin is going to waste."
+    },
+    "faqs": [
+      {
+        "question": "Will it fit my sink?",
+        "answer": "It fits pedestal and wall-mounted sinks with about 23.6 in. of width and more than 25 in. of height below the basin, and a drain that fits the 5.9 x 7.9 in. cutout."
+      },
+      {
+        "question": "Is the inside shelf adjustable?",
+        "answer": "Yes. One adjustable shelf divides the cabinet, and each shelf holds up to about 11 lb."
+      },
+      {
+        "question": "Does it need assembly?",
+        "answer": "Yes. It ships flat with the hardware needed to assemble it."
+      }
+    ]
+  },
+  "utility-cart-3-tier-rolling-tool-cart-drawer-black": {
+    "overview": "This is a black steel rolling utility cart with a top tray, a sliding drawer, 2 open shelves and pegboard sides. It carries tools and supplies around a garage or workshop on locking casters.",
+    "bestFor": "It suits home garages, workshops and DIY spaces that need a mobile tool station. It is not a locking toolbox for securing tools, and it is not for loads over 330 lb.",
+    "howToUse": "Assemble the frame and shelves with the included hardware, fit the drawer and casters, then hang the hooks on the pegboard. Keep heavy cases on the bottom shelf. A common mistake is pushing a top-heavy load over cords or bumps, so lock the casters when parked and steer with the side handle.",
+    "care": "Wipe with a damp cloth and a mild degreaser, then dry. Moisture left in scratches is what starts rust on steel, so touch up chips and keep the cart in a dry spot.",
+    "compare": {
+      "heading": "Tool cart with drawer vs open service cart",
+      "text": "A cart with a drawer and pegboard keeps small parts and hand tools organized and off the trays. An open 3-tray service cart is simpler and lighter, with deeper trays for bulky items. Choose the drawer cart for hand tools and parts, and an open cart for hauling supplies."
+    },
+    "faqs": [
+      {
+        "question": "How much weight can this utility cart hold?",
+        "answer": "The supplier rates it for up to 330 lb in total."
+      },
+      {
+        "question": "How big is the drawer?",
+        "answer": "The drawer is about 24.4 x 11.8 x 1.9 in. inside."
+      },
+      {
+        "question": "Do the wheels lock?",
+        "answer": "Yes. It has 4 swivel casters, and 2 of them lock."
+      }
+    ]
+  },
+  "utility-cart-3-tier-steel-service-cart-red": {
+    "overview": "This is a red steel 3-tier utility cart with raised-edge trays, a push handle and 4 locking casters. It carries tools and supplies around a garage, shop or storeroom.",
+    "bestFor": "It suits garages, workshops and stockrooms that need an open cart for moving tools, parts or boxes. It is not for securing tools, since it has no drawers or locks, or for loads over 450 lb.",
+    "howToUse": "Assemble the trays and posts per the instructions, fit the casters and handle, then set the brakes before loading. Keep the heaviest items on the bottom tray. A common mistake is pushing a fully loaded cart over cords or bumps at speed, which can tip loose items off, so roll slowly.",
+    "care": "Wipe with a damp cloth and mild degreaser and dry it. Chips in the coating are where rust starts, so touch them up and store the cart in a dry place.",
+    "compare": {
+      "heading": "Open service cart vs tool cart with drawer",
+      "text": "An open 3-tray cart has more room for bulky items and is easy to load from any side. A tool cart with a drawer and pegboard keeps small hand tools and parts sorted. Choose the open cart for hauling, and the drawer cart for a mobile tool station."
+    },
+    "faqs": [
+      {
+        "question": "How much weight can the utility cart hold?",
+        "answer": "The supplier rates it for up to 450 lb."
+      },
+      {
+        "question": "Do the wheels lock?",
+        "answer": "Yes. All 4 swivel casters have brakes."
+      },
+      {
+        "question": "How much does the cart weigh?",
+        "answer": "It weighs about 18.5 lb."
+      }
+    ]
+  },
+  "bookshelf-rolling-book-cart-5-tier-cream": {
+    "overview": "This is a slim 5 tier rolling bookshelf cart in cream plastic. It holds books, folders and desk supplies in angled baskets and rolls on lockable wheels between a desk, bedside or classroom corner.",
+    "bestFor": "Great for students, home offices, kids rooms and teachers who want books and supplies on wheels. It is plastic, so it suits paperbacks, files and supplies rather than heavy reference books or appliances.",
+    "howToUse": "Put the books you use most in the angled baskets with covers facing out and keep heavier items in the bottom bin. Lock the wheels once it is in place. A common mistake is loading the top tray heaviest, which makes the cart tip when pushed.",
+    "care": "Wipe with a damp cloth and mild soap. Keep it away from heaters, which can warp the plastic. Check the casters now and then and press them back in if one loosens.",
+    "compare": {
+      "heading": "Rolling book cart vs fixed bookshelf",
+      "text": "A rolling book cart moves with you and fits narrow gaps beside a desk or bed, which suits small rooms and shared spaces. A fixed bookshelf holds more and heavier books but stays put. Choose the cart for books and supplies you use daily."
+    },
+    "faqs": [
+      {
+        "question": "How big is the rolling bookshelf?",
+        "answer": "About 33.5 in tall, 17.7 in long and 10.1 in wide (85 x 44.9 x 25.7 cm)."
+      },
+      {
+        "question": "Do the wheels lock?",
+        "answer": "Yes. All four casters lock to keep the cart in place."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "It is made of PP plastic and weighs about 4.7 lb."
+      }
+    ]
+  },
+  "wardrobe-closet-portable-67-inch-12-shelves-gray": {
+    "overview": "This is a wide portable wardrobe closet with one hanging rod, twelve fabric shelves, side pockets and a zippered cover. At about 66.75 in wide it holds a full wardrobe for one person, and it assembles by hand.",
+    "bestFor": "Great for renters, dorms and rooms without a closet, or for seasonal clothes in a basement or spare room. It is a fabric and tube system, not a wood armoire, so it suits light to medium loads rather than heavy winter coats in bulk.",
+    "howToUse": "Lay out the tubes by length, build the frame on the floor, stand it up, then add the shelves, rod and cover. Put shoes and bins on the bottom shelves and folded clothes higher. A common mistake is hanging everything on the rod instead of using the shelves.",
+    "care": "Vacuum or brush dust off the cover and spot clean with mild soap. Wipe the shelves as needed. Keep it away from heaters and damp corners, which can warp the fabric and rust the tubes.",
+    "compare": {
+      "heading": "Wide 67 in. closet vs compact portable closet",
+      "text": "A 67 in. wide closet holds hanging clothes and a wall of shelves in one unit, so it can replace a built-in closet. A compact 40 in. model fits tight corners but holds far less. Choose the wide one if you have the wall space."
+    },
+    "faqs": [
+      {
+        "question": "How big is this wardrobe closet?",
+        "answer": "About 66.75 x 17.4 x 66.4 in (169.5 x 44 x 168.5 cm), or about 71.5 in tall with the bottom rods."
+      },
+      {
+        "question": "Do I need tools?",
+        "answer": "No. The steel tubes push into plastic connectors by hand."
+      },
+      {
+        "question": "How much storage does it have?",
+        "answer": "One movable hanging rod, twelve fabric shelves and side pockets, all behind a zippered cover."
+      }
+    ]
+  },
+  "kids-clothes-rack-dress-up-storage-mirror-white": {
+    "overview": "This is a white kids clothes rack built as a dress up center, with a low rod, side mirror, top shelf and three fabric bins. At about 42 in tall it is sized for children to use on their own in a bedroom or playroom.",
+    "bestFor": "Great for toddlers and young kids with costume collections or a small closet to share. It is not a full wardrobe for adult length clothes, and it should not be climbed.",
+    "howToUse": "Hang costumes and dresses on the rod, put shoes and crowns in the bins and keep books on top. Anchor it to the wall if your child likes to pull on furniture. A common mistake is overloading the rod with heavy coats.",
+    "care": "Wipe the MDF with a damp cloth and dry it right away. Empty and spot clean the fabric bins. Clean the mirror with a dry soft cloth.",
+    "compare": {
+      "heading": "Dress up storage vs open kids clothing rack",
+      "text": "A dress up storage unit adds a mirror, shelf and bins around the rod, so accessories have a home and kids can see themselves. An open metal rack is lighter and cheaper but holds only hangers. Choose the dress up unit for costume play."
+    },
+    "faqs": [
+      {
+        "question": "How big is the kids clothes rack?",
+        "answer": "It is about 23.6 x 11.8 x 42 in (60 x 30 x 107 cm)."
+      },
+      {
+        "question": "Does it come with bins?",
+        "answer": "Yes. Three fabric bins sit along the bottom."
+      },
+      {
+        "question": "Is there a mirror?",
+        "answer": "Yes. A mirror is built into the side panel."
+      }
+    ]
+  },
+  "jewelry-armoire-standing-7-drawers-side-doors-black": {
+    "overview": "This is a black 40 in standing jewelry armoire with a flip-top mirror, seven lined drawers and two side doors for necklaces. It holds a large collection in a chest that sits on the bedroom floor instead of the dresser top.",
+    "bestFor": "Great for large collections that have outgrown a jewelry box, especially many necklaces. It does not lock and has no full-length mirror, so it is a storage chest rather than a dressing mirror cabinet.",
+    "howToUse": "Hang necklaces on the side door hooks, keep everyday rings and earrings in the top tray and sort the rest by type in the drawers. Anchor it to the wall first. A common mistake is opening both doors and several drawers at once on an unanchored unit.",
+    "care": "Dust with a soft dry cloth and use a glass cloth on the mirror. Brush the lining with a soft brush. Keep it away from humid rooms and direct sun.",
+    "compare": {
+      "heading": "Drawer jewelry armoire vs mirror jewelry cabinet",
+      "text": "A drawer armoire sorts pieces into lined drawers and hides them in a furniture chest. A full-length mirror cabinet doubles as a dressing mirror but has shallower storage. Choose the drawer armoire for the biggest collections."
+    },
+    "faqs": [
+      {
+        "question": "How tall is this jewelry armoire?",
+        "answer": "About 40 in (102 cm), with a footprint of about 17.8 x 13 in."
+      },
+      {
+        "question": "Where do necklaces go?",
+        "answer": "Two side doors open to 24 hooks so long necklaces hang untangled."
+      },
+      {
+        "question": "Can it be fixed to the wall?",
+        "answer": "Yes. Anti-tip hardware is included to anchor it to the wall."
+      }
+    ]
+  },
+  "shoe-cabinet-narrow-3-flip-drawers-white": {
+    "overview": "This is a slim white shoe cabinet with three flip drawers. At about 6.7 in deep it fits behind a front door or in a narrow hallway, and it hides up to 16 pairs while the top serves as a small shelf.",
+    "bestFor": "Great for apartments, entryways and hallways where a deep cabinet would block the walkway. Tall boots will not fit in the flip drawers, and it is not meant to be sat on or used as a bench.",
+    "howToUse": "Put everyday shoes in the top drawer and seasonal pairs lower down, heel side in so the toes face out. Remove a panel if a pair is too tall. A common mistake is overloading one drawer; spread the pairs so each drawer closes smoothly.",
+    "care": "Wipe dust off with a dry cloth and clean marks with a slightly damp cloth, then dry. Keep wet or muddy shoes out until they dry. Check the screws now and then and tighten them if a drawer sags.",
+    "compare": {
+      "heading": "Flip drawer shoe cabinet vs open shoe rack",
+      "text": "A flip drawer cabinet hides shoes and dust in a very shallow depth, so the entryway looks tidy. An open shoe rack is cheaper and easier to reach but leaves every pair on view. Choose the cabinet if the hallway is narrow and visible from the door."
+    },
+    "faqs": [
+      {
+        "question": "How deep is this shoe cabinet?",
+        "answer": "It is about 6.7 in (17 cm) deep and about 22.8 in (58 cm) wide."
+      },
+      {
+        "question": "How many pairs of shoes does it hold?",
+        "answer": "Up to 16 pairs across three flip drawers, depending on shoe size."
+      },
+      {
+        "question": "Can I fit taller shoes?",
+        "answer": "Yes. The panel in each compartment can be adjusted or removed for taller shoes, though tall boots will not fit."
+      }
+    ]
+  },
+  "closet-organizer-acrylic-shelf-dividers-12-pack": {
+    "overview": "This is a closet organizer set of 12 clear acrylic shelf dividers. They clip onto the edge of a shelf and split it into sections so folded clothes and handbags stay in neat, upright stacks.",
+    "bestFor": "Great for walk-in and reach-in closets with deep wood or laminate shelves, plus pantries and linen closets. Check your shelf thickness first; the clip opening is about 1.18 in, so very thick shelves and wire shelving are a poor fit.",
+    "howToUse": "Plan your stacks first, then slide one divider between each stack. Two dividers per stack keep tall piles of sweaters from leaning. A common mistake is spacing them too wide, which lets stacks slump sideways.",
+    "care": "Wipe with a soft damp cloth and mild soap. Avoid abrasive pads and harsh cleaners, which scratch and cloud acrylic. Remove them before repainting or refinishing the shelves.",
+    "compare": {
+      "heading": "Acrylic shelf dividers vs fabric shelf bins",
+      "text": "Acrylic dividers keep the whole shelf open and visible, which is quick for daily grabbing and handbag display. Fabric bins hide clutter and keep dust off but take more space. Choose dividers for folded clothes you reach for often."
+    },
+    "faqs": [
+      {
+        "question": "How big are the shelf dividers?",
+        "answer": "Each divider is 11.8 x 7.9 in (30 x 20 cm) with a clip opening of about 1.18 in."
+      },
+      {
+        "question": "Do I need tools to install them?",
+        "answer": "No. They slide onto the shelf edge and can be moved any time."
+      },
+      {
+        "question": "How many come in the set?",
+        "answer": "The set includes 12 clear acrylic dividers."
+      }
+    ]
+  },
+  "jewelry-box-6-tier-lockable-mirror-drawers-white": {
+    "overview": "This is a tall six tier jewelry box with a lock, mirror and side necklace doors. It holds a large collection on a dresser while taking only about 10 x 6 in of surface.",
+    "bestFor": "Great for people with many necklaces and earrings who want them locked and sorted in one place. It is too heavy and bulky for travel, and the lock deters children rather than determined thieves.",
+    "howToUse": "Hang long necklaces in the side doors, put daily rings and earrings in the top tray and use the drawers for watches and bracelets. Lock it and keep the keys apart from the box. A common mistake is overfilling the side doors so they do not close.",
+    "care": "Wipe the PU leather with a damp cloth and dry it. Clean the mirror with a dry microfiber cloth. Keep it out of direct sunlight so the white does not yellow.",
+    "compare": {
+      "heading": "6 tier lockable box vs open jewelry stand",
+      "text": "A lockable box hides and protects jewelry from dust, children and tangling. An open stand shows pieces and is faster to grab from but leaves them exposed. Choose the box for a large or valuable collection."
+    },
+    "faqs": [
+      {
+        "question": "How big is this jewelry box?",
+        "answer": "It is 10.2 x 6.1 x 12.6 in (26 x 15.6 x 32 cm) and weighs about 6.9 lb."
+      },
+      {
+        "question": "Does it lock?",
+        "answer": "Yes. It has a lock and comes with 2 keys."
+      },
+      {
+        "question": "Where do long necklaces go?",
+        "answer": "Two side doors open to four rows of hooks so long necklaces hang without tangling."
+      }
+    ]
+  },
+  "jewelry-box-2-layer-velvet-floating-base-pink": {
+    "overview": "This is a compact two layer jewelry box in pink with gold accents. It sorts necklaces, earrings, rings and bracelets in one 9.4 in wide box that sits neatly on a dresser or vanity.",
+    "bestFor": "Great for a small to medium everyday collection, a teen's room or a gift. It is not lockable and has no mirror, so it suits home use rather than travel or valuables.",
+    "howToUse": "Hang necklaces on the lid hooks, put rings and studs in the top tray and keep bulky pieces below. Set the dividers before filling the lower layer. A common mistake is overfilling the tray so the lid will not close flat.",
+    "care": "Dust the outside with a dry soft cloth. Use a lint roller or soft brush on the velvet. Keep it away from sunlight, which can fade the pink, and from bathrooms where damp can swell the MDF.",
+    "compare": {
+      "heading": "2 layer jewelry box vs tall jewelry tower",
+      "text": "A two layer box is compact and keeps everything in one lift-out view, which suits a small collection. A tall tower with drawers holds far more but takes more space. Choose the two layer box for a tidy everyday set."
+    },
+    "faqs": [
+      {
+        "question": "How big is this jewelry box?",
+        "answer": "It is 9.4 x 7.9 x 4.4 in (23.9 x 20 x 11.2 cm) and weighs about 2.6 lb."
+      },
+      {
+        "question": "Can the dividers be moved?",
+        "answer": "Yes. The dividers are removable, and the earring board lifts out."
+      },
+      {
+        "question": "Does it lock?",
+        "answer": "No. It has a gold handle but no lock or mirror."
+      }
+    ]
+  },
+  "travel-jewelry-case-double-layer-pu-leather-blue": {
+    "overview": "This is a small two layer travel jewelry case in sea blue PU leather. It keeps necklaces, earrings, rings and a watch apart in one snap-close box that fits a handbag or carry-on.",
+    "bestFor": "Great for trips, weekends away and gym bags where loose jewelry tangles. It holds a travel set, not a full collection, and it does not lock.",
+    "howToUse": "Clasp necklaces before hanging them so they stay straight, then press earrings into the middle panel and roll rings into the slots. Remove the divider for a watch. A common mistake is packing too much so the snap strains.",
+    "care": "Wipe the outside with a soft damp cloth and dry it. Brush dust from the lining. Keep it away from heat and perfume, which can mark PU leather.",
+    "compare": {
+      "heading": "Travel jewelry case vs jewelry pouch",
+      "text": "A structured travel case holds its shape and keeps each piece in its own slot, so nothing tangles in a suitcase. A soft pouch is lighter and folds flat but lets chains knot. Choose the case for necklaces and earrings."
+    },
+    "faqs": [
+      {
+        "question": "What can this travel jewelry case hold?",
+        "answer": "Necklaces on the lid hooks, earrings in the middle panel, rings in the slots and bracelets or a watch in three compartments."
+      },
+      {
+        "question": "How does it close?",
+        "answer": "It closes with a snap strap on the front."
+      },
+      {
+        "question": "Is the divider removable?",
+        "answer": "Yes. One divider can be removed to make a larger section."
+      }
+    ]
+  },
   "shoe-rack-double-row-9-grid-dustproof-cover-gray": {
     "overview": "This is a double row shoe rack with 9 fabric compartments and a gray dustproof cover. It is 42 in wide but only 11 in deep, so it fits a closet floor, hallway wall or bedroom corner. One side has extra height for boots.",
     "bestFor": "Good for households that want closed shoe storage on a budget and need room for boots too. It is a light fabric unit, so it is not meant for heavy work boots on every shelf or for use outdoors.",

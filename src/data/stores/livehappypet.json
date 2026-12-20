@@ -1251,5 +1251,26 @@
   "price": 148.99,
   "vid": "2132398118284279810",
   "inStock": true
+ },
+ {
+  "sku": "outdoor-dog-kennel-7x7-ft-galvanized-with-canopy:2132427505981440002",
+  "name": "Outdoor Dog Kennel 7 x 7 ft, Galvanized with Canopy",
+  "price": 228.99,
+  "vid": "2132427505981440002",
+  "inStock": true
+ },
+ {
+  "sku": "dog-run-kennel-8-x-4-ft-with-roof-and-bowls:2016079441091981314",
+  "name": "Dog Run Kennel 8 x 4 ft with Roof and Swivel Bowls",
+  "price": 234.99,
+  "vid": "2016079441091981314",
+  "inStock": true
+ },
+ {
+  "sku": "pet-sofa-chaise-velvet-39-8-inch-gray:2123775380156633090",
+  "name": "Pet Sofa Chaise 39.8 in., Gray Velvet with Backrest",
+  "price": 184.99,
+  "vid": "2123775380156633090",
+  "inStock": true
  }
 ]
