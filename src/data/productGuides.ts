@@ -35,6 +35,318 @@ export interface ProductGuide {
  *    published shipping and returns policy, not from an outside claim.
  */
 export const productGuides: Record<string, ProductGuide> = {
+  "shoe-rack-double-row-9-grid-dustproof-cover-gray": {
+    "overview": "This is a double row shoe rack with 9 fabric compartments and a gray dustproof cover. It is 42 in wide but only 11 in deep, so it fits a closet floor, hallway wall or bedroom corner. One side has extra height for boots.",
+    "bestFor": "Good for households that want closed shoe storage on a budget and need room for boots too. It is a light fabric unit, so it is not meant for heavy work boots on every shelf or for use outdoors.",
+    "howToUse": "Follow the assembly sheet to join the tubes and connectors, then add the fabric shelves level by level before fitting the cover. A common mistake is skipping the crossbars, which makes the rack wobble; push every joint fully home.",
+    "care": "Wipe the shelves with a damp cloth and brush dust from the cover. Do not machine wash the cover. Keep the rack away from radiators and damp floors.",
+    "compare": {
+      "heading": "Covered shoe rack vs open shoe rack",
+      "text": "A covered rack hides shoes and keeps dust off seasonal pairs, which helps in bedrooms and shared spaces. An open rack is faster to grab from and airs out shoes better. Choose covered for storage, open for daily pairs by the door."
+    },
+    "faqs": [
+      {
+        "question": "What are the dimensions?",
+        "answer": "It measures 42.13 x 11.02 x 44.09 in (107 x 28 x 112 cm) and weighs about 74.08 oz (2.1 kg)."
+      },
+      {
+        "question": "How many compartments does it have?",
+        "answer": "It has 9 compartments in two rows, including a taller section for boots."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "The frame is alloy tube with plastic connectors, and the shelves and cover are fabric."
+      }
+    ]
+  },
+  "wardrobe-closet-portable-41-inch-6-shelves-cover-black": {
+    "overview": "This is a portable wardrobe closet with one hanging rod, six fabric shelves and a zippered cover. At 41.3 in wide and 64 in tall it fits a dorm, guest room or apartment bedroom that lacks a built-in closet. It assembles by hand with no tools.",
+    "bestFor": "Good for renters, students and seasonal storage who need hanging space they can take down and move. It is not as sturdy as a wood armoire, so very heavy coats and full-length gowns over about 40 in long are a poor fit.",
+    "howToUse": "Sort the tubes by length before you start, build the frame on the floor, then stand it up and add shelves and the rod. Fit the cover last and close the zips before moving it. A common mistake is pushing all the weight onto the rod instead of using the shelves.",
+    "care": "Vacuum or brush dust off the cover and spot clean with mild soap. Wipe the shelves when needed. Keep it away from heaters and damp corners, which can warp the fabric and rust the tubes.",
+    "compare": {
+      "heading": "Fabric portable closet vs open garment rack",
+      "text": "A fabric wardrobe closet hides clothes and keeps dust off with its zippered cover, which suits storage and shared rooms. An open garment rack is quicker to reach and better for clothes you wear daily. Choose the covered closet if you want a tidy look."
+    },
+    "faqs": [
+      {
+        "question": "How big is the wardrobe closet?",
+        "answer": "It measures 41.3 x 18.0 x 64 in (105 x 44 x 163 cm)."
+      },
+      {
+        "question": "Do I need tools to assemble it?",
+        "answer": "No. The steel tubes push into plastic connectors by hand."
+      },
+      {
+        "question": "What storage does it have?",
+        "answer": "It has one movable hanging rod and six fabric shelves, all behind a zippered dustproof cover."
+      }
+    ]
+  },
+  "file-cabinet-mobile-2-drawer-metal-lock-black": {
+    "overview": "This is a mobile 2-drawer metal file cabinet with a key lock and five casters. At 25.79 in tall it slides under most desks and keeps hanging files and office supplies locked and close at hand. It takes letter, legal and A4 folders.",
+    "bestFor": "Good for home offices and small business desks that need secure paper storage without a full-size cabinet. It is not fireproof, and people with large archives may need a taller 3 or 4 drawer cabinet.",
+    "howToUse": "Assemble it on the floor following the manual, fit the casters last and test the lock with both keys. Set the dividers for your folder size. A common mistake is loading only the top drawer, which can tip a rolling cabinet forward; fill the bottom drawer first.",
+    "care": "Wipe the coating with a soft cloth and avoid scouring pads. A drop of light oil on the drawer slides once a year keeps them smooth. Keep it away from wet floors to protect the casters and steel.",
+    "compare": {
+      "heading": "Metal vs wood mobile file cabinet",
+      "text": "A steel cabinet resists dents and moisture and its lock is built into the frame, which suits documents you need to secure. A wood cabinet blends with home furniture but scratches and swells more easily. Choose metal for security and durability."
+    },
+    "faqs": [
+      {
+        "question": "What are the dimensions?",
+        "answer": "It measures 14.57 x 17.36 x 25.79 in, and each drawer is about 12.32 x 16.06 x 9.72 in."
+      },
+      {
+        "question": "What file sizes fit?",
+        "answer": "The hanging-file drawers fit A4, F4, letter and legal sizes."
+      },
+      {
+        "question": "Does it lock and roll?",
+        "answer": "Yes. It has a key lock with two keys and five casters, two of them lockable plus a front anti-tip caster."
+      }
+    ]
+  },
+  "clothes-rack-double-rod-storage-bag-shoe-shelf-black": {
+    "overview": "This is a rolling double rod clothes rack with a fabric storage bag and a shoe shelf. It stands about 57 in tall and 30 in wide, so it adds hanging space to a bedroom, dorm or laundry room without a closet. Two of the four wheels lock.",
+    "bestFor": "Good for renters, students and small rooms that need extra hanging space for everyday clothes plus a spot for folded items and shoes. It is not a heavy duty rack for winter coat collections, since each rod is rated for 11 to 33 lb.",
+    "howToUse": "Lay out the tubes by letter and follow the manual, pushing each joint fully home. Attach the wheels last and lock two of them before hanging clothes. A common mistake is loading the higher rod with heavy coats, which makes the rack top heavy; keep heavier pieces low.",
+    "care": "Wipe the metal with a damp cloth and dry it to prevent rust spots. Spot clean the storage bag with mild soap and let it air dry. Re-check the tube joints every few months, since rolling the rack can loosen them.",
+    "compare": {
+      "heading": "Double rod rack vs single rail garment rack",
+      "text": "A double rod rack hangs two levels of clothes in the same width, which roughly doubles space for short items like shirts. A single rail rack is simpler and suits long dresses and coats. Choose double rod if most of your clothes are tops and pants."
+    },
+    "faqs": [
+      {
+        "question": "How big is the rack?",
+        "answer": "Assembled it is 30.31 x 13.58 x 57.09 in (77 x 34.5 x 145 cm) without wheels."
+      },
+      {
+        "question": "How much weight does it hold?",
+        "answer": "The rack is rated for 132 lb (60 kg) in total, with 11 to 33 lb per rod or tier."
+      },
+      {
+        "question": "Do the wheels lock?",
+        "answer": "Yes. It comes with four wheels, two of them lockable."
+      }
+    ]
+  },
+  "kids-bookshelf-4-tier-sling-3-fabric-drawers-white": {
+    "overview": "This is a compact kids bookshelf with four fabric sling shelves for front-facing books and three fabric drawers for toys. At 25.6 in wide and 23.6 in tall it fits a nursery corner or a small bedroom. Kids can see the covers and reach every shelf.",
+    "bestFor": "Ideal for toddlers and preschoolers with a growing picture book collection and a modest amount of toys. It is not built for heavy toys or large board game boxes, and older kids with chapter books may prefer a standard spine-out bookcase.",
+    "howToUse": "Tighten every frame screw before attaching the slings so the rods stay level. Load the slings with thin picture books and the drawers with light toys. A common mistake is stacking heavy items on top of the unit, which can bend the frame.",
+    "care": "Wipe the frame with a damp cloth and dry it. Hand wash or spot clean the fabric slings and drawers and air dry them flat. Keep the unit away from humidifiers and wet play areas.",
+    "compare": {
+      "heading": "Sling bookshelf vs cubby bookshelf",
+      "text": "A sling bookshelf shows covers face out, which helps pre-readers pick books by picture. A cubby bookshelf stores more, including toys, but shows only spines. Choose sling shelves for a reading nook and cubbies for mixed toy storage."
+    },
+    "faqs": [
+      {
+        "question": "What are the dimensions?",
+        "answer": "It measures 25.59 x 11.81 x 23.62 in (65 x 30 x 60 cm) and weighs about 16.53 lb (7.5 kg)."
+      },
+      {
+        "question": "What are the drawers made of?",
+        "answer": "The three drawers are collapsible fabric, and the four book slings are polyester fabric."
+      },
+      {
+        "question": "What is the frame made of?",
+        "answer": "The frame is MDF with a white finish."
+      }
+    ]
+  },
+  "jewelry-box-5-layer-glass-window-side-drawers-white": {
+    "overview": "This is a 5-layer jewelry box with a mirrored lid, glass window panels and three side drawers that swing out for necklaces. It stands 12.6 in tall on a 10.3 x 6.1 in base, so it stores a large collection without taking over the dresser.",
+    "bestFor": "Best for people with a mixed collection of rings, studs, statement earrings and necklaces who want everything visible and sorted. It is not a travel case at 6.6 lb, and it does not lock, so it is less suited to shared spaces where security matters.",
+    "howToUse": "Leave clearance on the side for the drawers to swing open fully. Load heavier pieces into the bottom drawer first so the box stays stable. A common mistake is hanging long chains in the front panels, where they tangle; use the side drawers for them instead.",
+    "care": "Dust with a dry microfiber cloth and lint-roll the velvet. Do not spray cleaner directly on the box, since moisture can swell MDF edges. Keep perfume and lotions off the top surface to protect the finish.",
+    "compare": {
+      "heading": "Tall layered jewelry box vs flat jewelry tray",
+      "text": "A tall 5-layer box stores far more in the same footprint and hides pieces from dust behind glass. A flat tray is cheaper and quicker for a few daily items but leaves everything exposed. Choose the layered box once your collection outgrows a single tray."
+    },
+    "faqs": [
+      {
+        "question": "What are the dimensions?",
+        "answer": "It measures 10.3 x 6.1 x 12.6 in (26.1 x 15.5 x 32 cm) and weighs about 6.6 lb (3 kg)."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "The body is MDF, the windows are glass and the compartments are lined with velvet."
+      },
+      {
+        "question": "Is there a mirror?",
+        "answer": "Yes. The top lid opens to reveal a built-in mirror above the top tray."
+      }
+    ]
+  },
+  "watch-box-20-slot-2-tier-drawer-lockable-black": {
+    "overview": "This is a 2-tier watch box that holds 20 watches, 10 under a locking glass lid and 10 in a drawer underneath. It keeps a growing collection in one 11 x 8 in footprint. The lid lock adds a basic layer of privacy at home.",
+    "bestFor": "A good fit for collectors with 11 to 20 watches who want the favorites on display and the rest protected below. It is not a travel case, and the drawer row is hidden, so it suits people who do not need every watch visible at once.",
+    "howToUse": "Unpack the key and test the lock before loading. Fit each watch around its cushion, starting with the drawer so the box does not tip forward when the drawer is open. Avoid slamming the lid on a watch whose cushion is not fully seated.",
+    "care": "Wipe the PU leather with a dry cloth and dust the glass with a microfiber cloth. Do not use solvents on the leather. Store the key separately so it is not lost inside the box, and keep the box away from heat and direct sunlight.",
+    "compare": {
+      "heading": "2-tier watch box vs two single boxes",
+      "text": "One 2-tier box takes about the same shelf area as a single 10-slot box but doubles the capacity, and the lid locks. Two separate boxes show all 20 watches at once but use twice the space. Choose the 2-tier box when dresser space is tight."
+    },
+    "faqs": [
+      {
+        "question": "How many watches does this box hold?",
+        "answer": "It holds 20 watches: 10 in the top tier under the glass lid and 10 in the pull-out drawer."
+      },
+      {
+        "question": "Does it lock?",
+        "answer": "Yes. The top lid has a key lock and a key is included."
+      },
+      {
+        "question": "What are the dimensions?",
+        "answer": "It measures 11.02 x 7.87 x 6.50 in (28 x 20 x 16.5 cm) and weighs about 67.9 oz (1926 g)."
+      }
+    ]
+  },
+  "watch-box-10-slot-pu-leather-glass-lid-black": {
+    "overview": "This is a 10-slot watch box with a black PU leather shell and a glass display lid. It suits a small to mid-size collection that you want to see at a glance and keep dust free. Each slot has a removable cushion that holds the strap in a loop.",
+    "bestFor": "Good for someone with 5 to 10 everyday watches, fitness trackers or a mix of both who wants them in one place on a dresser. It is not built for travel, has no lock, and very large dive watches with thick bracelets may press against the glass.",
+    "howToUse": "Pull a cushion out, fasten the strap around it, then press it back into the slot with the dial facing up. A common mistake is over-stuffing a slot with two watches, which scratches the cases. Close the lid until the clasp clicks before moving the box.",
+    "care": "Wipe the PU leather with a dry cloth and avoid alcohol or solvent cleaners, which dull the finish. Keep it out of direct sunlight and away from heaters, since heat can loosen the lining and dry out the leather.",
+    "compare": {
+      "heading": "10-slot single layer vs 2-tier watch box",
+      "text": "A single layer 10-slot box like this one is shallow at 3.15 in, so it fits on a nightstand or inside a drawer, and every watch is visible through the lid. A 2-tier box with a drawer holds more but is taller and hides the lower row. Pick the single layer if 10 watches is enough and display matters."
+    },
+    "faqs": [
+      {
+        "question": "How big is this watch box?",
+        "answer": "It measures 9.84 x 7.87 x 3.15 in (25 x 20 x 8 cm) and weighs about 38.8 oz (1100 g)."
+      },
+      {
+        "question": "Are the watch pillows removable?",
+        "answer": "Yes. Each of the 10 slots has a removable cushion so you can wrap a strap or bracelet around it."
+      },
+      {
+        "question": "What is the box made of?",
+        "answer": "The exterior is PU leather, the lid has a glass window and the inside is lined with pearl fleece."
+      }
+    ]
+  },
+  "makeup-bag-travel-case-velcro-dividers-brush-pocket-black": {
+    "overview": "This is a soft makeup bag that opens like a case, with movable Velcro dividers and a brush pocket in the lid. It keeps a full daily kit upright and sorted for travel or a bathroom counter. The black Oxford cloth wipes clean.",
+    "bestFor": "Great for travelers and makeup users who want brushes, palettes and bottles separated in one carry-on friendly bag. It is not a hard case, so it will not protect glass bottles from heavy impact, and large hair tools will not fit.",
+    "howToUse": "Lay out your items first, then set the dividers around the largest pieces and fill the gaps with small items. Keep brushes in the lid pocket. A common mistake is overfilling the main section, which strains the zipper; close it without forcing.",
+    "care": "Spot clean with a damp cloth and mild soap and dry it open. Empty powder spills before they settle into the seams. Store it unzipped when empty so the lining can air out.",
+    "compare": {
+      "heading": "Divider makeup bag vs simple zip pouch",
+      "text": "A divider bag keeps palettes, bottles and brushes apart so nothing leaks onto your brushes and you can see everything at once. A simple pouch is smaller and lighter but turns into a jumble. Choose dividers if you carry more than a few items."
+    },
+    "faqs": [
+      {
+        "question": "How big is the makeup bag?",
+        "answer": "It is about 10.6 x 9.4 in (27 x 24 cm) across and weighs about 9 oz (254 g)."
+      },
+      {
+        "question": "Are the dividers adjustable?",
+        "answer": "Yes. The dividers attach with Velcro, so you can press them in where you want after it arrives."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "The bag is Oxford cloth, with a brush pocket and mesh pocket inside the lid."
+      }
+    ]
+  },
+  "kids-bookshelf-toy-storage-5-cubby-2-tier-white": {
+    "overview": "This is a 2-tier kids bookshelf with five open cubbies, three for books and two deep ones for toys. It stands 28.54 in tall, so toddlers and young kids can pick and put away their own things. It comes with a tip-over restraint.",
+    "bestFor": "Great for a nursery, playroom or kids bedroom that needs both book display and toy storage in one piece. It is not a closed toy chest, so small loose pieces like building bricks are better kept in bins placed inside the cubbies.",
+    "howToUse": "Assemble on a soft surface to protect the white finish, attach the legs last and anchor the unit to the wall with the included restraint. A common mistake is loading the top cubbies with heavy toys, which makes the shelf top heavy; keep heavy items in the bottom bins.",
+    "care": "Wipe with a lightly damp cloth and dry it. Do not use bleach or soak the MDF, which can swell the edges. Check the leg screws and the wall restraint every few months.",
+    "compare": {
+      "heading": "Open cubby bookshelf vs toy chest",
+      "text": "Open cubbies let kids see and grab books and toys, which makes clean up easier for little hands. A toy chest hides clutter but turns into a pile that kids dig through. Choose open cubbies when you want kids to put things away themselves."
+    },
+    "faqs": [
+      {
+        "question": "What are the dimensions?",
+        "answer": "It measures 31.5 x 13.38 x 28.54 in (80 x 34 x 72.5 cm)."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "The body is high-density MDF and the legs are pine."
+      },
+      {
+        "question": "Is anti-tip hardware included?",
+        "answer": "Yes. A tip-over restraint device is included, along with the assembly accessories."
+      }
+    ]
+  },
+  "jewelry-armoire-wall-mounted-photo-frame-mirror-white": {
+    "overview": "This is a wall mounted jewelry armoire that hides earrings, rings and necklaces behind a white photo frame door. It is about 23.6 in tall and under 4 in deep, so it sits flat on a bedroom or hallway wall. The inside mirror and key lock make it a compact dressing station.",
+    "bestFor": "Ideal for small bedrooms, dorms or apartments where a standing armoire will not fit and dresser tops are full. It is not meant for watch or bulky bangle collections, and renters who cannot drill into walls should pick a standing or over-the-door model instead.",
+    "howToUse": "Find a stud or use wall anchors, mark the holes at eye level and hang the cabinet before loading it. Add photos to the door, then sort rings, studs and necklaces. A common mistake is mounting it too high, which makes the mirror and ring slots hard to use.",
+    "care": "Dust the frame and mirror with a dry microfiber cloth and lint-roll the velvet when needed. Avoid humid bathrooms and wet cleaners on the board, which can swell the edges, and do not overload the hooks with heavy chains.",
+    "compare": {
+      "heading": "Wall mounted vs standing jewelry armoire",
+      "text": "A wall mounted armoire uses no floor space and doubles as wall decor, but it needs screws in the wall and holds less. A standing armoire with a full-length mirror stores more and moves easily, yet takes a floor footprint. Choose wall mounted for tight rooms and a curated collection."
+    },
+    "faqs": [
+      {
+        "question": "How big is this jewelry armoire?",
+        "answer": "It measures 11.81 x 3.54 x 23.62 in (30 x 9 x 60 cm) and weighs about 7.94 lb (3.6 kg)."
+      },
+      {
+        "question": "What storage is inside?",
+        "answer": "There are 32 ring slots, three rows of earring holes, hooks for necklaces and bracelets, and a mirror."
+      },
+      {
+        "question": "Does it lock?",
+        "answer": "Yes. The door locks with the key that comes in the package."
+      }
+    ]
+  },
+  "shoe-bench-lift-top-storage-2-tier-39-inch-walnut": {
+    "overview": "This is a 39 in. shoe bench with a padded lift-top seat and two open shoe shelves. It lets you sit to put on shoes, hides small items under the seat and keeps daily pairs off the floor. The walnut finish suits a hallway, mudroom or bedroom foot of bed.",
+    "bestFor": "Good for entryways with at least 40 in of wall space and a household that wants seating plus shoe storage. It is not a closed cabinet, so shoes on the open shelves stay visible, and very narrow hallways may fit a 31 in bench better.",
+    "howToUse": "Build it near where it will stand, attach the hinges for the lift-top carefully and test that the lid opens and closes before loading. Set the adjustable shelf for boots first. A common mistake is overtightening screws in engineered wood, which strips the holes.",
+    "care": "Wipe the frame and cushion with a damp cloth and dry them. Keep wet shoes on a boot tray first so water does not pool on the shelves. Check the hinge screws every few months.",
+    "compare": {
+      "heading": "39 in vs 31 in shoe bench",
+      "text": "A 39 in bench seats two people side by side and holds more pairs per shelf, which suits families. A 31 in bench fits tighter entryways but seats one. Measure your wall and leave room for the door swing before choosing."
+    },
+    "faqs": [
+      {
+        "question": "How wide is this shoe bench?",
+        "answer": "This version is 39.4 in (100 cm) wide and about 18.9 in (48 cm) high."
+      },
+      {
+        "question": "How much weight can it hold?",
+        "answer": "It is rated to support up to 300 lb."
+      },
+      {
+        "question": "Is there hidden storage?",
+        "answer": "Yes. The padded seat lifts up to reveal a compartment for keys, gloves and other small items."
+      }
+    ]
+  },
+  "jewelry-box-4-layer-glass-lid-3-drawers-purple": {
+    "overview": "This is a 4-layer jewelry box with a glass lid over the top tray and three pull-out drawers. It stores rings, earrings, bracelets and larger pieces in about a 10 x 6 in footprint. The purple PU and gold handles make it a decor piece on a vanity.",
+    "bestFor": "A good fit for a medium collection that has outgrown a single tray, or as a gift. It does not lock and is not meant for travel, and long necklaces fit better in a box with hanging hooks.",
+    "howToUse": "Unpack and remove any drawer inserts, then sort by size: small rings and studs on top, bracelets in the middle, bulky items at the bottom. A common mistake is overfilling the top tray so the glass lid presses on pieces.",
+    "care": "Dust with a dry microfiber cloth and lint-roll the velvet. Avoid wet wipes and perfume spills on the PU, which can stain it. Keep it out of direct sunlight to stop the color from fading.",
+    "compare": {
+      "heading": "Glass lid jewelry box vs closed lid box",
+      "text": "A glass lid lets you see your daily pieces at a glance and still keeps dust off, which helps you actually wear what you own. A closed lid box hides everything and suits more private storage. Choose the glass lid if you like to display jewelry on the dresser."
+    },
+    "faqs": [
+      {
+        "question": "How big is the jewelry box?",
+        "answer": "It measures about 9.9 x 6 x 8.5 in (25.1 x 15.3 x 21.5 cm)."
+      },
+      {
+        "question": "How many layers does it have?",
+        "answer": "Four: a top tray under the glass lid and three pull-out drawers."
+      },
+      {
+        "question": "What is the lining?",
+        "answer": "Every layer is lined with velvet, and the outside is wrapped in purple PU."
+      }
+    ]
+  },
   "laundry-basket-with-lid-90l-woven-rattan-liner": {
     "overview": "This is a 90L laundry basket with a lid, hand-woven in PP rattan on a metal frame. A removable cotton liner lifts out for the trip to the washer and goes in the wash itself.",
     "bestFor": "It suits bedrooms, bathrooms and closets where the hamper is on view and you want a woven look with a lid. It is not built for sorting lights and darks in one basket, since the 90L size has a single compartment.",
