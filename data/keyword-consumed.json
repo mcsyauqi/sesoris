@@ -4088,5 +4088,31 @@
     "date": "2026-12-26",
     "status": "published",
     "note": "Created content/blog/wall-sconce-shelf-ideas.json. Hand-written by Claude Code (cycle #119 /cek-daily-artikel runway fill, generator paused by API spend cap). Images: Wikimedia Commons photos with visible credits and Sesoris branded graphics rendered with Playwright."
+  },
+  {
+    "keyword": "outdoor wall shelf ideas",
+    "volume": 70,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 808,
+    "slug": "outdoor-wall-shelf-ideas",
+    "date": "2026-12-27",
+    "status": "published",
+    "note": "Created content/blog/outdoor-wall-shelf-ideas.json (dated 2026-12-27). Hand-written by Claude Code (cycle #120 /cek-daily-artikel runway fill, generator paused by API spend cap). Images: Wikimedia Commons photos with visible credits and Sesoris branded graphics rendered with Playwright."
+  },
+  {
+    "keyword": "kitchen utensil organizer ideas",
+    "volume": 110,
+    "category": "kitchen organizer ideas",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 718,
+    "slug": "kitchen-utensil-organizer-ideas",
+    "date": "2026-12-28",
+    "status": "published",
+    "note": "Created content/blog/kitchen-utensil-organizer-ideas.json (dated 2026-12-28). Hand-written by Claude Code (cycle #120 /cek-daily-artikel runway fill, generator paused by API spend cap). Images: Wikimedia Commons photos with visible credits and Sesoris branded graphics rendered with Playwright."
   }
 ]

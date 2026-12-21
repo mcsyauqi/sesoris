@@ -99,15 +99,6 @@
     "sheetRow": 707
   },
   {
-    "keyword": "kitchen utensil organizer ideas",
-    "volume": 110,
-    "category": "kitchen organizer ideas",
-    "intent": "Body",
-    "priority": "Tier 2",
-    "sheetTab": "Keyword Database",
-    "sheetRow": 718
-  },
-  {
     "keyword": "underbed shoe storage ideas",
     "volume": 110,
     "category": "shoe storage ideas",
@@ -250,15 +241,6 @@
     "priority": "Tier 3",
     "sheetTab": "Keyword Database",
     "sheetRow": 799
-  },
-  {
-    "keyword": "outdoor wall shelf ideas",
-    "volume": 70,
-    "category": "wall shelf ideas",
-    "intent": "Long-tail",
-    "priority": "Tier 3",
-    "sheetTab": "Keyword Database",
-    "sheetRow": 808
   },
   {
     "keyword": "built-in wall shelf ideas",
