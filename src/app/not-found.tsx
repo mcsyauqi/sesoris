@@ -12,59 +12,27 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
-    <div
-      style={{
-        minHeight: "80vh",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        padding: "48px 16px",
-        textAlign: "center",
-      }}
-    >
-      <div style={{ maxWidth: "480px" }}>
-        <h1
-          style={{
-            fontSize: "120px",
-            fontWeight: 700,
-            color: "var(--primary)",
-            lineHeight: 1,
-            marginBottom: "16px",
-          }}
-        >
+    <div className="page-band is-404">
+      <div>
+        <h1>
           404
         </h1>
-        <h2
-          style={{
-            fontSize: "28px",
-            fontWeight: 700,
-            color: "var(--ink)",
-            marginBottom: "12px",
-          }}
-        >
+        <h2>
           Page Not Found
         </h2>
-        <p
-          style={{
-            fontSize: "16px",
-            color: "var(--ink-muted)",
-            lineHeight: 1.6,
-            marginBottom: "32px",
-          }}
-        >
+        <p>
           The page you&apos;re looking for doesn&apos;t exist or has been moved.
         </p>
         <div
           style={{
             display: "flex",
             gap: "12px",
-            justifyContent: "center",
             flexWrap: "wrap",
           }}
         >
           <Link
             href="/"
-            className="btn btn-primary"
+            className="btn btn-light"
             style={{
               display: "inline-flex",
               alignItems: "center",
@@ -77,7 +45,7 @@ export default function NotFound() {
           </Link>
           <Link
             href="/shop"
-            className="btn btn-outline"
+            className="btn btn-ghost-light"
             style={{
               display: "inline-flex",
               alignItems: "center",

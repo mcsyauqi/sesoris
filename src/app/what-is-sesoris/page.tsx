@@ -117,9 +117,9 @@ export default function WhatIsSesorisPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <nav aria-label="Breadcrumb" style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px', flexWrap: 'wrap' }}>
+          <nav aria-label="Breadcrumb" className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -131,17 +131,19 @@ export default function WhatIsSesorisPage() {
         </div>
       </div>
 
-      <article className="section-padding">
-        <div className="container" style={{ maxWidth: '820px' }}>
-          <h1 style={{ fontSize: 'clamp(2rem, 1.5rem + 2vw, 3rem)', fontWeight: 700, color: 'var(--ink)', marginBottom: '20px', lineHeight: 1.1 }}>
+      <article style={{ paddingBottom: '80px' }}>
+        <div className="container" style={{ maxWidth: '880px' }}>
+          <div className="page-band">
+            <h1>
             What Is Sesoris?
           </h1>
-          <p style={{ fontSize: '19px', lineHeight: 1.7, color: 'var(--ink-2)', marginBottom: '12px' }}>
+            <p>
             {faqs[0].a}
           </p>
-          <p style={{ fontSize: '14px', color: 'var(--ink-muted)', marginBottom: '40px' }}>
+            <p className="band-note">
             Facts checked on {BRAND_FACTS_CHECKED}. Product counts and prices update from the live catalog.
           </p>
+          </div>
 
           <section aria-labelledby="glance" style={{ marginBottom: '48px' }}>
             <h2 id="glance" style={{ fontSize: '26px', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>

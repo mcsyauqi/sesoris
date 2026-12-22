@@ -118,9 +118,9 @@ export default function ShopPageClient({ search = '' }: { search?: string }) {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -130,16 +130,16 @@ export default function ShopPageClient({ search = '' }: { search?: string }) {
         </div>
       </div>
 
-      <div className="container" style={{ paddingBlock: '40px 72px' }}>
-        <div className="shop-toolbar">
+      <div className="container" style={{ paddingBlock: '0 72px' }}>
+        <div className="page-band shop-toolbar">
           <div>
-            <h1 className="section-title">All Sesoris Products</h1>
-            <p style={{ color: 'var(--ink-muted)', fontSize: '15px', marginTop: '6px' }}>
+            <h1>All Sesoris Products</h1>
+            <p>
               {search ? <>{filteredProducts.length} results for &quot;{search}&quot; · <Link href="/shop" className="text-link" style={{ fontSize: 'inherit' }}>Clear search</Link></> : <>{filteredProducts.length} products, shipped from our US warehouse</>}
             </p>
           </div>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+          <div className="shop-tools" style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
             <button ref={openFiltersRef} className="filter-btn" onClick={() => setFilterOpen(true)} aria-expanded={filterOpen} aria-controls="shop-filters">
               <SlidersHorizontal aria-hidden />
               Filter

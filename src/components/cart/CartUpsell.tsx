@@ -48,10 +48,10 @@ export function CartUpsell({ cartProductIds, allBundles, allProducts }: CartUpse
 
   return (
     <div style={{
-      border: '2px solid #FFF3CD',
-      borderRadius: '16px',
+      border: '1px solid var(--line)',
+      borderRadius: 'var(--radius-lg)',
       padding: '20px',
-      background: 'linear-gradient(135deg, #FFFBF0 0%, #FFFFFF 100%)',
+      background: 'var(--surface)',
       marginBottom: '24px',
     }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
@@ -76,7 +76,7 @@ export function CartUpsell({ cartProductIds, allBundles, allProducts }: CartUpse
               gap: '8px',
               background: 'white',
               border: '1px solid var(--line)',
-              borderRadius: '10px',
+              borderRadius: 'var(--radius)',
               padding: '8px 12px',
             }}
           >
@@ -120,7 +120,7 @@ export function CartUpsell({ cartProductIds, allBundles, allProducts }: CartUpse
               background: isAdded ? 'var(--success)' : 'var(--brand)',
               color: 'white',
               border: 'none',
-              borderRadius: '8px',
+              borderRadius: 'var(--radius)',
               padding: '10px 16px',
               fontSize: '13px',
               fontWeight: 600,

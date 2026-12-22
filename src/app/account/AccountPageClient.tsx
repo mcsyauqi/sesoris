@@ -13,9 +13,9 @@ const links = [
 export default function AccountPageClient() {
   return (
     <>
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -25,13 +25,15 @@ export default function AccountPageClient() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '64px 16px 80px' }}>
-        <div style={{ maxWidth: '560px', margin: '0 auto' }}>
-          <h1 style={{ fontSize: '28px', fontWeight: 700, color: 'var(--ink)', marginBottom: '8px' }}>My Account</h1>
-          <p style={{ color: 'var(--ink-muted)', marginBottom: '32px', lineHeight: 1.6 }}>
+      <div className="container" style={{ paddingBlock: '0 80px' }}>
+        <div style={{ maxWidth: '640px', margin: '0 auto' }}>
+          <div className="page-band">
+            <h1>My Account</h1>
+            <p>
             You don&apos;t need an account to shop at Sesoris. Checkout is guest checkout with PayPal or card,
             and your order confirmation arrives by email.
           </p>
+          </div>
           <div style={{ display: 'grid', gap: '12px' }}>
             {links.map(({ href, icon: Icon, title, text }) => (
               <Link key={href} href={href} className="account-link">

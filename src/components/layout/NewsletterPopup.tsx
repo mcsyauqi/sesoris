@@ -198,7 +198,7 @@ export function NewsletterPopup() {
                 width: '48px',
                 height: '48px',
                 background: 'var(--brand-tint)',
-                borderRadius: '50%',
+                borderRadius: 'var(--radius)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',

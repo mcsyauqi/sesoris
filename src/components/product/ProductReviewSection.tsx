@@ -30,8 +30,8 @@ function StarInput({ value, onChange }: { value: number; onChange: (v: number) =
             style={{
               width: '28px',
               height: '28px',
-              fill: i <= (hovered || value) ? '#FFC107' : 'var(--line)',
-              color: i <= (hovered || value) ? '#FFC107' : 'var(--line)',
+              fill: i <= (hovered || value) ? 'var(--star)' : 'var(--line)',
+              color: i <= (hovered || value) ? 'var(--star)' : 'var(--line)',
               transition: 'all 0.1s',
             }}
           />
@@ -46,9 +46,9 @@ function RatingBar({ stars, count, total }: { stars: number; count: number; tota
   return (
     <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '13px' }}>
       <span style={{ width: '16px', textAlign: 'right', color: 'var(--ink-2)' }}>{stars}</span>
-      <Star style={{ width: '12px', height: '12px', fill: '#FFC107', color: '#FFC107', flexShrink: 0 }} />
+      <Star style={{ width: '12px', height: '12px', fill: 'var(--star)', color: 'var(--star)', flexShrink: 0 }} />
       <div style={{ flex: 1, background: 'var(--line)', borderRadius: '4px', height: '8px', overflow: 'hidden' }}>
-        <div style={{ width: `${pct}%`, background: '#FFC107', height: '100%', borderRadius: '4px', transition: 'width 0.5s' }} />
+        <div style={{ width: `${pct}%`, background: 'var(--star)', height: '100%', borderRadius: '4px', transition: 'width 0.5s' }} />
       </div>
       <span style={{ width: '24px', color: 'var(--ink-muted)' }}>{count}</span>
     </div>
@@ -118,7 +118,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
           gridTemplateColumns: 'auto 1fr',
           gap: '32px',
           background: 'var(--surface-2)',
-          borderRadius: '16px',
+          borderRadius: 'var(--radius-lg)',
           padding: '28px 32px',
           marginBottom: '32px',
           alignItems: 'center',
@@ -132,8 +132,8 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
               {[1, 2, 3, 4, 5].map((i) => (
                 <Star key={i} style={{
                   width: '16px', height: '16px',
-                  fill: i <= Math.round(avgRating) ? '#FFC107' : 'var(--line)',
-                  color: i <= Math.round(avgRating) ? '#FFC107' : 'var(--line)',
+                  fill: i <= Math.round(avgRating) ? 'var(--star)' : 'var(--line)',
+                  color: i <= Math.round(avgRating) ? 'var(--star)' : 'var(--line)',
                 }} />
               ))}
             </div>
@@ -151,7 +151,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
 
       {/* Write Review CTA */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '24px', flexWrap: 'wrap', gap: '12px' }}>
-        <h3 style={{ fontSize: '18px', fontWeight: 600, color: 'var(--ink)', margin: 0 }}>
+        <h3 style={{ fontSize: '18px', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>
           {totalReviews > 0 ? `${totalReviews} Customer Reviews` : 'No Reviews Yet'}
         </h3>
         {!showForm && (
@@ -162,7 +162,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
               background: 'var(--brand)',
               color: 'white',
               border: 'none',
-              borderRadius: '8px',
+              borderRadius: 'var(--radius)',
               fontSize: '14px',
               fontWeight: 600,
               cursor: 'pointer',
@@ -181,8 +181,8 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
       {submitted && (
         <div style={{
           background: 'var(--brand-tint)',
-          border: '1px solid #A5D6A7',
-          borderRadius: '12px',
+          border: '1px solid var(--brand-line)',
+          borderRadius: 'var(--radius-lg)',
           padding: '16px 20px',
           marginBottom: '24px',
           display: 'flex',
@@ -205,13 +205,12 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
         <div style={{
           background: 'white',
           border: '1px solid var(--line)',
-          borderRadius: '16px',
+          borderRadius: 'var(--radius-lg)',
           padding: '28px',
           marginBottom: '32px',
-          boxShadow: '0 4px 20px rgba(0,0,0,0.06)',
         }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '20px' }}>
-            <h3 style={{ fontSize: '17px', fontWeight: 600, color: 'var(--ink)', margin: 0 }}>
+            <h3 style={{ fontSize: '17px', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>
               Review: {productName}
             </h3>
             <button onClick={() => setShowForm(false)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: 'var(--ink-muted)' }}>
@@ -248,7 +247,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
                   width: '100%',
                   padding: '10px 14px',
                   border: '1px solid var(--line)',
-                  borderRadius: '8px',
+                  borderRadius: 'var(--radius)',
                   fontSize: '14px',
                   outline: 'none',
                   boxSizing: 'border-box',
@@ -270,7 +269,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
                   width: '100%',
                   padding: '10px 14px',
                   border: '1px solid var(--line)',
-                  borderRadius: '8px',
+                  borderRadius: 'var(--radius)',
                   fontSize: '14px',
                   resize: 'vertical',
                   outline: 'none',
@@ -294,7 +293,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
                 gap: '8px',
                 padding: '10px 16px',
                 border: '1px dashed var(--line-strong)',
-                borderRadius: '8px',
+                borderRadius: 'var(--radius)',
                 cursor: 'pointer',
                 fontSize: '13px',
                 color: 'var(--ink-muted)',
@@ -323,7 +322,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
                     width: '100%',
                     padding: '10px 14px',
                     border: '1px solid var(--line)',
-                    borderRadius: '8px',
+                    borderRadius: 'var(--radius)',
                     fontSize: '14px',
                     outline: 'none',
                     boxSizing: 'border-box',
@@ -345,7 +344,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
                     width: '100%',
                     padding: '10px 14px',
                     border: '1px solid var(--line)',
-                    borderRadius: '8px',
+                    borderRadius: 'var(--radius)',
                     fontSize: '14px',
                     outline: 'none',
                     boxSizing: 'border-box',
@@ -366,7 +365,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
                 background: 'var(--brand)',
                 color: 'white',
                 border: 'none',
-                borderRadius: '8px',
+                borderRadius: 'var(--radius)',
                 fontSize: '15px',
                 fontWeight: 600,
                 cursor: sending ? 'wait' : 'pointer',
@@ -387,8 +386,8 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
               key={review.id}
               style={{
                 background: 'white',
-                border: '1px solid #F0F0F0',
-                borderRadius: '12px',
+                border: '1px solid var(--line)',
+                borderRadius: 'var(--radius-lg)',
                 padding: '20px 24px',
               }}
             >
@@ -434,8 +433,8 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
                       {[1, 2, 3, 4, 5].map((i) => (
                         <Star key={i} style={{
                           width: '14px', height: '14px',
-                          fill: i <= review.rating ? '#FFC107' : 'var(--line)',
-                          color: i <= review.rating ? '#FFC107' : 'var(--line)',
+                          fill: i <= review.rating ? 'var(--star)' : 'var(--line)',
+                          color: i <= review.rating ? 'var(--star)' : 'var(--line)',
                         }} />
                       ))}
                     </div>
@@ -456,7 +455,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
               {/* Photo */}
               {review.photoUrl && (
                 <div style={{ marginBottom: '12px' }}>
-                  <div style={{ width: '100px', height: '100px', borderRadius: '8px', overflow: 'hidden', position: 'relative' }}>
+                  <div style={{ width: '100px', height: '100px', borderRadius: 'var(--radius)', overflow: 'hidden', position: 'relative' }}>
                     <Image src={review.photoUrl} alt="Review photo" fill style={{ objectFit: 'cover' }} />
                   </div>
                 </div>
@@ -495,7 +494,7 @@ export function ProductReviewSection({ productId, productName, reviews }: Produc
           textAlign: 'center',
           padding: '48px 24px',
           background: 'var(--surface-2)',
-          borderRadius: '12px',
+          borderRadius: 'var(--radius-lg)',
           color: 'var(--ink-muted)',
         }}>
           <Star style={{ width: '40px', height: '40px', margin: '0 auto 12px', opacity: 0.3, display: 'block' }} />

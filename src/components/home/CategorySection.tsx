@@ -3,12 +3,21 @@ import Image from 'next/image';
 import { ArrowRight } from 'lucide-react';
 import { getCategoryBySlug } from '@/data/products';
 
-// Tile order + art direction. Images are catalog photos chosen to read at tile size.
-const TILES = [
-  { slug: 'kitchen-dining', image: '/images/products/stackable-water-bottle-organizer-4-tier-1.webp', variant: 'is-lead' },
-  { slug: 'home-living', image: '/images/products/folding-storage-cabinet-4-tier-wheels-small-1.webp', variant: 'is-wide' },
-  { slug: 'bags-pouches', image: '/images/products/three-section-pu-leather-toiletry-bag-white-1.webp', variant: '' },
-  { slug: 'outdoor-travel', image: '/images/products/packing-cubes-9-piece-set-1.webp', variant: '' },
+// All 12 categories: four tall tiles, then eight compact ones. Order + art direction only;
+// names and counts come from the catalog. Images are catalog photos that read at tile size.
+const TILES: [slug: string, image: string][] = [
+  ['kitchen-dining', 'stackable-water-bottle-organizer-4-tier-1'],
+  ['home-living', 'folding-storage-cabinet-4-tier-wheels-small-1'],
+  ['bathroom-storage', 'bathroom-organizer-slim-cabinet-black-gold-legs-1'],
+  ['closet-storage', 'clothes-rack-wooden-a-frame-folding-shoe-shelf-walnut-1'],
+  ['shoe-storage', 'shoe-rack-bench-rubberwood-3-tier-24-inch-natural-1'],
+  ['jewelry-makeup', 'rotating-jewelry-organizer-box-5-drawers-white-1'],
+  ['garage-storage', 'tool-chest-rolling-5-drawer-20-inch-green-1'],
+  ['home-office', 'file-cabinet-rolling-2-drawer-wood-printer-stand-1'],
+  ['kids-toy-storage', 'toy-storage-montessori-bookshelf-3-tier-scalloped-1'],
+  ['laundry-room', 'laundry-basket-with-lid-90l-woven-rattan-liner-1'],
+  ['bags-pouches', 'three-section-pu-leather-toiletry-bag-white-1'],
+  ['outdoor-travel', 'packing-cubes-9-piece-set-1'],
 ];
 
 export function CategorySection() {
@@ -26,20 +35,19 @@ export function CategorySection() {
         </div>
 
         <div className="cat-grid">
-          {TILES.map((t) => {
-            const cat = getCategoryBySlug(t.slug);
+          {TILES.map(([slug, image], i) => {
+            const cat = getCategoryBySlug(slug);
             if (!cat) return null;
             return (
-              <Link key={cat.slug} href={`/category/${cat.slug}`} className={`cat-tile ${t.variant}`}>
-                <div>
-                  <div className="cat-tile-name">{cat.name}</div>
-                  <div className="cat-tile-count">
+              <Link key={slug} href={`/category/${slug}`} className={`cat-tile${i < 4 ? ` is-tall is-t${i}` : ''}`}>
+                <span className="cat-tile-text">
+                  <span className="cat-tile-name">{cat.name}</span>
+                  <span className="cat-tile-count">
                     {cat.productCount} {cat.productCount === 1 ? 'product' : 'products'}
-                  </div>
-                </div>
-                <span className="cat-tile-arrow" aria-hidden><ArrowRight /></span>
+                  </span>
+                </span>
                 <span className="cat-tile-img">
-                  <Image src={t.image} alt="" fill sizes="(max-width: 900px) 45vw, 30vw" />
+                  <Image src={`/images/products/${image}.webp`} alt="" fill sizes={i === 0 ? '(max-width: 900px) 60vw, 34vw' : i < 4 ? '(max-width: 900px) 40vw, 22vw' : '(max-width: 900px) 40vw, 130px'} />
                 </span>
               </Link>
             );

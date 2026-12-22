@@ -82,7 +82,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={archivo.variable}>
       <head>
-        <meta name="sesoris-deploy-marker" content="2026-10-01-redesign" />
+        <meta name="sesoris-deploy-marker" content="2026-12-23-redesign-m4" />
         {/* Preconnect to external image hosts for faster LCP */}
         <link rel="preconnect" href="https://images.unsplash.com" />
         <link rel="dns-prefetch" href="https://images.unsplash.com" />

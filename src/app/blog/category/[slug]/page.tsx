@@ -78,9 +78,9 @@ export default async function BlogCategoryPage({ params }: { params: Promise<{ s
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}><Home style={{ width: '14px', height: '14px' }} /></Link>
             <ChevronRight style={{ width: '14px', height: '14px', color: 'var(--ink-muted)' }} />
             <Link href="/blog" style={{ color: 'var(--ink-muted)', textDecoration: 'none' }}>Blog</Link>
@@ -90,37 +90,37 @@ export default async function BlogCategoryPage({ params }: { params: Promise<{ s
         </div>
       </div>
 
-      <main className="container" style={{ padding: '48px 16px 80px' }}>
-        <section style={{ textAlign: 'center', marginBottom: '40px' }}>
-          <p style={{ color: 'var(--brand)', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', fontSize: '13px', marginBottom: '12px' }}>Blog Hub</p>
-          <h1 style={{ fontSize: 'clamp(32px, 5vw, 48px)', fontWeight: 800, color: 'var(--ink)', marginBottom: '16px', lineHeight: 1.15 }}>{category} Articles</h1>
-          <p style={{ color: 'var(--ink-muted)', fontSize: '17px', lineHeight: 1.7, maxWidth: '720px', margin: '0 auto' }}>
+      <main className="container" style={{ paddingBlock: '0 80px' }}>
+        <section className="page-band">
+          <p className="band-tag">Blog Hub</p>
+          <h1>{category} Articles</h1>
+          <p>
             Explore every {category} article from Sesoris. This hub page gathers guides, checklists, and inspiration so you can find the topics most relevant to your home.
           </p>
         </section>
 
-        <nav aria-label="Blog categories" style={{ display: 'flex', justifyContent: 'center', gap: '10px', flexWrap: 'wrap', marginBottom: '40px' }}>
-          <Link href="/blog" style={{ padding: '10px 18px', borderRadius: '999px', background: 'var(--surface-2)', color: 'var(--ink-muted)', textDecoration: 'none', fontWeight: 600 }}>All</Link>
+        <nav aria-label="Blog categories" className="chip-row">
+          <Link href="/blog" className="chip">All</Link>
           {categories.map((cat) => {
             const catSlug = slugifyCategory(cat);
             return (
-              <Link key={cat} href={`/blog/category/${catSlug}`} style={{ padding: '10px 18px', borderRadius: '999px', background: cat === category ? 'var(--brand)' : 'var(--surface-2)', color: cat === category ? '#fff' : 'var(--ink-muted)', textDecoration: 'none', fontWeight: 600 }}>
+              <Link key={cat} href={`/blog/category/${catSlug}`} className="chip" aria-current={cat === category ? 'page' : undefined}>
                 {cat}
               </Link>
             );
           })}
         </nav>
 
-        <section style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', gap: '24px' }}>
+        <section className="blog-posts-grid" style={{ display: 'grid', gap: '40px 24px' }}>
           {posts.map((post) => (
-            <Link key={post.slug} href={`/blog/${post.slug}`} style={{ textDecoration: 'none' }}>
-              <article style={{ background: 'white', borderRadius: '16px', overflow: 'hidden', boxShadow: '0 2px 12px rgba(0,0,0,0.06)', height: '100%' }}>
-                <div style={{ position: 'relative', aspectRatio: '16/10' }}>
+            <Link key={post.slug} href={`/blog/${post.slug}`} className="post-card">
+              <article style={{ display: 'contents' }}>
+                <div className="post-card-img">
                   <Image src={post.image} alt={post.title} fill sizes="(max-width: 768px) 100vw, 33vw" style={{ objectFit: 'cover' }} />
                 </div>
-                <div style={{ padding: '20px' }}>
-                  <p style={{ color: 'var(--brand)', fontSize: '13px', fontWeight: 700, marginBottom: '10px' }}>{post.category}</p>
-                  <h2 style={{ fontSize: '18px', lineHeight: 1.35, color: 'var(--ink)', marginBottom: '12px' }}>{post.title}</h2>
+                <div>
+                  <p style={{ color: 'var(--brand)', fontSize: '13px', fontWeight: 700, marginBottom: '6px' }}>{post.category}</p>
+                  <h2 className="post-card-title" style={{ marginBottom: '8px' }}>{post.title}</h2>
                   <p style={{ color: 'var(--ink-muted)', lineHeight: 1.6, fontSize: '14px', marginBottom: '16px' }}>{post.excerpt}</p>
                   <div style={{ display: 'flex', gap: '14px', color: 'var(--ink-muted)', fontSize: '12px', alignItems: 'center' }}>
                     <span style={{ display: 'inline-flex', gap: '5px', alignItems: 'center' }}><Calendar style={{ width: '13px', height: '13px' }} />{post.dateFormatted}</span>

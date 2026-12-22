@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Home, ChevronRight, RotateCcw, CheckCircle, XCircle, Clock, Package } from 'lucide-react';
+import { Home, ChevronRight, CheckCircle, XCircle, Clock, Package } from 'lucide-react';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
 export const metadata: Metadata = {
@@ -21,9 +21,9 @@ export default function ReturnsPage() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -33,38 +33,25 @@ export default function ReturnsPage() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '48px 16px 80px' }}>
+      <div className="container" style={{ paddingBlock: '0 80px' }}>
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-          <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-            <div style={{
-              width: '64px',
-              height: '64px',
-              borderRadius: '50%',
-              background: 'var(--brand-tint)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              margin: '0 auto 20px',
-            }}>
-              <RotateCcw style={{ width: '32px', height: '32px', color: 'var(--brand)' }} />
-            </div>
-            <h1 style={{ fontSize: '36px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
+          <div className="page-band">
+            <h1>
               Return Policy
             </h1>
-            <p style={{ color: 'var(--ink-muted)', fontSize: '16px' }}>
+            <p>
               Your satisfaction is our priority. Not happy? Return it with ease.
             </p>
           </div>
 
           {/* Return Policy Highlight */}
           <div style={{
-            background: 'linear-gradient(135deg, var(--brand) 0%, var(--brand-strong) 100%)',
-            borderRadius: '16px',
+            background: 'var(--brand-deep)',
+            borderRadius: 'var(--radius-lg)',
             padding: '32px',
             color: 'white',
             marginBottom: '48px',
-            textAlign: 'center',
-          }}>
+            }}>
             <div style={{ fontSize: '48px', fontWeight: 700, marginBottom: '8px' }}>30</div>
             <div style={{ fontSize: '18px', opacity: 0.9 }}>Day Satisfaction Guarantee</div>
             <p style={{ marginTop: '16px', opacity: 0.8, fontSize: '14px' }}>
@@ -74,11 +61,11 @@ export default function ReturnsPage() {
 
           {/* Eligible Items */}
           <div style={{ marginBottom: '48px' }}>
-            <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>
+            <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>
               Return Conditions
             </h2>
             <div className="returns-conditions-grid" style={{ display: 'grid', gap: '24px' }}>
-              <div style={{ padding: '24px', border: '2px solid var(--success)', borderRadius: '12px' }}>
+              <div style={{ padding: '24px', border: '1.5px solid var(--success)', borderRadius: 'var(--radius-lg)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '16px' }}>
                   <CheckCircle style={{ width: '20px', height: '20px', color: 'var(--success)' }} />
                   <span style={{ fontWeight: 600, color: 'var(--success)' }}>Eligible for Return</span>
@@ -91,7 +78,7 @@ export default function ReturnsPage() {
                   <li>Within 30 days of purchase</li>
                 </ul>
               </div>
-              <div style={{ padding: '24px', border: '2px solid var(--danger)', borderRadius: '12px' }}>
+              <div style={{ padding: '24px', border: '1.5px solid var(--danger)', borderRadius: 'var(--radius-lg)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '16px' }}>
                   <XCircle style={{ width: '20px', height: '20px', color: 'var(--danger)' }} />
                   <span style={{ fontWeight: 600, color: 'var(--danger)' }}>Not Eligible for Return</span>
@@ -109,7 +96,7 @@ export default function ReturnsPage() {
 
           {/* Return Process */}
           <div style={{ marginBottom: '48px' }}>
-            <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>
+            <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>
               Return Process
             </h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
@@ -125,12 +112,12 @@ export default function ReturnsPage() {
                   gap: '16px',
                   padding: '20px',
                   background: 'var(--surface-2)',
-                  borderRadius: '12px',
+                  borderRadius: 'var(--radius-lg)',
                 }}>
                   <div style={{
                     width: '48px',
                     height: '48px',
-                    borderRadius: '50%',
+                    borderRadius: 'var(--radius)',
                     background: 'var(--brand)',
                     color: 'white',
                     display: 'flex',
@@ -152,11 +139,11 @@ export default function ReturnsPage() {
 
           {/* Refund Options */}
           <div style={{ marginBottom: '48px' }}>
-            <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>
+            <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>
               Refund Options
             </h2>
             <div className="returns-refund-grid" style={{ display: 'grid', gap: '16px' }}>
-              <div style={{ padding: '24px', background: 'var(--surface-2)', borderRadius: '12px' }}>
+              <div style={{ padding: '24px', background: 'var(--surface-2)', borderRadius: 'var(--radius-lg)' }}>
                 <div style={{ fontWeight: 600, color: 'var(--ink)', marginBottom: '8px' }}>Refund to Store Credit</div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '14px', color: 'var(--brand)', marginBottom: '8px' }}>
                   <Clock style={{ width: '14px', height: '14px' }} />
@@ -166,7 +153,7 @@ export default function ReturnsPage() {
                   Store credit can be used immediately for your next purchase.
                 </p>
               </div>
-              <div style={{ padding: '24px', background: 'var(--surface-2)', borderRadius: '12px' }}>
+              <div style={{ padding: '24px', background: 'var(--surface-2)', borderRadius: 'var(--radius-lg)' }}>
                 <div style={{ fontWeight: 600, color: 'var(--ink)', marginBottom: '8px' }}>Refund to Original Payment</div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '14px', color: 'var(--brand)', marginBottom: '8px' }}>
                   <Clock style={{ width: '14px', height: '14px' }} />
@@ -182,15 +169,15 @@ export default function ReturnsPage() {
           {/* Exchange */}
           <div style={{
             padding: '24px',
-            background: '#FFF3CD',
-            borderRadius: '12px',
+            background: 'var(--brand-tint)',
+            borderRadius: 'var(--radius-lg)',
             marginBottom: '48px',
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
-              <Package style={{ width: '20px', height: '20px', color: '#856404' }} />
-              <span style={{ fontWeight: 600, color: '#856404' }}>Product Exchange</span>
+              <Package style={{ width: '20px', height: '20px', color: 'var(--ink)' }} />
+              <span style={{ fontWeight: 600, color: 'var(--ink)' }}>Product Exchange</span>
             </div>
-            <p style={{ fontSize: '14px', color: '#856404', margin: 0, lineHeight: 1.6 }}>
+            <p style={{ fontSize: '14px', color: 'var(--ink)', margin: 0, lineHeight: 1.6 }}>
               Want to exchange for a different size or color? Select the &quot;Product Exchange&quot; option when submitting your return request.
               We will ship the replacement product once the original item is received.
             </p>
@@ -200,7 +187,7 @@ export default function ReturnsPage() {
           <div style={{
             padding: '24px',
             background: 'var(--surface-2)',
-            borderRadius: '12px',
+            borderRadius: 'var(--radius-lg)',
             textAlign: 'center',
           }}>
             <p style={{ color: 'var(--ink-muted)', marginBottom: '12px' }}>

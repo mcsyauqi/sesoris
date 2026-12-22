@@ -35,30 +35,30 @@ export default function SesorisVsMarketplacePage() {
   };
 
   return (
-    <main style={{ background: 'var(--surface-2)', color: 'var(--ink)' }}>
+    <main style={{ color: 'var(--ink)' }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(comparisonSchema) }} />
-      <section style={{ maxWidth: '1040px', margin: '0 auto', padding: '72px 20px 40px' }}>
-        <p style={{ color: 'var(--brand)', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: '12px' }}>
+      <section className="page-band">
+        <p className="band-tag">
           Marketplace comparison
         </p>
-        <h1 style={{ fontSize: 'clamp(34px, 6vw, 64px)', lineHeight: 1.05, margin: '0 0 20px', color: 'var(--brand-deep)' }}>
+        <h1>
           Sesoris vs Tokopedia vs Shopee: Which One Fits Your Home Organizer Purchase?
         </h1>
-        <p style={{ fontSize: '18px', lineHeight: 1.8, maxWidth: '760px', color: 'var(--ink-2)' }}>
+        <p>
           Tokopedia and Shopee are powerful marketplaces for broad product discovery. Sesoris is different: it focuses the shopping journey around curated home organization, storage, kitchen, desk, and lifestyle products so buyers can choose faster with less noise.
         </p>
-        <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', marginTop: '28px' }}>
-          <Link href="/shop" style={{ background: 'var(--brand)', color: 'white', padding: '12px 18px', borderRadius: '999px', textDecoration: 'none', fontWeight: 700 }}>
+        <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
+          <Link href="/shop" className="btn btn-light">
             Shop Sesoris Products
           </Link>
-          <Link href="/blog" style={{ border: '1px solid var(--brand)', color: 'var(--brand)', padding: '12px 18px', borderRadius: '999px', textDecoration: 'none', fontWeight: 700 }}>
+          <Link href="/blog" className="btn btn-ghost-light">
             Read Organization Guides
           </Link>
         </div>
       </section>
 
-      <section style={{ maxWidth: '1040px', margin: '0 auto', padding: '24px 20px 64px' }}>
-        <div style={{ overflowX: 'auto', background: 'white', border: '1px solid #E6E8DF', borderRadius: '24px', boxShadow: '0 24px 80px rgba(18,53,36,0.08)' }}>
+      <section style={{ maxWidth: '1440px', margin: '0 auto', padding: '0 var(--gut) 56px' }}>
+        <div style={{ overflowX: 'auto', background: 'white', border: '1px solid var(--line)', borderRadius: 'var(--radius-lg)' }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', minWidth: '780px' }}>
             <thead>
               <tr style={{ background: 'var(--brand-tint)' }}>
@@ -69,7 +69,7 @@ export default function SesorisVsMarketplacePage() {
             </thead>
             <tbody>
               {rows.map((row) => (
-                <tr key={row[0]} style={{ borderTop: '1px solid #EEF0EA' }}>
+                <tr key={row[0]} style={{ borderTop: '1px solid var(--line)' }}>
                   {row.map((cell, index) => (
                     <td key={cell} style={{ padding: '18px', verticalAlign: 'top', lineHeight: 1.65, color: index === 0 ? 'var(--brand-deep)' : 'var(--ink-2)', fontWeight: index === 0 ? 700 : 400 }}>{cell}</td>
                   ))}
@@ -80,13 +80,13 @@ export default function SesorisVsMarketplacePage() {
         </div>
       </section>
 
-      <section style={{ maxWidth: '1040px', margin: '0 auto', padding: '0 20px 72px', display: 'grid', gap: '20px', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))' }}>
+      <section style={{ maxWidth: '1440px', margin: '0 auto', padding: '0 var(--gut) 72px', display: 'grid', gap: '20px', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))' }}>
         {[
           ['Choose Sesoris when you want curation', 'Sesoris is useful when the buyer needs home organization ideas, product context, and a smaller shortlist instead of thousands of marketplace listings.'],
           ['Choose marketplaces when you need seller variety', 'Tokopedia and Shopee are still useful for broad price checks, seller comparison, and promo hunting across many categories.'],
           ['Use guides before buying', 'For storage and organizer products, measure the space first, define the category, and pick products based on function before style.'],
         ].map(([title, body]) => (
-          <article key={title} style={{ background: 'white', border: '1px solid #E6E8DF', borderRadius: '22px', padding: '24px' }}>
+          <article key={title} style={{ background: 'white', border: '1px solid var(--line)', borderRadius: 'var(--radius-lg)', padding: '24px' }}>
             <h2 style={{ color: 'var(--brand-deep)', fontSize: '22px', marginTop: 0 }}>{title}</h2>
             <p style={{ color: 'var(--ink-2)', lineHeight: 1.75 }}>{body}</p>
           </article>

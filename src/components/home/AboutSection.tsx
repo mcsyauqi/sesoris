@@ -7,7 +7,7 @@ export function AboutSection() {
     <section className="section-padding" style={{ background: 'var(--surface-2)' }}>
       <div className="container about-news">
         <div className="about-copy">
-          <h2 className="section-title" style={{ marginBottom: 20 }}>A small store with a narrow focus</h2>
+          <h2 className="section-title">A small store with a narrow focus</h2>
           <p>
             Sesoris is an independent home organization store founded in Yogyakarta, Indonesia. We keep
             the catalog small on purpose: organizers we can describe precisely,
@@ -22,7 +22,7 @@ export function AboutSection() {
             <li><RotateCcw aria-hidden /> 30-day returns</li>
             <li><MapPin aria-hidden /> Ships from the US</li>
           </ul>
-          <Link href="/about" className="btn btn-outline">
+          <Link href="/about" className="text-link">
             About Sesoris <ArrowRight aria-hidden />
           </Link>
         </div>

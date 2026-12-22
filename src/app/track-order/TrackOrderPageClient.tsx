@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { Home, ChevronRight, Search, Package, SearchX } from 'lucide-react';
+import { Home, ChevronRight, Search, SearchX } from 'lucide-react';
 
 export default function TrackOrderPageClient() {
   const [orderNumber, setOrderNumber] = useState('');
@@ -17,9 +17,9 @@ export default function TrackOrderPageClient() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -29,25 +29,13 @@ export default function TrackOrderPageClient() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '48px 16px 80px' }}>
-        <div style={{ maxWidth: '600px', margin: '0 auto' }}>
-          <div style={{ textAlign: 'center', marginBottom: '40px' }}>
-            <div style={{
-              width: '64px',
-              height: '64px',
-              borderRadius: '50%',
-              background: 'var(--brand-tint)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              margin: '0 auto 20px',
-            }}>
-              <Package style={{ width: '32px', height: '32px', color: 'var(--brand)' }} />
-            </div>
-            <h1 style={{ fontSize: '32px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
+      <div className="container" style={{ paddingBlock: '0 80px' }}>
+        <div style={{ maxWidth: '640px', margin: '0 auto' }}>
+          <div className="page-band">
+            <h1>
               Track Your Order
             </h1>
-            <p style={{ color: 'var(--ink-muted)' }}>
+            <p>
               Enter your order details to see the current status of your shipment.
             </p>
           </div>
@@ -66,7 +54,7 @@ export default function TrackOrderPageClient() {
                 style={{
                   width: '100%',
                   padding: '14px 16px',
-                  borderRadius: '10px',
+                  borderRadius: 'var(--radius)',
                   border: '1px solid var(--line)',
                   fontSize: '15px',
                 }}
@@ -85,7 +73,7 @@ export default function TrackOrderPageClient() {
                 style={{
                   width: '100%',
                   padding: '14px 16px',
-                  borderRadius: '10px',
+                  borderRadius: 'var(--radius)',
                   border: '1px solid var(--line)',
                   fontSize: '15px',
                 }}
@@ -104,7 +92,7 @@ export default function TrackOrderPageClient() {
           {showResult && (
             <div style={{
               background: 'white',
-              borderRadius: '16px',
+              borderRadius: 'var(--radius-lg)',
               border: '1px solid var(--line)',
               padding: '32px 24px',
               textAlign: 'center',
@@ -127,7 +115,7 @@ export default function TrackOrderPageClient() {
             marginTop: '40px',
             padding: '24px',
             background: 'var(--surface-2)',
-            borderRadius: '12px',
+            borderRadius: 'var(--radius-lg)',
             textAlign: 'center',
           }}>
             <p style={{ fontSize: '14px', color: 'var(--ink-muted)', marginBottom: '12px' }}>
@@ -140,7 +128,7 @@ export default function TrackOrderPageClient() {
 
           {/* SEO Content */}
           <div style={{ marginTop: '48px', paddingTop: '32px', borderTop: '1px solid var(--line)' }}>
-            <h2 style={{ fontSize: '20px', fontWeight: 600, color: 'var(--ink)', marginBottom: '12px' }}>
+            <h2 style={{ fontSize: '20px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
               How Order Tracking Works at Sesoris
             </h2>
             <p style={{ color: 'var(--ink-muted)', lineHeight: '1.7', marginBottom: '12px', fontSize: '14px' }}>

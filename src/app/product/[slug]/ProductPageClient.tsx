@@ -64,9 +64,9 @@ export default function ProductPageClient({ product, demo }: { product: Product;
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -167,8 +167,8 @@ export default function ProductPageClient({ product, demo }: { product: Product;
                       style={{
                         width: '18px',
                         height: '18px',
-                        fill: i < Math.floor(reviewRating) ? '#FFC107' : 'var(--line)',
-                        color: i < Math.floor(reviewRating) ? '#FFC107' : 'var(--line)'
+                        fill: i < Math.floor(reviewRating) ? 'var(--star)' : 'var(--line)',
+                        color: i < Math.floor(reviewRating) ? 'var(--star)' : 'var(--line)'
                       }}
                     />
                   ))}
@@ -361,29 +361,11 @@ export default function ProductPageClient({ product, demo }: { product: Product;
 
         {/* Product Details Tabs */}
         <div style={{ marginTop: '64px' }}>
-          <div role="tablist" aria-label="Product details" style={{
-            display: 'flex',
-            gap: '28px',
-            borderBottom: '2px solid var(--line)',
-            marginBottom: '32px',
-            overflowX: 'auto'
-          }}>
+          <div role="tablist" aria-label="Product details" className="folder-tabs">
             <button
               role="tab"
               aria-selected={activeTab === 'description'}
               onClick={() => setActiveTab('description')}
-              style={{
-                padding: '14px 2px',
-                background: 'transparent',
-                border: 'none',
-                borderBottom: activeTab === 'description' ? '2px solid var(--brand)' : '2px solid transparent',
-                marginBottom: '-2px',
-                fontSize: '15px',
-                fontWeight: 600,
-                color: activeTab === 'description' ? 'var(--ink)' : 'var(--ink-muted)',
-                cursor: 'pointer',
-                transition: 'all 0.2s'
-              }}
             >
               Description
             </button>
@@ -391,18 +373,6 @@ export default function ProductPageClient({ product, demo }: { product: Product;
               role="tab"
               aria-selected={activeTab === 'specs'}
               onClick={() => setActiveTab('specs')}
-              style={{
-                padding: '14px 2px',
-                background: 'transparent',
-                border: 'none',
-                borderBottom: activeTab === 'specs' ? '2px solid var(--brand)' : '2px solid transparent',
-                marginBottom: '-2px',
-                fontSize: '15px',
-                fontWeight: 600,
-                color: activeTab === 'specs' ? 'var(--ink)' : 'var(--ink-muted)',
-                cursor: 'pointer',
-                transition: 'all 0.2s'
-              }}
             >
               Specifications
             </button>
@@ -410,21 +380,6 @@ export default function ProductPageClient({ product, demo }: { product: Product;
               role="tab"
               aria-selected={activeTab === 'reviews'}
               onClick={() => setActiveTab('reviews')}
-              style={{
-                padding: '14px 2px',
-                background: 'transparent',
-                border: 'none',
-                borderBottom: activeTab === 'reviews' ? '2px solid var(--brand)' : '2px solid transparent',
-                marginBottom: '-2px',
-                fontSize: '15px',
-                fontWeight: 600,
-                color: activeTab === 'reviews' ? 'var(--ink)' : 'var(--ink-muted)',
-                cursor: 'pointer',
-                transition: 'all 0.2s',
-                display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
-              }}
             >
               Reviews
               {productReviews.length > 0 && (
@@ -434,7 +389,7 @@ export default function ProductPageClient({ product, demo }: { product: Product;
                   fontSize: '11px',
                   fontWeight: 700,
                   padding: '2px 7px',
-                  borderRadius: '10px',
+                  borderRadius: 'var(--radius)',
                 }}>
                   {productReviews.length}
                 </span>
@@ -462,7 +417,7 @@ export default function ProductPageClient({ product, demo }: { product: Product;
                         padding: '10px 20px',
                         background: 'var(--surface-2)',
                         border: '1px solid var(--line)',
-                        borderRadius: '8px',
+                        borderRadius: 'var(--radius)',
                         fontSize: '14px',
                         fontWeight: 500,
                         color: 'var(--brand)',
@@ -486,7 +441,7 @@ export default function ProductPageClient({ product, demo }: { product: Product;
 
               {product.features && product.features.length > 0 && (
                 <div style={{ marginTop: '32px' }}>
-                  <h2 style={{ fontSize: '18px', fontWeight: 600, color: 'var(--ink)', marginBottom: '16px' }}>
+                  <h2 style={{ fontSize: '18px', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>
                     Key Features
                   </h2>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
@@ -495,7 +450,7 @@ export default function ProductPageClient({ product, demo }: { product: Product;
                         <div style={{
                           width: '24px',
                           height: '24px',
-                          borderRadius: '50%',
+                          borderRadius: 'var(--radius-sm)',
                           background: 'var(--brand-tint)',
                           display: 'flex',
                           alignItems: 'center',
@@ -516,10 +471,9 @@ export default function ProductPageClient({ product, demo }: { product: Product;
           {activeTab === 'specs' && product.specifications && (
             <div style={{ maxWidth: '600px' }}>
               <div style={{
-                background: 'var(--surface-2)',
-                borderRadius: '12px',
+                borderRadius: 'var(--radius)',
                 overflow: 'hidden',
-                border: '1px solid var(--line)'
+                border: '1.5px solid var(--dim-line)'
               }}>
                 {product.specifications.map((spec, index) => (
                   <div
@@ -576,7 +530,7 @@ export default function ProductPageClient({ product, demo }: { product: Product;
           marginTop: '48px',
           padding: '24px',
           background: 'var(--surface-2)',
-          borderRadius: '12px',
+          borderRadius: 'var(--radius-lg)',
           display: 'flex',
           alignItems: 'center',
           gap: '16px'

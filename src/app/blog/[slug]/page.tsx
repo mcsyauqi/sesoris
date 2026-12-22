@@ -119,6 +119,8 @@ function renderInline(text: string, keyPrefix = ''): React.ReactNode[] {
 // Flatten content array: split entries on `\n\n` so each markdown block is processed independently.
 // Fixes generator bug where some entries pack multiple blocks (H2 + paragraphs) into one string,
 // causing renderer to treat them as a single H2 heading or paragraph and surface raw markdown.
+const LIST_ITEM = /^([-•]|\d+\.)\s/;
+
 function flattenContentBlocks(content: string[]): string[] {
   const out: string[] = [];
   for (const entry of content) {
@@ -137,7 +139,13 @@ function flattenContentBlocks(content: string[]): string[] {
   // because the table renderer below consumes consecutive `|...|` entries as rows.
   return out.flatMap((block) => {
     const lines = block.split('\n').map((l) => l.trim());
-    return lines.length > 1 && lines.every((l) => l.startsWith('|') && l.endsWith('|')) ? lines : [block];
+    if (lines.length < 2 || /^(>|:::|#|!\[|\*\*Q\s*:)/.test(block)) return [block];
+    if (lines.every((l) => l.startsWith('|') && l.endsWith('|'))) return lines;
+    // Same for a list packed into one string (optionally after a lead line): one entry per
+    // item, otherwise every item lands in the first bullet with its raw "2." or "-" marker.
+    const first = lines.findIndex((l) => LIST_ITEM.test(l));
+    if (first < 0 || !lines.slice(first).every((l) => LIST_ITEM.test(l))) return [block];
+    return first > 0 ? [lines.slice(0, first).join('\n'), ...lines.slice(first)] : lines;
   });
 }
 
@@ -405,7 +413,7 @@ function renderContentBlocks(rawContent: string[]): React.ReactNode[] {
                 background: 'var(--brand)',
                 width: '24px',
                 height: '24px',
-                borderRadius: '50%',
+                borderRadius: 'var(--radius-sm)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -523,14 +531,8 @@ function renderContentBlocks(rawContent: string[]): React.ReactNode[] {
     // HTML for crawlers and answer engines without needing JavaScript.
     if (line.startsWith('**Answer first:**')) {
       elements.push(
-        <aside key={i} data-answer-first="true" aria-label="Quick answer" style={{
-          background: 'var(--brand-tint)',
-          borderLeft: '4px solid var(--brand)',
-          borderRadius: 'var(--radius-lg)',
-          padding: '18px 22px',
-          margin: '0 0 28px',
-        }}>
-          <p style={{ fontSize: '13px', fontWeight: 700, letterSpacing: '0.04em', textTransform: 'uppercase', color: 'var(--brand)', margin: '0 0 6px' }}>
+        <aside key={i} data-answer-first="true" aria-label="Quick answer" className="tape-box">
+          <p style={{ fontSize: '13px', fontWeight: 700, color: 'var(--accent-ink)', margin: '0 0 6px' }}>
             Quick answer
           </p>
           <p style={{ fontSize: '17px', lineHeight: 1.7, color: 'var(--ink)', margin: 0 }}>
@@ -866,9 +868,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       {itemListLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListLd) }} />}
 
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -882,7 +884,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
       <article>
         {/* Header */}
-        <header className="container article-head">
+        <header className="article-head">
           <div className="article-measure">
             <Link href={`/blog?category=${encodeURIComponent(post.category)}`} className="text-link" style={{ fontSize: '14px' }}>
               {post.category}
@@ -913,7 +915,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </header>
 
         <div className="container">
-          <figure style={{ margin: 0 }}>
+          <figure style={{ margin: '0 auto', maxWidth: '1040px' }}>
             <div className="article-hero">
               <Image src={post.image} alt={post.imageCaption || post.title} fill priority sizes="(max-width: 1100px) 100vw, 1040px" />
             </div>
@@ -932,10 +934,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             {/* Table of Contents follows the answer-first opening. */}
             {toc.length > 3 && (
               <nav aria-label="Table of contents" style={{
-                border: '1px solid var(--line)',
+                background: 'var(--surface-2)',
                 borderRadius: 'var(--radius-lg)',
                 padding: '24px 28px',
-                marginTop: '40px',
+                margin: '40px 0',
               }}>
                 <div style={{ fontWeight: 650, fontSize: '16px', color: 'var(--ink)', marginBottom: '14px', display: 'flex', alignItems: 'center', gap: '8px' }}>
                   <BookOpen style={{ width: '16px', height: '16px' }} />
