@@ -115,7 +115,16 @@ h1, h2, h3, h4 {
   text-wrap: balance;
 }
 
+/* Stand-in with the width of Archivo at 125%, so big headings do not reflow when the font arrives. */
+@font-face {
+  font-family: "Archivo Wide Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arial");
+  font-weight: 100 900;
+  size-adjust: 125.5%;
+}
+
 h1, h2 {
+  font-family: archivo, "Archivo Wide Fallback", var(--font-body), system-ui, sans-serif;
   font-stretch: 125%;
   line-height: 1.1;
 }
