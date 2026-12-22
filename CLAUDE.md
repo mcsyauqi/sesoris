@@ -12,7 +12,7 @@
 
 - Redesign "Fuller Store" went live 2026-12-23. Rules and tokens: `DESIGN.md`, strategy: `PRODUCT.md`.
 - A redesign does not change content: words, headings, URLs, links and schema stay the same unless the task is a content task.
-- Roll back the design: `git revert -m 1 <redesign merge commit>` on the production branch, then push. Last version before it: tag `sebelum-redesign-2026-12-23`.
+- Roll back the design: on the production branch run `git revert -m 1 --no-edit -X theirs b322d0c`, then push. Last version before it: tag `sebelum-redesign-2026-12-23`.
 
 ## Safe release procedure
 
