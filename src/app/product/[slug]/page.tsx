@@ -6,6 +6,7 @@ import { ProductGuideSection } from '@/components/product';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
 import { buildProductSchema } from '@/lib/product-schema';
 import { getProductGuide } from '@/data/productGuides';
+import { getProductDemo } from '@/data/productDemos';
 
 export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
@@ -105,7 +106,7 @@ export default async function ProductPage(
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
       )}
-      <ProductPageClient product={product} />
+      <ProductPageClient key={slug} product={product} demo={getProductDemo(slug)} />
       {/* Rendered on the server, outside the tabbed client view, so the
           long-form content is in the static HTML rather than hidden behind a
           tab and a 600-character truncation. */}

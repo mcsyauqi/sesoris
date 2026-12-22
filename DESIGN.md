@@ -46,6 +46,7 @@ One family: **Archivo** (variable, `wdth` + `wght`) via `next/font`. Headings us
 - Scroll UX: thin reading-progress bar at the top and a back-to-top button (bottom right). The announcement bar (`.announce`) is dismissable.
 - Forms: every input gets a `<label htmlFor>`; inputs are 16px on phones so iOS does not zoom. Status messages use `role="status"`, errors `role="alert"`.
 - Dialogs and drawers (mobile menu, shop filters, newsletter popup): Escape closes, focus moves inside on open and back on close. The newsletter popup never shows on `/cart` or `/checkout`.
+- Product demo tools (2026-12-22): `DemoPlayer` (problem, real photos in use, result; plays in view, stops at the end, no autoplay under reduced motion), `CompareSlider` (two real photos, native range input) and `FitChecker` (shopper's space vs product size, logic in `src/lib/fit.ts`). Content lives in `src/data/product-demos.json`; every new in-stock product needs an entry. Run `npx tsx scripts/check-product-demos.ts` after editing: it rejects numbers that are not in the product's own data. Real product photos only, never AI images.
 - Legacy pages not yet on the system: cart, checkout, product tabs, account forms still use inline styles (8px radii, hex error colors `#F8D7DA`/`#842029`, an ink-filled Apply button in the cart). Move them to `.btn` / `.field` / tokens when touched.
 - Header: server wrapper `Header.tsx` passes category data to `HeaderClient.tsx` (keeps the catalog out of the sitewide bundle). Dropdown opens on hover and keyboard focus.
 

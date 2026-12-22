@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Home, ChevronRight, Star, Heart, Minus, Plus, ShoppingBag, Truck, RotateCcw, Warehouse, Check, Package, ChevronDown, ChevronUp, Ruler } from 'lucide-react';
+import { Home, ChevronRight, Star, Heart, Minus, Plus, ShoppingBag, Truck, RotateCcw, Warehouse, Check, Package, ChevronDown, ChevronUp, Ruler, Play, SplitSquareHorizontal } from 'lucide-react';
 import type { Product } from '@/types';
 import { formatPrice } from '@/lib/utils';
 import { useCartStore } from '@/stores/cart-store';
@@ -15,6 +15,10 @@ import { getBundlesForProduct } from '@/data/bundles';
 import { getProductImageAlt } from '@/lib/product-image-alt';
 import { trackViewItem } from '@/lib/analytics';
 import { FREE_SHIPPING_MIN } from '@/lib/shipping';
+import type { ProductDemo } from '@/data/productDemos';
+import { CompareSlider } from '@/components/product/CompareSlider';
+import { DemoPlayer } from '@/components/product/DemoPlayer';
+import { FitChecker } from '@/components/product/FitChecker';
 
 // Specs that answer "will it fit / will it hold", surfaced next to the price.
 const FIT_SPECS = [/^Dimensions\b/, /^Minimum (cabinet )?opening/i, /^Weight capacity/i, /^Full-extension depth/i, /^Maximum pull-out/i];
@@ -24,13 +28,14 @@ const FrequentlyBoughtTogether = dynamic(
   { ssr: false }
 );
 
-export default function ProductPageClient({ product }: { product: Product }) {
+export default function ProductPageClient({ product, demo }: { product: Product; demo?: ProductDemo }) {
   const [quantity, setQuantity] = useState(1);
   const [activeTab, setActiveTab] = useState<'description' | 'specs' | 'reviews'>('description');
   const productReviews = getReviewsByProductId(product.id);
   const productBundles = getBundlesForProduct(product.id);
   const [showFullDesc, setShowFullDesc] = useState(false);
   const [selectedImage, setSelectedImage] = useState(0);
+  const [comparing, setComparing] = useState(false);
   const [added, setAdded] = useState(false);
   const fitSpecs = FIT_SPECS.map((re) => product.specifications?.find((sp) => re.test(sp.label))).filter((sp) => sp !== undefined);
   const reviewCount = productReviews.length;
@@ -78,14 +83,18 @@ export default function ProductPageClient({ product }: { product: Product }) {
           {/* Image Gallery */}
           <div>
             <div className="pdp-main-img">
-              <Image
-                src={product.images[selectedImage]?.url || product.images[0]?.url || ''}
-                alt={getProductImageAlt(product, selectedImage)}
-                fill
-                priority={selectedImage === 0}
-                sizes="(max-width: 768px) 100vw, 55vw"
-              />
-              {onSale && (
+              {comparing && demo?.compare ? (
+                <CompareSlider product={product} compare={demo.compare} />
+              ) : (
+                <Image
+                  src={product.images[selectedImage]?.url || product.images[0]?.url || ''}
+                  alt={getProductImageAlt(product, selectedImage)}
+                  fill
+                  priority={selectedImage === 0}
+                  sizes="(max-width: 768px) 100vw, 55vw"
+                />
+              )}
+              {onSale && !comparing && (
                 <span style={{
                   position: 'absolute',
                   top: '16px',
@@ -102,16 +111,27 @@ export default function ProductPageClient({ product }: { product: Product }) {
               )}
             </div>
 
+            {demo && (
+              <div className="pdp-tools">
+                <a href="#demo" className="btn btn-outline"><Play aria-hidden /> Watch it work</a>
+                {demo.compare && (
+                  <button type="button" className="btn btn-outline" aria-pressed={comparing} onClick={() => setComparing(!comparing)}>
+                    <SplitSquareHorizontal aria-hidden /> {comparing ? 'Back to photos' : `${demo.compare.a.label} vs ${demo.compare.b.label.toLowerCase()}`}
+                  </button>
+                )}
+              </div>
+            )}
+
             {/* Thumbnail Gallery */}
             {product.images.length > 1 && (
               <div className="pdp-thumbs">
                 {product.images.map((img, idx) => (
                   <button
                     key={idx}
-                    onClick={() => setSelectedImage(idx)}
+                    onClick={() => { setSelectedImage(idx); setComparing(false); }}
                     className="pdp-thumb"
                     aria-label={`Show image ${idx + 1} of ${product.images.length}`}
-                    aria-pressed={selectedImage === idx}
+                    aria-pressed={!comparing && selectedImage === idx}
                   >
                     <Image
                       src={img.url}
@@ -174,7 +194,7 @@ export default function ProductPageClient({ product }: { product: Product }) {
               {product.description}
             </p>
 
-            {fitSpecs.length > 0 && (
+            {(fitSpecs.length > 0 || demo?.fit) && (
               <div className="pdp-fit">
                 <div className="pdp-fit-title"><Ruler aria-hidden /> Size and fit</div>
                 <dl>
@@ -185,6 +205,7 @@ export default function ProductPageClient({ product }: { product: Product }) {
                     </div>
                   ))}
                 </dl>
+                {demo?.fit && <FitChecker slug={product.slug} size={demo.fit} />}
               </div>
             )}
 
@@ -328,6 +349,15 @@ export default function ProductPageClient({ product }: { product: Product }) {
             </div>
           </div>
         </div>
+
+        {demo && (
+          <DemoPlayer
+            product={product}
+            demo={demo}
+            added={added}
+            onAdd={() => { addToCart(product, quantity); setAdded(true); }}
+          />
+        )}
 
         {/* Product Details Tabs */}
         <div style={{ marginTop: '64px' }}>

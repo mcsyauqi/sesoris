@@ -184,6 +184,11 @@ export function trackGenerateLead(formName: 'contact' | 'newsletter', extra: Rec
   gaEvent('generate_lead', { form_name: formName, ...extra });
 }
 
+/** Product page tools (demo player, compare slider, fit checker), so their use can be compared with add_to_cart. */
+export function trackProductTool(tool: 'demo' | 'compare' | 'fit_check', slug: string, result: string): void {
+  gaEvent('product_tool', { tool, product_slug: slug, result });
+}
+
 const WA_LINK = /^(https?:\/\/)?(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\b|^whatsapp:/i;
 
 function linkPlacement(link: Element): string {
