@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { Home, ChevronRight, ChevronDown, Search, HelpCircle } from 'lucide-react';
+import { Home, ChevronRight, ChevronDown, Search } from 'lucide-react';
 import { SHIPPING_TIME_ANSWER, SHIPPING_COUNTRY_ANSWER } from '@/lib/shipping';
 
 const faqs = [
@@ -104,9 +104,9 @@ export default function FAQPageClient() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -116,29 +116,17 @@ export default function FAQPageClient() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '48px 16px 80px' }}>
-        <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-          <div style={{
-            width: '64px',
-            height: '64px',
-            borderRadius: '50%',
-            background: 'var(--brand-tint)',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            margin: '0 auto 20px',
-          }}>
-            <HelpCircle style={{ width: '32px', height: '32px', color: 'var(--brand)' }} />
-          </div>
-          <h1 style={{ fontSize: '36px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
+      <div className="container" style={{ paddingBlock: '0 80px' }}>
+        <div className="page-band">
+          <h1>
             Frequently Asked Questions
           </h1>
-          <p style={{ color: 'var(--ink-muted)', fontSize: '16px', marginBottom: '32px' }}>
+          <p>
             Find answers to common questions about orders, shipping, returns, and more.
           </p>
 
           {/* Search */}
-          <div style={{ maxWidth: '500px', margin: '0 auto', position: 'relative' }}>
+          <div style={{ maxWidth: '500px', marginTop: '24px', position: 'relative' }}>
             <Search style={{
               position: 'absolute',
               left: '16px',
@@ -156,7 +144,7 @@ export default function FAQPageClient() {
               style={{
                 width: '100%',
                 padding: '14px 16px 14px 48px',
-                borderRadius: '12px',
+                borderRadius: 'var(--radius-lg)',
                 border: '1px solid var(--line)',
                 fontSize: '15px',
               }}
@@ -164,13 +152,13 @@ export default function FAQPageClient() {
           </div>
         </div>
 
-        <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+        <div>
           {filteredFaqs.map((category) => (
-            <div key={category.category} style={{ marginBottom: '40px' }}>
-              <h2 style={{ fontSize: '20px', fontWeight: 600, color: 'var(--ink)', marginBottom: '16px' }}>
+            <div key={category.category} className="faq-cat">
+              <h2>
                 {category.category}
               </h2>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 0, borderTop: '1.5px solid var(--line)' }}>
                 {category.questions.map((item, index) => {
                   const key = `${category.category}-${index}`;
                   const isOpen = openItems[key];
@@ -178,17 +166,16 @@ export default function FAQPageClient() {
                     <div
                       key={key}
                       style={{
-                        background: 'white',
-                        borderRadius: '12px',
-                        border: '1px solid var(--line)',
-                        overflow: 'hidden',
+                        borderBottom: '1.5px solid var(--line)',
                       }}
                     >
                       <button
                         onClick={() => toggleItem(key)}
                         style={{
                           width: '100%',
-                          padding: '16px 20px',
+                          padding: '17px 4px 17px 0',
+                          gap: '16px',
+                          fontSize: '17px',
                           display: 'flex',
                           justifyContent: 'space-between',
                           alignItems: 'center',
@@ -198,7 +185,7 @@ export default function FAQPageClient() {
                           textAlign: 'left',
                         }}
                       >
-                        <span style={{ fontWeight: 500, color: 'var(--ink)' }}>{item.q}</span>
+                        <span style={{ fontWeight: 600, color: 'var(--ink)' }}>{item.q}</span>
                         <ChevronDown
                           style={{
                             width: '20px',
@@ -211,7 +198,7 @@ export default function FAQPageClient() {
                       </button>
                       {isOpen && (
                         <div style={{
-                          padding: '0 20px 16px',
+                          padding: '0 40px 20px 0',
                           color: 'var(--ink-muted)',
                           fontSize: '14px',
                           lineHeight: 1.6,
@@ -229,14 +216,13 @@ export default function FAQPageClient() {
 
         {/* Contact CTA */}
         <div style={{
-          maxWidth: '600px',
-          margin: '48px auto 0',
+          marginTop: '24px',
           background: 'var(--surface-2)',
-          borderRadius: '16px',
+          borderRadius: 'var(--radius-lg)',
           padding: '32px',
           textAlign: 'center',
         }}>
-          <h3 style={{ fontSize: '18px', fontWeight: 600, color: 'var(--ink)', marginBottom: '8px' }}>
+          <h3 style={{ fontSize: '18px', fontWeight: 700, color: 'var(--ink)', marginBottom: '8px' }}>
             Still have questions?
           </h3>
           <p style={{ color: 'var(--ink-muted)', marginBottom: '20px' }}>

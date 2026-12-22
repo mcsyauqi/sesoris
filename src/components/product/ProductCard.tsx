@@ -11,6 +11,19 @@ import { useWishlistStore } from '@/stores/wishlist-store';
 import { shortDimensions } from '@/lib/product-dims';
 import type { Product } from '@/types';
 
+/** The listed size in tape-measure cells. Same characters as the plain string, so copy and SEO text do not change. */
+function DimBox({ dims }: { dims: string }) {
+  const plain = /^[\d.]+( × [\d.]+){1,2} in\.$/.test(dims);
+  const cells = plain ? dims.slice(0, -4).split(' × ') : [dims];
+  return (
+    <div className="pcard-dim">
+      {cells.map((value, i) => (
+        <span key={i}>{plain ? `${value} ${i < cells.length - 1 ? '×' : 'in.'}` : value}</span>
+      ))}
+    </div>
+  );
+}
+
 export function ProductCard({ product, priority = false }: { product: Product; priority?: boolean }) {
   const addToCart = useCartStore((s) => s.addItem);
   const { toggleItem, isInWishlist } = useWishlistStore();
@@ -36,7 +49,7 @@ export function ProductCard({ product, priority = false }: { product: Product; p
             alt={getProductImageAlt(product)}
             fill
             priority={priority}
-            sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
+            sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 20vw"
           />
         </Link>
 
@@ -69,7 +82,7 @@ export function ProductCard({ product, priority = false }: { product: Product; p
 
       <div className="pcard-body">
         <Link href={href} className="pcard-name">{product.name}</Link>
-        {dims && <div className="pcard-dim">{dims}</div>}
+        {dims && <DimBox dims={dims} />}
         <div className="pcard-price">
           {formatPrice(product.price)}
           {onSale && <s>{formatPrice(product.compareAtPrice!)}</s>}

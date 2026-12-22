@@ -8,6 +8,12 @@
 - Daily content workflow: `.github/workflows/generate-blog.yml`
 - Daily generator cron: `0 1 * * *` (01:00 UTC, 08:00 WIB nominal)
 
+## Design
+
+- Redesign "Fuller Store" went live 2026-12-23. Rules and tokens: `DESIGN.md`, strategy: `PRODUCT.md`.
+- A redesign does not change content: words, headings, URLs, links and schema stay the same unless the task is a content task.
+- Roll back the design: `git revert -m 1 <redesign merge commit>` on the production branch, then push. Last version before it: tag `sebelum-redesign-2026-12-23`.
+
 ## Safe release procedure
 
 1. Fetch `origin` and fast-forward the production branch. Do not force-push.

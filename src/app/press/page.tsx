@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Home, ChevronRight, Newspaper, Download, Mail } from 'lucide-react';
+import { Home, ChevronRight, Download, Mail } from 'lucide-react';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
 import { products, categories } from '@/data/products';
 import { DOMAIN_REGISTERED, SUPPORT_EMAIL, BRAND_FACTS_CHECKED } from '@/data/brand-facts';
@@ -37,9 +37,9 @@ export default function PressPage() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -49,31 +49,19 @@ export default function PressPage() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '48px 16px 80px', maxWidth: '880px' }}>
-        <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-          <div style={{
-            width: '64px',
-            height: '64px',
-            borderRadius: '50%',
-            background: 'var(--brand-tint)',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            margin: '0 auto 20px',
-          }}>
-            <Newspaper style={{ width: '32px', height: '32px', color: 'var(--brand)' }} />
-          </div>
-          <h1 style={{ fontSize: '36px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
+      <div className="container" style={{ paddingBlock: '0 80px', maxWidth: '880px' }}>
+        <div className="page-band">
+          <h1>
             Sesoris Press &amp; Media
           </h1>
-          <p style={{ color: 'var(--ink-muted)', fontSize: '16px', maxWidth: '600px', margin: '0 auto' }}>
+          <p>
             Brand facts, logo, and media contact for writing about Sesoris.
           </p>
         </div>
 
         {/* Coverage */}
         <section style={{ marginBottom: '48px' }}>
-          <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '12px' }}>
+          <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
             Media coverage
           </h2>
           <p style={{ color: 'var(--ink-2)', lineHeight: 1.7 }}>
@@ -85,7 +73,7 @@ export default function PressPage() {
 
         {/* Brand facts */}
         <section style={{ marginBottom: '48px' }}>
-          <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '12px' }}>
+          <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
             Brand facts
           </h2>
           <dl style={{ borderTop: '1px solid var(--line)', margin: 0 }}>
@@ -104,7 +92,7 @@ export default function PressPage() {
         {/* Press Kit */}
         <section style={{
           background: 'var(--brand-deep)',
-          borderRadius: '16px',
+          borderRadius: 'var(--radius-lg)',
           padding: 'clamp(24px, 4vw, 48px)',
           color: 'white',
           marginBottom: '48px',
@@ -122,8 +110,8 @@ export default function PressPage() {
         </section>
 
         {/* Media Contact */}
-        <section style={{ maxWidth: '600px', margin: '0 auto', textAlign: 'center' }}>
-          <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '16px' }}>
+        <section style={{ maxWidth: '600px' }}>
+          <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>
             Media Contact
           </h2>
           <p style={{ color: 'var(--ink-muted)', marginBottom: '24px', lineHeight: 1.6 }}>
@@ -135,7 +123,7 @@ export default function PressPage() {
             gap: '8px',
             background: 'var(--surface-2)',
             padding: '16px 24px',
-            borderRadius: '10px',
+            borderRadius: 'var(--radius)',
             color: 'var(--ink)',
             fontWeight: 500,
           }}>

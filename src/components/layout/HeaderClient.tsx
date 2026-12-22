@@ -29,13 +29,11 @@ const isShopPath = (p: string) => p === '/shop' || p.startsWith('/category/') ||
 export function HeaderClient({ categories }: { categories: NavCategory[] }) {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
-  const [searchOpen, setSearchOpen] = useState(false);
   const cartCount = useCartStore((s) => s.getItemCount());
   const wishlistCount = useWishlistStore((s) => s.getItemCount());
 
   useEffect(() => {
     setMenuOpen(false);
-    setSearchOpen(false);
   }, [pathname]);
 
   useEffect(() => {
@@ -57,7 +55,7 @@ export function HeaderClient({ categories }: { categories: NavCategory[] }) {
       <header className="site-header">
         <div className="container header-bar">
           <Link href="/" className="header-logo" aria-label="Sesoris home">
-            <Image src="/logo.webp" alt="Sesoris" width={280} height={90} priority />
+            <Image src="/logo.webp" alt="Sesoris" width={400} height={157} priority />
           </Link>
 
           <nav className="header-nav" aria-label="Main">
@@ -92,15 +90,6 @@ export function HeaderClient({ categories }: { categories: NavCategory[] }) {
           </nav>
 
           <div className="header-actions">
-            <button
-              className="icon-btn"
-              aria-label="Search products"
-              aria-expanded={searchOpen}
-              aria-controls="header-search"
-              onClick={() => setSearchOpen((o) => !o)}
-            >
-              {searchOpen ? <X /> : <Search />}
-            </button>
             <Link href="/wishlist" className="icon-btn" aria-label={wishlistCount > 0 ? `Wishlist, ${wishlistCount} items` : 'Wishlist'}>
               <Heart />
               {wishlistCount > 0 && <span className="icon-btn-count is-accent">{wishlistCount}</span>}
@@ -125,23 +114,27 @@ export function HeaderClient({ categories }: { categories: NavCategory[] }) {
         </div>
 
         {/* ponytail: plain GET form to /shop?search=, no client routing needed */}
-        {searchOpen && (
-          <div className="container header-search" id="header-search">
-            <form action="/shop" method="get" role="search" className="search-form">
-              <label htmlFor="header-search-input" className="sr-only">Search products</label>
-              <input id="header-search-input" name="search" type="search" required autoFocus placeholder="Search organizers, racks, bags…" className="field" />
-              <button type="submit" className="btn btn-primary">Search</button>
-            </form>
-          </div>
-        )}
+        <form action="/shop" method="get" role="search" className="header-search" id="header-search">
+          <label htmlFor="header-search-input" className="sr-only">Search products</label>
+          <input id="header-search-input" name="search" type="search" required placeholder="Search organizers, racks, bags…" />
+          <button type="submit">Search</button>
+        </form>
       </header>
+
+      <nav className="cat-row" aria-label="Categories">
+        <div className="container">
+          {categories.map((c) => (
+            <Link key={c.slug} href={`/category/${c.slug}`} aria-current={pathname === `/category/${c.slug}` ? 'page' : undefined}>{c.name}</Link>
+          ))}
+        </div>
+      </nav>
 
       <div className={`mobile-menu-overlay ${menuOpen ? 'active' : ''}`} onClick={() => setMenuOpen(false)} />
 
       <div id="mobile-menu" className={`mobile-menu ${menuOpen ? 'active' : ''}`} role="dialog" aria-modal="true" aria-label="Navigation menu">
         <div className="drawer-head">
           <Link href="/" onClick={() => setMenuOpen(false)} aria-label="Sesoris home">
-            <Image src="/logo.webp" alt="Sesoris" width={280} height={90} style={{ height: '32px', width: 'auto' }} />
+            <Image src="/logo.webp" alt="Sesoris" width={400} height={157} style={{ height: '32px', width: 'auto' }} />
           </Link>
           <button className="icon-btn" onClick={() => setMenuOpen(false)} aria-label="Close navigation menu">
             <X />

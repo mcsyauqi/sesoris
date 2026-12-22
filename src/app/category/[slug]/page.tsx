@@ -84,9 +84,9 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
 
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -100,13 +100,13 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
 
       {/* Header */}
       <section className="cat-hero">
-        <div className="container cat-hero-grid">
+        <div className="cat-hero-grid">
           <div>
-            <h1 className="section-title" style={{ fontSize: 'clamp(2rem, 1.5rem + 2vw, 3.25rem)' }}>{category.name}</h1>
-            <p className="section-lede" style={{ fontSize: '17px', color: 'var(--ink-2)' }}>
+            <h1>{category.name}</h1>
+            <p>
               {seo?.intro?.split('. ')[0].replace(/\.$/, '') ?? category.description}.
             </p>
-            <p style={{ marginTop: '14px', fontSize: '14px', color: 'var(--ink-muted)' }}>
+            <p className="band-note">
               {products.length} {products.length === 1 ? 'product' : 'products'}, shipped from our US warehouse
             </p>
           </div>
@@ -114,12 +114,13 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
             <Image src={category.image} alt="" fill sizes="(max-width: 768px) 40vw, 320px" priority />
           </div>
         </div>
+        <div className="ruler" aria-hidden />
       </section>
 
       {/* Products */}
       <div className="container" style={{ paddingBlock: '48px 72px' }}>
         {products.length > 0 ? (
-          <div className="grid-products">
+          <div className="grid-products is-five">
             {products.map((product, i) => (
               <ProductCard key={product.id} product={product} priority={i < 2} />
             ))}
@@ -167,7 +168,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
                 </h2>
                 {seo.faqs.map((faq, i) => (
                   <div key={i} style={{ marginBottom: '22px', maxWidth: '720px' }}>
-                    <h3 style={{ fontSize: '15px', fontWeight: 600, color: 'var(--ink)', marginBottom: '6px' }}>
+                    <h3 style={{ fontSize: '15px', fontWeight: 700, color: 'var(--ink)', marginBottom: '6px' }}>
                       {faq.question}
                     </h3>
                     <p style={{ fontSize: '15px', color: 'var(--ink-2)', lineHeight: '1.75' }}>

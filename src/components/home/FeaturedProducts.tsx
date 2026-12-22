@@ -31,7 +31,7 @@ export function FeaturedProducts() {
           </Link>
         </div>
 
-        <div className="grid-products">
+        <div className="grid-products is-eight">
           {picks.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}

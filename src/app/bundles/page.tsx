@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Tag, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { bundles } from '@/data/bundles';
 import { products } from '@/data/products';
 import { formatPrice } from '@/lib/utils';
@@ -26,27 +26,14 @@ export default function BundlesPage() {
   return (
     <>
       {/* Hero */}
-      <div style={{ background: 'linear-gradient(135deg, var(--brand) 0%, #2D8659 100%)', padding: '64px 0', textAlign: 'center' }}>
-        <div className="container">
-          <div style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: '8px',
-            background: 'rgba(255,255,255,0.15)',
-            borderRadius: '20px',
-            padding: '6px 16px',
-            marginBottom: '16px',
-          }}>
-            <Tag style={{ width: '14px', height: '14px', color: 'white' }} />
-            <span style={{ color: 'white', fontSize: '13px', fontWeight: 600 }}>Bundle Deals</span>
-          </div>
-          <h1 style={{ fontSize: '40px', fontWeight: 800, color: 'white', marginBottom: '12px' }}>
+      <div className="page-band">
+        <span className="band-tag">Bundle Deals</span>
+        <h1>
             Save More, Buy Together
           </h1>
-          <p style={{ fontSize: '18px', color: 'rgba(255,255,255,0.85)', maxWidth: '500px', margin: '0 auto' }}>
+        <p>
             Curated product sets designed to work perfectly together, at up to 18% off.
           </p>
-        </div>
       </div>
 
       {/* Bundles grid */}
@@ -69,7 +56,7 @@ export default function BundlesPage() {
               >
                 <div style={{
                   border: '1px solid var(--line)',
-                  borderRadius: '20px',
+                  borderRadius: 'var(--radius-lg)',
                   overflow: 'hidden',
                   background: 'white',
                   transition: 'box-shadow 0.2s, transform 0.2s',
@@ -98,7 +85,7 @@ export default function BundlesPage() {
                           fontSize: '11px',
                           fontWeight: 700,
                           padding: '4px 10px',
-                          borderRadius: '20px',
+                          borderRadius: 'var(--radius-sm)',
                           textTransform: 'uppercase',
                           letterSpacing: '0.5px',
                         }}>
@@ -111,7 +98,7 @@ export default function BundlesPage() {
                         fontSize: '12px',
                         fontWeight: 700,
                         padding: '4px 10px',
-                        borderRadius: '20px',
+                        borderRadius: 'var(--radius-sm)',
                       }}>
                         -{bundle.discountPercent}%
                       </span>
@@ -131,7 +118,7 @@ export default function BundlesPage() {
                       {bundleProducts.map((product) => product && (
                         <div
                           key={product.id}
-                          style={{ width: '48px', height: '48px', position: 'relative', borderRadius: '8px', overflow: 'hidden', border: '1px solid var(--line)' }}
+                          style={{ width: '48px', height: '48px', position: 'relative', borderRadius: 'var(--radius)', overflow: 'hidden', border: '1px solid var(--line)' }}
                         >
                           <Image
                             src={product.images[0].url}
@@ -145,7 +132,7 @@ export default function BundlesPage() {
                       <div style={{
                         width: '48px',
                         height: '48px',
-                        borderRadius: '8px',
+                        borderRadius: 'var(--radius)',
                         background: 'var(--surface-2)',
                         border: '1px dashed var(--line-strong)',
                         display: 'flex',

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Home, ChevronRight, Ruler, HelpCircle } from 'lucide-react';
+import { Home, ChevronRight, HelpCircle } from 'lucide-react';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
 export const metadata: Metadata = {
@@ -21,9 +21,9 @@ export default function SizeGuidePage() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -33,32 +33,20 @@ export default function SizeGuidePage() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '48px 16px 80px' }}>
+      <div className="container" style={{ paddingBlock: '0 80px' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto' }}>
-          <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-            <div style={{
-              width: '64px',
-              height: '64px',
-              borderRadius: '50%',
-              background: 'var(--brand-tint)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              margin: '0 auto 20px',
-            }}>
-              <Ruler style={{ width: '32px', height: '32px', color: 'var(--brand)' }} />
-            </div>
-            <h1 style={{ fontSize: '36px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
+          <div className="page-band">
+            <h1>
               Size Guide
             </h1>
-            <p style={{ color: 'var(--ink-muted)', fontSize: '16px' }}>
+            <p>
               Find the right size for your Sesoris products
             </p>
           </div>
 
           {/* Storage Containers */}
           <div style={{ marginBottom: '48px' }}>
-            <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>
+            <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>
               Storage Containers
             </h2>
             <div style={{ overflowX: 'auto' }}>
@@ -93,7 +81,7 @@ export default function SizeGuidePage() {
 
           {/* Kitchen Items */}
           <div style={{ marginBottom: '48px' }}>
-            <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>
+            <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>
               Kitchen Items
             </h2>
             <div style={{ overflowX: 'auto' }}>
@@ -128,7 +116,7 @@ export default function SizeGuidePage() {
 
           {/* Bags */}
           <div style={{ marginBottom: '48px' }}>
-            <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>
+            <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>
               Bags & Organizers
             </h2>
             <div style={{ overflowX: 'auto' }}>
@@ -163,7 +151,7 @@ export default function SizeGuidePage() {
           <div style={{
             padding: '24px',
             background: 'var(--brand-tint)',
-            borderRadius: '12px',
+            borderRadius: 'var(--radius-lg)',
             marginBottom: '48px',
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '16px' }}>
@@ -183,7 +171,7 @@ export default function SizeGuidePage() {
           <div style={{
             padding: '24px',
             background: 'var(--surface-2)',
-            borderRadius: '12px',
+            borderRadius: 'var(--radius-lg)',
             textAlign: 'center',
           }}>
             <p style={{ color: 'var(--ink-muted)', marginBottom: '12px' }}>

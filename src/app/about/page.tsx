@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { WhatsAppLink } from '@/components/common/WhatsAppLink';
 import Image from 'next/image';
-import { Home, ChevronRight, Heart, Globe, Users, Leaf, MapPin } from 'lucide-react';
+import { Home, ChevronRight, Heart, Globe, Users, MapPin } from 'lucide-react';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
 import { products, categories } from '@/data/products';
 import {
@@ -64,9 +64,9 @@ export default function AboutPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutPageSchema) }} />
 
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -77,38 +77,22 @@ export default function AboutPage() {
       </div>
 
       {/* Hero */}
-      <section style={{ padding: '64px 0', textAlign: 'center' }}>
-        <div className="container">
-          <span style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: '6px',
-            padding: '6px 16px',
-            background: 'var(--brand-tint)',
-            color: 'var(--brand)',
-            fontSize: '13px',
-            fontWeight: 600,
-            borderRadius: '50px',
-            marginBottom: '20px'
-          }}>
-            <Leaf style={{ width: '14px', height: '14px' }} />
-            Our Yogyakarta Story
-          </span>
-          <h1 style={{ fontSize: '40px', fontWeight: 700, color: 'var(--ink)', marginBottom: '20px', maxWidth: '640px', margin: '0 auto 20px' }}>
+      <section className="page-band">
+        <span className="band-tag">Our Yogyakarta Story</span>
+        <h1>
             About Sesoris: Practical Home Organization from Yogyakarta
           </h1>
-          <p style={{ color: 'var(--ink-muted)', fontSize: '18px', maxWidth: '600px', margin: '0 auto', lineHeight: 1.7 }}>
+        <p>
             Sesoris is a Yogyakarta-founded home organizer brand helping households choose practical storage, kitchen, desk, and travel products for calmer daily routines.
           </p>
-        </div>
       </section>
 
       {/* Story */}
-      <section style={{ padding: '64px 0' }}>
+      <section style={{ padding: '16px 0 48px' }}>
         <div className="container">
           <div className="about-story-grid" style={{ display: 'grid', gap: '40px', alignItems: 'center' }}>
             <div style={{ position: 'relative' }}>
-              <div style={{ aspectRatio: '4/3', borderRadius: '20px', overflow: 'hidden', position: 'relative', background: 'var(--surface-2)' }}>
+              <div style={{ aspectRatio: '4/3', borderRadius: 'var(--radius-lg)', overflow: 'hidden', position: 'relative', background: 'var(--surface-2)' }}>
                 <Image
                   src="/images/products/pull-out-under-sink-organizer-2-tier-black-1.webp"
                   alt="Sesoris 2-tier pull-out under-sink organizer in black, lower basket slid out and holding cleaning bottles and sponges"
@@ -118,18 +102,7 @@ export default function AboutPage() {
                   style={{ objectFit: 'contain', mixBlendMode: 'multiply', padding: '24px' }}
                 />
               </div>
-              <div style={{
-                position: 'absolute',
-                bottom: '-20px',
-                left: '0px',
-                background: 'white',
-                borderRadius: '12px',
-                padding: '16px 20px',
-                boxShadow: '0 10px 30px rgba(0,0,0,0.1)',
-                display: 'flex',
-                alignItems: 'center',
-                gap: '10px'
-              }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginTop: '14px' }}>
                 <MapPin style={{ width: '28px', height: '28px', color: 'var(--brand)' }} />
                 <div>
                   <div style={{ fontWeight: 700, color: 'var(--ink)' }}>Yogyakarta, Indonesia</div>
@@ -148,7 +121,7 @@ export default function AboutPage() {
               <p style={{ color: 'var(--ink-muted)', lineHeight: 1.8 }}>
                 &ldquo;Do It With Ease&rdquo; is our promise: simple product choices, clear support, and practical storage ideas for people who want their home to feel more organized without making the process complicated.
               </p>
-              <div style={{ marginTop: '24px', padding: '20px', borderRadius: '14px', background: 'var(--brand-tint)', border: '1px solid var(--brand-line)' }}>
+              <div style={{ marginTop: '24px', padding: '20px', borderRadius: 'var(--radius-lg)', background: 'var(--brand-tint)', border: '1px solid var(--brand-line)' }}>
                 <h3 style={{ fontSize: '18px', fontWeight: 700, color: 'var(--brand)', marginBottom: '8px' }}>The Sesoris name</h3>
                 <p style={{ color: 'var(--ink-2)', lineHeight: 1.7 }}>
                   Sesoris at sesoris.com is an independent home organization and storage store founded in Yogyakarta, Indonesia. We are not affiliated with Sessori or with similarly named fashion, jewelry, or media websites. Our official website is always <Link href="/" style={{ color: 'var(--brand)', fontWeight: 700 }}>www.sesoris.com</Link>.
@@ -161,7 +134,7 @@ export default function AboutPage() {
 
       {/* Brand facts: every line is checkable from a public record or the live catalog */}
       <section aria-labelledby="sesoris-facts" style={{ padding: '64px 0' }}>
-        <div className="container" style={{ maxWidth: '880px' }}>
+        <div className="container">
           <h2 id="sesoris-facts" style={{ fontSize: '32px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
             Sesoris facts you can check
           </h2>
@@ -169,7 +142,7 @@ export default function AboutPage() {
             The short version, with sources. For ratings and reputation, see{' '}
             <Link href="/what-is-sesoris" className="text-link">What Is Sesoris?</Link>
           </p>
-          <ul style={{ display: 'grid', gap: '12px', paddingLeft: '20px', listStyle: 'disc', color: 'var(--ink-2)', lineHeight: 1.7, fontSize: '16px' }}>
+          <ul style={{ display: 'grid', gap: '12px', maxWidth: '860px', paddingLeft: '20px', listStyle: 'disc', color: 'var(--ink-2)', lineHeight: 1.7, fontSize: '16px' }}>
             <li>
               <strong>Founded in:</strong> Yogyakarta, Indonesia. The team still works from there.
             </li>
@@ -218,7 +191,7 @@ export default function AboutPage() {
       {/* Values */}
       <section style={{ padding: '64px 0', background: 'var(--surface-2)' }}>
         <div className="container">
-          <div style={{ textAlign: 'center', marginBottom: '48px' }}>
+          <div style={{ marginBottom: '32px' }}>
             <p style={{ color: 'var(--ink-muted)', marginBottom: '8px' }}>The principles that guide everything we do</p>
             <h2 style={{ fontSize: '32px', fontWeight: 700, color: 'var(--ink)' }}>Our Values</h2>
           </div>
@@ -226,23 +199,11 @@ export default function AboutPage() {
             {values.map((value) => (
               <div key={value.title} style={{
                 background: 'white',
-                borderRadius: '16px',
-                padding: '32px',
-                textAlign: 'center'
+                borderRadius: 'var(--radius-lg)',
+                padding: '28px'
               }}>
-                <div style={{
-                  width: '56px',
-                  height: '56px',
-                  borderRadius: '50%',
-                  background: 'var(--brand-tint)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  margin: '0 auto 20px'
-                }}>
-                  <value.icon style={{ width: '24px', height: '24px', color: 'var(--brand)' }} />
-                </div>
-                <h3 style={{ fontSize: '18px', fontWeight: 600, color: 'var(--ink)', marginBottom: '12px' }}>{value.title}</h3>
+                <value.icon aria-hidden style={{ width: '26px', height: '26px', color: 'var(--brand)', marginBottom: '14px' }} />
+                <h3 style={{ fontSize: '18px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>{value.title}</h3>
                 <p style={{ color: 'var(--ink-muted)', fontSize: '14px', lineHeight: 1.6 }}>{value.desc}</p>
               </div>
             ))}
@@ -251,9 +212,9 @@ export default function AboutPage() {
       </section>
 
       {/* Stats */}
-      <section style={{ padding: '48px 0', background: 'var(--brand)' }}>
+      <section className="tape-foot" style={{ padding: '56px 0 72px', background: 'var(--brand-deep)' }}>
         <div className="container">
-          <div className="about-stats-grid" style={{ display: 'grid', gap: '24px', textAlign: 'center' }}>
+          <div className="about-stats-grid" style={{ display: 'grid', gap: '24px' }}>
             {stats.map((stat) => (
               <div key={stat.label}>
                 <div style={{ fontSize: '40px', fontWeight: 700, color: 'white', marginBottom: '8px' }}>{stat.value}</div>
@@ -269,19 +230,9 @@ export default function AboutPage() {
         <div className="container">
           <div style={{
             background: 'var(--surface-2)',
-            borderRadius: '24px',
+            borderRadius: 'var(--radius-lg)',
             padding: 'clamp(24px, 5vw, 64px)',
-            textAlign: 'center',
-            position: 'relative'
           }}>
-            <Leaf style={{
-              position: 'absolute',
-              top: '32px',
-              left: '32px',
-              width: '48px',
-              height: '48px',
-              color: 'var(--brand-tint)'
-            }} />
             <h2 style={{ fontSize: '32px', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>
               Ready to Discover Amazing Products?
             </h2>

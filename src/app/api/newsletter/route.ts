@@ -6,14 +6,20 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const RESEND_AFTER_MS = 15 * 60_000; // repeat sign-ups inside this window show the code again but send no new email
 const SITE = 'https://www.sesoris.com';
 
+/** Tape-measure ticks from plain table cells, so every mail client draws them. */
+const TAPE = `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#073421;border-collapse:collapse"><tr>${Array.from(
+  { length: 32 },
+  (_, i) => `<td valign="bottom" style="padding:0;height:18px;line-height:0;font-size:0"><div style="border-left:1px solid #DD7827;height:${i % 8 === 0 ? 18 : i % 2 === 0 ? 10 : 6}px"></div></td>`,
+).join('')}</tr></table>`;
+
 function welcomeEmail(code: string): string {
   return `<div style="font-family:Arial,Helvetica,sans-serif;max-width:520px;margin:0 auto;color:#16241c">
-<div style="background:#1B5E3B;color:#ffffff;padding:28px 28px 22px;border-radius:12px 12px 0 0">
-<p style="margin:0 0 6px;font-size:14px;opacity:.85">Sesoris</p>
-<h1 style="margin:0;font-size:26px;line-height:1.2">Here is your 10% off code</h1></div>
-<div style="border:1px solid #d9e2dc;border-top:0;padding:28px;border-radius:0 0 12px 12px">
+<div style="background:#073421;color:#ffffff;padding:28px 28px 24px">
+<p style="margin:0 0 6px;font-size:14px;color:#A7E1BA">Sesoris</p>
+<h1 style="margin:0;font-size:26px;line-height:1.2">Here is your 10% off code</h1></div>${TAPE}
+<div style="border:1px solid #d9e2dc;border-top:0;padding:28px">
 <p style="margin:0 0 16px;font-size:16px;line-height:1.6">Thanks for joining the Sesoris newsletter. Use this code at checkout to take 10% off your first order:</p>
-<p style="margin:0 0 18px;text-align:center"><span style="display:inline-block;padding:14px 22px;border:2px dashed #1B5E3B;border-radius:8px;font-size:22px;font-weight:bold;letter-spacing:1px;color:#1B5E3B">${escapeHtml(code)}</span></p>
+<p style="margin:0 0 18px;text-align:center"><span style="display:inline-block;padding:16px 24px;background:#E3F5EB;border-top:3px solid #DD7827;border-radius:8px;font-size:22px;font-weight:bold;letter-spacing:1px;color:#073421">${escapeHtml(code)}</span></p>
 <p style="margin:0 0 20px;font-size:14px;line-height:1.6;color:#4a5a50">Enter it in the coupon box on the cart or checkout page. The code works once, on an order shipped to a US address.</p>
 <p style="margin:0 0 24px;text-align:center"><a href="${SITE}/shop" style="display:inline-block;background:#1B5E3B;color:#ffffff;text-decoration:none;font-weight:bold;padding:12px 26px;border-radius:8px">Shop Sesoris</a></p>
 <p style="margin:0;font-size:12px;line-height:1.6;color:#6b7a70">You received this email because this address was entered in the sign-up form at sesoris.com. Not you? Just ignore this email, or reply and we will remove you.</p>

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Home, ChevronRight, Shield, Lock, Eye, Database, UserCheck, Mail } from 'lucide-react';
+import { Home, ChevronRight, Lock, Eye, Database, UserCheck, Mail } from 'lucide-react';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
 export const metadata: Metadata = {
@@ -21,9 +21,9 @@ export default function PrivacyPage() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -33,30 +33,18 @@ export default function PrivacyPage() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '48px 16px 80px' }}>
+      <div className="container" style={{ paddingBlock: '0 80px' }}>
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-          <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-            <div style={{
-              width: '64px',
-              height: '64px',
-              background: 'var(--brand-tint)',
-              borderRadius: '16px',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              margin: '0 auto 20px'
-            }}>
-              <Shield style={{ width: '32px', height: '32px', color: 'var(--brand)' }} />
-            </div>
-            <h1 style={{ fontSize: '36px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
+          <div className="page-band">
+            <h1>
               Privacy Policy
             </h1>
-            <p style={{ color: 'var(--ink-muted)', fontSize: '16px' }}>
+            <p>
               Last updated: January 1, 2026
             </p>
           </div>
 
-          <div style={{ background: 'var(--surface-2)', padding: '20px 24px', borderRadius: '12px', marginBottom: '32px' }}>
+          <div style={{ background: 'var(--surface-2)', padding: '20px 24px', borderRadius: 'var(--radius-lg)', marginBottom: '32px' }}>
             <p style={{ color: 'var(--ink-2)', lineHeight: 1.7, margin: 0 }}>
               Sesoris is committed to protecting your privacy. This Privacy Policy explains how we collect,
               use, and protect your personal information when you use our services.
@@ -67,7 +55,7 @@ export default function PrivacyPage() {
           <section style={{ marginBottom: '40px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px' }}>
               <Database style={{ width: '24px', height: '24px', color: 'var(--brand)' }} />
-              <h2 style={{ fontSize: '22px', fontWeight: 600, color: 'var(--ink)', margin: 0 }}>
+              <h2 style={{ fontSize: '22px', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>
                 1. Information We Collect
               </h2>
             </div>
@@ -89,7 +77,7 @@ export default function PrivacyPage() {
           <section style={{ marginBottom: '40px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px' }}>
               <Eye style={{ width: '24px', height: '24px', color: 'var(--brand)' }} />
-              <h2 style={{ fontSize: '22px', fontWeight: 600, color: 'var(--ink)', margin: 0 }}>
+              <h2 style={{ fontSize: '22px', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>
                 2. How We Use Your Information
               </h2>
             </div>
@@ -113,7 +101,7 @@ export default function PrivacyPage() {
           <section style={{ marginBottom: '40px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px' }}>
               <Lock style={{ width: '24px', height: '24px', color: 'var(--brand)' }} />
-              <h2 style={{ fontSize: '22px', fontWeight: 600, color: 'var(--ink)', margin: 0 }}>
+              <h2 style={{ fontSize: '22px', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>
                 3. Data Security
               </h2>
             </div>
@@ -138,7 +126,7 @@ export default function PrivacyPage() {
           <section style={{ marginBottom: '40px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px' }}>
               <UserCheck style={{ width: '24px', height: '24px', color: 'var(--brand)' }} />
-              <h2 style={{ fontSize: '22px', fontWeight: 600, color: 'var(--ink)', margin: 0 }}>
+              <h2 style={{ fontSize: '22px', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>
                 4. Your Rights
               </h2>
             </div>
@@ -162,7 +150,7 @@ export default function PrivacyPage() {
 
           {/* Section 5 */}
           <section style={{ marginBottom: '40px' }}>
-            <h2 style={{ fontSize: '22px', fontWeight: 600, color: 'var(--ink)', marginBottom: '16px' }}>
+            <h2 style={{ fontSize: '22px', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>
               5. Cookies and Tracking Technologies
             </h2>
             <p style={{ color: 'var(--ink-2)', lineHeight: 1.7, marginBottom: '16px' }}>
@@ -181,7 +169,7 @@ export default function PrivacyPage() {
 
           {/* Section 6 */}
           <section style={{ marginBottom: '40px' }}>
-            <h2 style={{ fontSize: '22px', fontWeight: 600, color: 'var(--ink)', marginBottom: '16px' }}>
+            <h2 style={{ fontSize: '22px', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>
               6. Sharing Information with Third Parties
             </h2>
             <p style={{ color: 'var(--ink-2)', lineHeight: 1.7, marginBottom: '16px' }}>
@@ -199,7 +187,7 @@ export default function PrivacyPage() {
 
           {/* Section 7 */}
           <section style={{ marginBottom: '40px' }}>
-            <h2 style={{ fontSize: '22px', fontWeight: 600, color: 'var(--ink)', marginBottom: '16px' }}>
+            <h2 style={{ fontSize: '22px', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>
               7. Data Retention
             </h2>
             <p style={{ color: 'var(--ink-2)', lineHeight: 1.7 }}>
@@ -211,7 +199,7 @@ export default function PrivacyPage() {
 
           {/* Section 8 */}
           <section style={{ marginBottom: '40px' }}>
-            <h2 style={{ fontSize: '22px', fontWeight: 600, color: 'var(--ink)', marginBottom: '16px' }}>
+            <h2 style={{ fontSize: '22px', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>
               8. Changes to Privacy Policy
             </h2>
             <p style={{ color: 'var(--ink-2)', lineHeight: 1.7 }}>
@@ -222,14 +210,14 @@ export default function PrivacyPage() {
 
           {/* Contact */}
           <section style={{
-            background: 'linear-gradient(135deg, var(--brand) 0%, var(--brand-strong) 100%)',
+            background: 'var(--brand-deep)',
             padding: '32px',
-            borderRadius: '16px',
+            borderRadius: 'var(--radius-lg)',
             color: 'white'
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px' }}>
               <Mail style={{ width: '24px', height: '24px' }} />
-              <h2 style={{ fontSize: '20px', fontWeight: 600, margin: 0 }}>
+              <h2 style={{ fontSize: '20px', fontWeight: 700, margin: 0 }}>
                 Contact Us
               </h2>
             </div>

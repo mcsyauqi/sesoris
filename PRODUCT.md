@@ -19,6 +19,7 @@ Measured, tidy, quietly satisfying. The feeling of a drawer gliding out on ball-
 ## Anti-references
 
 - Generic 2019 Shopify theme: green-tinted stock-photo hero with a glass stat card, four icon trust badges, pill tabs, a newsletter band with a dotted pattern. This is what the site looked like before the 2026-10 redesign.
+- The 2026-10 version itself (one large mood hero, few products early, hidden search). Replaced on 2026-12-23 by the store front in `DESIGN.md`.
 - Marketplace clutter (Temu, AliExpress): countdown timers, red discount stickers on everything, fake scarcity.
 - Cream-and-serif "editorial home goods" lane (warm paper backgrounds, italic serif headlines, mono labels).
 - Glassmorphism, gradient text, numbered section eyebrows on every section.

@@ -69,9 +69,9 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -81,11 +81,11 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
         </div>
       </div>
 
-      <div className="container" style={{ paddingBlock: '48px 88px' }}>
-        <div className="blog-head">
+      <div className="container" style={{ paddingBlock: '0 88px' }}>
+        <div className="page-band blog-head">
           <div>
-            <h1 className="section-title" style={{ fontSize: 'clamp(2rem, 1.5rem + 2vw, 3.25rem)' }}>The Sesoris Blog</h1>
-            <p className="section-lede" style={{ fontSize: '17px' }}>
+            <h1>The Sesoris Blog</h1>
+            <p>
               Home organization tips, storage inspiration, kitchen guides, and tidy living ideas, with new articles every day.
             </p>
           </div>
@@ -93,7 +93,7 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
             {selectedCategory !== 'All' && <input type="hidden" name="category" value={selectedCategory} />}
             <label htmlFor="blog-search" className="sr-only">Search articles</label>
             <input id="blog-search" type="search" name="q" defaultValue={searchQuery} placeholder="Search tips, storage, kitchen…" className="field" />
-            <button type="submit" className="btn btn-primary" aria-label="Search articles"><Search aria-hidden /></button>
+            <button type="submit" className="btn btn-light" aria-label="Search articles"><Search aria-hidden /></button>
           </form>
         </div>
 

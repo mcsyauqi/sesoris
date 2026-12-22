@@ -75,7 +75,7 @@ export function Footer() {
       <div className="container">
         <div className="footer-top">
           <div className="footer-brand">
-            <Image src="/logo.webp" alt="Sesoris" width={280} height={90} />
+            <Image src="/logo.webp" alt="Sesoris" width={400} height={157} />
             <p>
               Sesoris is an independent home organization store founded in Yogyakarta, Indonesia.
               Orders ship to US addresses from our US warehouse.
@@ -86,25 +86,17 @@ export function Footer() {
             </div>
           </div>
 
-          <div className="footer-cols">
-            <LinkColumn title="Shop" links={footerLinks.shop} />
-            <LinkColumn title="Help" links={footerLinks.help} />
-            <div>
-              <LinkColumn title="Company" links={footerLinks.company} />
-              <div className="footer-contact">
-                <div><Mail aria-hidden /> <a href="mailto:admin@sesoris.com">admin@sesoris.com</a></div>
-                <div><Phone aria-hidden /> <WhatsAppLink intent="I have a question about Sesoris products.">+62 851 3621 2005 (WhatsApp)</WhatsAppLink></div>
-                <div><MapPin aria-hidden /> <span>Yogyakarta, Indonesia</span></div>
-              </div>
+          <LinkColumn title="Shop" links={footerLinks.shop} />
+          <LinkColumn title="Help" links={footerLinks.help} />
+          <div>
+            <LinkColumn title="Company" links={footerLinks.company} />
+            <div className="footer-contact">
+              <div><Mail aria-hidden /> <a href="mailto:admin@sesoris.com">admin@sesoris.com</a></div>
+              <div><Phone aria-hidden /> <WhatsAppLink intent="I have a question about Sesoris products.">+62 851 3621 2005 (WhatsApp)</WhatsAppLink></div>
+              <div><MapPin aria-hidden /> <span>Yogyakarta, Indonesia</span></div>
             </div>
           </div>
-        </div>
-
-        <div className="footer-links-row">
-          <h2>Free tools</h2>
-          <div>
-            {footerLinks.tools.map((l) => <Link key={l.href} href={l.href}>{l.name}</Link>)}
-          </div>
+          <LinkColumn title="Free tools" links={footerLinks.tools} />
         </div>
 
         <div className="footer-links-row">

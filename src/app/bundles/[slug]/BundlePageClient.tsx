@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Home, ChevronRight, ShoppingCart, Check, Tag, Package, Truck, Shield, RefreshCw, Plus } from 'lucide-react';
+import { Home, ChevronRight, ShoppingCart, Check, Package, Truck, Shield, RefreshCw, Plus } from 'lucide-react';
 import type { Bundle, Product } from '@/types';
 import { formatPrice } from '@/lib/utils';
 import { useCartStore } from '@/stores/cart-store';
@@ -37,9 +37,9 @@ export default function BundlePageClient({ bundle, bundleProducts }: BundlePageC
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px', flexWrap: 'wrap' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -64,7 +64,7 @@ export default function BundlePageClient({ bundle, bundleProducts }: BundlePageC
                   fontSize: '11px',
                   fontWeight: 700,
                   padding: '3px 10px',
-                  borderRadius: '20px',
+                  borderRadius: 'var(--radius-sm)',
                   textTransform: 'uppercase',
                   letterSpacing: '0.5px',
                 }}>
@@ -72,12 +72,12 @@ export default function BundlePageClient({ bundle, bundleProducts }: BundlePageC
                 </span>
               )}
               <span style={{
-                background: '#FFF3EE',
+                background: 'var(--brand-tint)',
                 color: 'var(--accent)',
                 fontSize: '12px',
                 fontWeight: 700,
                 padding: '3px 10px',
-                borderRadius: '20px',
+                borderRadius: 'var(--radius-sm)',
               }}>
                 -{bundle.discountPercent}% Bundle Discount
               </span>
@@ -109,7 +109,7 @@ export default function BundlePageClient({ bundle, bundleProducts }: BundlePageC
                       gap: '16px',
                       padding: '16px',
                       border: selectedItems[product.id] ? '2px solid var(--brand)' : '2px solid var(--line)',
-                      borderRadius: '12px',
+                      borderRadius: 'var(--radius-lg)',
                       background: 'white',
                       cursor: 'pointer',
                       transition: 'border-color 0.15s',
@@ -140,7 +140,7 @@ export default function BundlePageClient({ bundle, bundleProducts }: BundlePageC
                         alt={getProductImageAlt(product)}
                         fill
                         sizes="80px"
-                        style={{ objectFit: 'cover', borderRadius: '8px' }}
+                        style={{ objectFit: 'cover', borderRadius: 'var(--radius)' }}
                       />
                     </div>
 
@@ -178,8 +178,8 @@ export default function BundlePageClient({ bundle, bundleProducts }: BundlePageC
             {bundle.highlights && (
               <div style={{
                 background: 'var(--brand-tint)',
-                border: '1px solid #C8E6C9',
-                borderRadius: '12px',
+                border: '1px solid var(--brand-line)',
+                borderRadius: 'var(--radius-lg)',
                 padding: '20px',
               }}>
                 <div style={{ fontWeight: 700, color: 'var(--brand)', marginBottom: '12px', fontSize: '15px' }}>
@@ -201,10 +201,9 @@ export default function BundlePageClient({ bundle, bundleProducts }: BundlePageC
           <div style={{ position: 'sticky', top: '100px' }}>
             <div style={{
               border: '1px solid var(--line)',
-              borderRadius: '16px',
+              borderRadius: 'var(--radius-lg)',
               padding: '24px',
               background: 'white',
-              boxShadow: '0 4px 20px rgba(0,0,0,0.08)',
             }}>
               <div style={{ fontWeight: 700, fontSize: '16px', color: 'var(--ink)', marginBottom: '16px' }}>
                 Order Summary
@@ -244,7 +243,7 @@ export default function BundlePageClient({ bundle, bundleProducts }: BundlePageC
               {allSelected && (
                 <div style={{
                   background: 'var(--brand-tint)',
-                  borderRadius: '8px',
+                  borderRadius: 'var(--radius)',
                   padding: '10px 12px',
                   fontSize: '13px',
                   color: 'var(--brand)',
@@ -268,7 +267,7 @@ export default function BundlePageClient({ bundle, bundleProducts }: BundlePageC
                   background: added ? 'var(--success)' : selectedProducts.length === 0 ? 'var(--ink-faint)' : 'var(--brand)',
                   color: 'white',
                   border: 'none',
-                  borderRadius: '10px',
+                  borderRadius: 'var(--radius)',
                   padding: '14px',
                   fontSize: '15px',
                   fontWeight: 700,
@@ -284,7 +283,7 @@ export default function BundlePageClient({ bundle, bundleProducts }: BundlePageC
               </button>
 
               {/* Trust signals */}
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', marginTop: '16px', paddingTop: '16px', borderTop: '1px solid #F0F0F0' }}>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', marginTop: '16px', paddingTop: '16px', borderTop: '1px solid var(--line)' }}>
                 {[
                   { icon: Truck, text: 'Free shipping over $50' },
                   { icon: Shield, text: '1-year warranty on all items' },

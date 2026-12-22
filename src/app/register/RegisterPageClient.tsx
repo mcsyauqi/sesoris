@@ -24,9 +24,9 @@ export default function RegisterPageClient() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -36,13 +36,13 @@ export default function RegisterPageClient() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '64px 16px 80px' }}>
-        <div style={{ maxWidth: '420px', margin: '0 auto' }}>
-          <div style={{ textAlign: 'center', marginBottom: '32px' }}>
-            <h1 style={{ fontSize: '28px', fontWeight: 700, color: 'var(--ink)', marginBottom: '8px' }}>
+      <div className="container" style={{ paddingBlock: '0 80px' }}>
+        <div style={{ maxWidth: '480px', margin: '0 auto' }}>
+          <div className="page-band">
+            <h1>
               Create Account
             </h1>
-            <p style={{ color: 'var(--ink-muted)' }}>
+            <p>
               Join us and start shopping with ease
             </p>
           </div>
@@ -72,7 +72,7 @@ export default function RegisterPageClient() {
                     style={{
                       width: '100%',
                       padding: '14px 16px 14px 44px',
-                      borderRadius: '10px',
+                      borderRadius: 'var(--radius)',
                       border: '1px solid var(--line)',
                       fontSize: '15px',
                     }}
@@ -92,7 +92,7 @@ export default function RegisterPageClient() {
                   style={{
                     width: '100%',
                     padding: '14px 16px',
-                    borderRadius: '10px',
+                    borderRadius: 'var(--radius)',
                     border: '1px solid var(--line)',
                     fontSize: '15px',
                   }}
@@ -123,7 +123,7 @@ export default function RegisterPageClient() {
                   style={{
                     width: '100%',
                     padding: '14px 16px 14px 44px',
-                    borderRadius: '10px',
+                    borderRadius: 'var(--radius)',
                     border: '1px solid var(--line)',
                     fontSize: '15px',
                   }}
@@ -154,7 +154,7 @@ export default function RegisterPageClient() {
                   style={{
                     width: '100%',
                     padding: '14px 44px 14px 44px',
-                    borderRadius: '10px',
+                    borderRadius: 'var(--radius)',
                     border: '1px solid var(--line)',
                     fontSize: '15px',
                   }}
@@ -212,7 +212,7 @@ export default function RegisterPageClient() {
             </button>
 
             {notice && (
-              <p role="status" style={{ marginBottom: '20px', padding: '12px 16px', borderRadius: '8px', background: 'var(--brand-tint)', color: 'var(--brand-ink)', fontSize: '14px', lineHeight: 1.5 }}>
+              <p role="status" style={{ marginBottom: '20px', padding: '12px 16px', borderRadius: 'var(--radius)', background: 'var(--brand-tint)', color: 'var(--brand-ink)', fontSize: '14px', lineHeight: 1.5 }}>
                 Customer accounts aren&apos;t open yet, so nothing was saved. You don&apos;t need one to order:{' '}
                 checkout is guest checkout with PayPal or card. <Link href="/shop" style={{ color: 'var(--brand)', fontWeight: 600 }}>Continue shopping</Link>
               </p>
@@ -244,7 +244,7 @@ export default function RegisterPageClient() {
                 style={{
                   padding: '12px',
                   border: '1px solid var(--line)',
-                  borderRadius: '10px',
+                  borderRadius: 'var(--radius)',
                   background: 'white',
                   cursor: 'pointer',
                   fontSize: '14px',
@@ -263,7 +263,7 @@ export default function RegisterPageClient() {
                 style={{
                   padding: '12px',
                   border: '1px solid var(--line)',
-                  borderRadius: '10px',
+                  borderRadius: 'var(--radius)',
                   background: 'white',
                   cursor: 'pointer',
                   fontSize: '14px',

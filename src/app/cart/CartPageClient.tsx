@@ -5,7 +5,7 @@ import { WELCOME_CODE_KEY } from '@/components/layout/NewsletterPopup';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Home, ChevronRight, Minus, Plus, Trash2, ShoppingBag, ArrowRight, Tag } from 'lucide-react';
+import { Home, ChevronRight, Minus, Plus, Trash2, ArrowRight, Tag } from 'lucide-react';
 import { useCartStore } from '@/stores/cart-store';
 import { formatPrice } from '@/lib/utils';
 import { bundles } from '@/data/bundles';
@@ -56,9 +56,9 @@ export default function CartPageClient() {
     return (
       <>
         {/* Breadcrumb */}
-        <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+        <div className="crumb">
           <div className="container">
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+            <div className="crumb-list">
               <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
                 <Home style={{ width: '14px', height: '14px' }} />
               </Link>
@@ -68,26 +68,14 @@ export default function CartPageClient() {
           </div>
         </div>
 
-        <div className="container" style={{ padding: '80px 16px', textAlign: 'center' }}>
-          <div style={{
-            width: '80px',
-            height: '80px',
-            borderRadius: '50%',
-            background: 'var(--surface-2)',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            margin: '0 auto 24px',
-          }}>
-            <ShoppingBag style={{ width: '32px', height: '32px', color: 'var(--ink-muted)' }} />
-          </div>
-          <h1 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '12px' }}>
+        <div className="page-band is-tall">
+          <h1>
             Your cart is empty
           </h1>
-          <p style={{ color: 'var(--ink-muted)', marginBottom: '24px' }}>
+          <p>
             You have not added any products yet.
           </p>
-          <Link href="/shop" className="btn btn-primary">
+          <Link href="/shop" className="btn btn-light">
             Start Shopping
           </Link>
         </div>
@@ -98,9 +86,9 @@ export default function CartPageClient() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -110,10 +98,10 @@ export default function CartPageClient() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '48px 16px 80px' }}>
-        <h1 style={{ fontSize: '32px', fontWeight: 700, color: 'var(--ink)', marginBottom: '32px' }}>
+      <div className="container" style={{ paddingBlock: '0 80px' }}>
+        <div className="page-band"><h1>
           Shopping Cart
-        </h1>
+        </h1></div>
 
         <div className="cart-layout">
           {/* Cart Items */}
@@ -127,8 +115,8 @@ export default function CartPageClient() {
                   borderBottom: '1px solid var(--line)',
                 }}
               >
-                <div className="cart-item-media" style={{ borderRadius: '12px', overflow: 'hidden', position: 'relative', background: 'var(--surface-2)' }}>
-                  <Image src={item.product.images[0]?.url || '/placeholder.jpg'} alt={getProductImageAlt(item.product)} fill style={{ objectFit: 'cover' }} />
+                <div className="cart-item-media" style={{ borderRadius: 'var(--radius-lg)', overflow: 'hidden', position: 'relative', background: 'var(--surface-2)' }}>
+                  <Image src={item.product.images[0]?.url || '/placeholder.jpg'} alt={getProductImageAlt(item.product)} fill style={{ objectFit: 'contain', mixBlendMode: 'multiply', padding: '6%' }} />
                 </div>
 
                 <div>
@@ -143,7 +131,7 @@ export default function CartPageClient() {
                   </div>
 
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px 16px', flexWrap: 'wrap' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', border: '1px solid var(--line)', borderRadius: '8px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', border: '1px solid var(--line)', borderRadius: 'var(--radius)' }}>
                       <button
                         onClick={() => updateQuantity(item.product.id, Math.max(1, item.quantity - 1))}
                         aria-label={`Decrease quantity of ${item.product.name}`}
@@ -220,10 +208,10 @@ export default function CartPageClient() {
           <div>
             <div style={{
               background: 'var(--surface-2)',
-              borderRadius: '16px',
+              borderRadius: 'var(--radius-lg)',
               padding: '24px',
             }}>
-              <h2 style={{ fontSize: '18px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>
+              <h2 style={{ fontSize: '18px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>
                 Order Summary
               </h2>
 
@@ -241,7 +229,7 @@ export default function CartPageClient() {
                     style={{
                       flex: 1,
                       padding: '10px 14px',
-                      borderRadius: '8px',
+                      borderRadius: 'var(--radius)',
                       border: '1px solid var(--line)',
                       fontSize: '14px',
                     }}
@@ -250,21 +238,12 @@ export default function CartPageClient() {
                     type="button"
                     onClick={onApply}
                     disabled={applying || !promoCode.trim()}
-                    style={{
-                      padding: '10px 16px',
-                      background: 'var(--ink)',
-                      color: 'white',
-                      border: 'none',
-                      borderRadius: '8px',
-                      cursor: 'pointer',
-                      fontSize: '14px',
-                      fontWeight: 500,
-                    }}
+                    className="btn btn-primary"
                   >
                     {applying ? 'Checking...' : 'Apply'}
                   </button>
                 </div>
-                {promoError && <p role="alert" style={{ color: '#842029', fontSize: '13px', marginTop: '8px' }}>{promoError}</p>}
+                {promoError && <p role="alert" style={{ color: 'var(--danger)', fontSize: '13px', marginTop: '8px' }}>{promoError}</p>}
                 {coupon && <p style={{ color: 'var(--success)', fontSize: '13px', marginTop: '8px' }}>Code {coupon.code} applied.</p>}
               </div>
 
@@ -291,7 +270,7 @@ export default function CartPageClient() {
                     color: 'var(--brand)',
                     background: 'var(--brand-tint)',
                     padding: '10px 12px',
-                    borderRadius: '8px',
+                    borderRadius: 'var(--radius)',
                     marginBottom: '12px',
                   }}>
                     Add {formatPrice(50 - subtotal)} more for free shipping!

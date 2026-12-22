@@ -8,32 +8,20 @@ export default function Image() {
   return new ImageResponse(
     (
       <div
-        style={{
-          background: 'linear-gradient(135deg, #1B5E3B 0%, #2E7D4A 60%, #4CAF50 100%)',
-          width: '100%',
-          height: '100%',
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          justifyContent: 'center',
-          fontFamily: 'system-ui, sans-serif',
-          position: 'relative',
-        }}
+        style={{ background: '#073421', width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'center', paddingLeft: '90px', fontFamily: 'system-ui, sans-serif', position: 'relative' }}
       >
-        {/* Background pattern */}
-        <div style={{
-          position: 'absolute',
-          inset: 0,
-          opacity: 0.08,
-          backgroundImage: 'radial-gradient(circle at 20% 80%, white 1px, transparent 1px), radial-gradient(circle at 80% 20%, white 1px, transparent 1px)',
-          backgroundSize: '60px 60px',
-        }} />
+        {/* Pita penggaris, ciri desain 2026-12 */}
+        <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, display: 'flex' }}>
+          {Array.from({ length: 50 }, (_, i) => (
+            <div key={i} style={{ width: '3px', marginRight: '21px', height: i % 8 === 0 ? '64px' : i % 4 === 0 ? '36px' : '20px', background: '#DD7827' }} />
+          ))}
+        </div>
 
         {/* Logo area */}
         <div style={{
           display: 'flex',
           flexDirection: 'column',
-          alignItems: 'center',
+          alignItems: 'flex-start',
           gap: '16px',
         }}>
           <div style={{
@@ -49,15 +37,15 @@ export default function Image() {
             fontSize: '36px',
             color: 'rgba(255,255,255,0.85)',
             fontWeight: 400,
-            letterSpacing: '2px',
+            letterSpacing: '0',
           }}>
             Hidup Lebih Teratur
           </div>
           <div style={{
             marginTop: '24px',
             padding: '12px 32px',
-            background: 'rgba(255,255,255,0.15)',
-            borderRadius: '100px',
+            background: '#134A31',
+            borderRadius: '10px',
             border: '1px solid rgba(255,255,255,0.3)',
             fontSize: '22px',
             color: 'rgba(255,255,255,0.9)',

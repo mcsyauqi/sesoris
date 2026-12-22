@@ -58,9 +58,9 @@ export default function HomeOrganizationStatisticsPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(meta.jsonLd) }} />
 
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -73,7 +73,7 @@ export default function HomeOrganizationStatisticsPage() {
       </div>
 
       <article>
-        <header className="container article-head">
+        <header className="article-head">
           <div className="article-measure">
             <span className="text-link" style={{ fontSize: '14px' }}>Data &amp; Research</span>
             <h1 className="article-title">{meta.title}</h1>

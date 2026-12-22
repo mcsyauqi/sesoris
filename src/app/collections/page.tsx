@@ -72,9 +72,9 @@ export default function CollectionsPage() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -84,28 +84,26 @@ export default function CollectionsPage() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '48px 16px 80px' }}>
-        <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-          <h1 style={{ fontSize: '36px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
+      <div className="container" style={{ paddingBlock: '0 80px' }}>
+        <div className="page-band">
+          <h1>
             Our Collections
           </h1>
-          <p style={{ color: 'var(--ink-muted)', fontSize: '16px' }}>
+          <p>
             Explore our curated collections designed for every lifestyle
           </p>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '32px' }}>
+        <div className="blog-posts-grid" style={{ display: 'grid', gap: '24px' }}>
           {collections.map((collection) => (
             <Link
               key={collection.id}
               href="/shop"
               style={{
                 display: 'block',
-                borderRadius: '16px',
+                borderRadius: 'var(--radius-lg)',
                 overflow: 'hidden',
-                background: 'white',
-                boxShadow: '0 4px 20px rgba(0,0,0,0.08)',
-                transition: 'transform 0.2s, box-shadow 0.2s',
+                background: 'var(--surface-2)',
               }}
             >
               <div style={{ aspectRatio: '3/2', position: 'relative' }}>
@@ -116,26 +114,16 @@ export default function CollectionsPage() {
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   style={{ objectFit: 'cover' }}
                 />
-                <div style={{
-                  position: 'absolute',
-                  inset: 0,
-                  background: 'linear-gradient(to top, rgba(0,0,0,0.6), transparent)',
-                }} />
-                <div style={{
-                  position: 'absolute',
-                  bottom: '20px',
-                  left: '20px',
-                  right: '20px',
-                }}>
-                  <h3 style={{ fontSize: '20px', fontWeight: 600, color: 'white', marginBottom: '4px' }}>
+                </div>
+              <div style={{ padding: '20px' }}>
+                <div style={{ marginBottom: '10px' }}>
+                  <h3 style={{ fontSize: '20px', fontWeight: 700, color: 'var(--ink)', marginBottom: '4px' }}>
                     {collection.name}
                   </h3>
-                  <p style={{ fontSize: '14px', color: 'rgba(255,255,255,0.8)' }}>
+                  <p style={{ fontSize: '14px', color: 'var(--ink-muted)' }}>
                     {collection.productCount} products
                   </p>
                 </div>
-              </div>
-              <div style={{ padding: '20px' }}>
                 <p style={{ color: 'var(--ink-muted)', fontSize: '14px', lineHeight: 1.5 }}>
                   {collection.description}
                 </p>
@@ -147,8 +135,8 @@ export default function CollectionsPage() {
 
       {/* SEO Content Section */}
       <div style={{ background: 'var(--surface-2)', padding: '48px 0' }}>
-        <div className="container" style={{ maxWidth: '800px', margin: '0 auto', padding: '0 16px' }}>
-          <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '16px' }}>
+        <div className="container seo-copy">
+          <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>
             About Our Collections
           </h2>
           <p style={{ color: 'var(--ink-2)', lineHeight: '1.7', marginBottom: '16px' }}>
@@ -161,13 +149,13 @@ export default function CollectionsPage() {
             Whether you are furnishing a new home, renovating a specific room, or looking for coordinated gift sets, our collections provide a cohesive starting point. Browse by theme or function and discover products that work together seamlessly.
           </p>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-            <Link href="/shop" style={{ padding: '8px 16px', borderRadius: '20px', border: '1px solid var(--brand)', color: 'var(--brand)', fontSize: '14px', fontWeight: 500, textDecoration: 'none' }}>
+            <Link href="/shop" className="chip">
               Shop All Products
             </Link>
-            <Link href="/best-sellers" style={{ padding: '8px 16px', borderRadius: '20px', border: '1px solid var(--brand)', color: 'var(--brand)', fontSize: '14px', fontWeight: 500, textDecoration: 'none' }}>
+            <Link href="/best-sellers" className="chip">
               Best Sellers
             </Link>
-            <Link href="/bundles" style={{ padding: '8px 16px', borderRadius: '20px', border: '1px solid var(--brand)', color: 'var(--brand)', fontSize: '14px', fontWeight: 500, textDecoration: 'none' }}>
+            <Link href="/bundles" className="chip">
               Bundle Deals
             </Link>
           </div>

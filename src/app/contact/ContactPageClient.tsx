@@ -55,9 +55,9 @@ export default function ContactPageClient() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -67,10 +67,10 @@ export default function ContactPageClient() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '48px 16px 80px' }}>
-        <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-          <h1 style={{ fontSize: '36px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>Contact Sesoris</h1>
-          <p style={{ color: 'var(--ink-muted)', fontSize: '16px' }}>
+      <div className="container" style={{ paddingBlock: '0 80px' }}>
+        <div className="page-band">
+          <h1>Contact Sesoris</h1>
+          <p>
             Need help choosing the right organizer for your home, kitchen, desk, or travel gear? The Sesoris team is based in Yogyakarta and helps with product questions, orders, and wholesale inquiries. Orders ship to US addresses only.
           </p>
         </div>
@@ -78,7 +78,7 @@ export default function ContactPageClient() {
         <div className="contact-grid" style={{ display: 'grid', gap: '40px' }}>
           {/* Contact Info */}
           <div>
-            <h2 style={{ fontSize: '20px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>Contact Information</h2>
+            <h2 style={{ fontSize: '20px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>Contact Information</h2>
 
             <div style={{ marginBottom: '24px' }}>
               <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px', marginBottom: '20px' }}>
@@ -127,13 +127,13 @@ export default function ContactPageClient() {
             <div>
               <div style={{ fontWeight: 600, color: 'var(--ink)', marginBottom: '12px' }}>Follow Us</div>
               <div style={{ display: 'flex', gap: '12px' }}>
-                <a href="https://www.facebook.com/sesoris" target="_blank" rel="noopener noreferrer" aria-label="Sesoris on Facebook (opens in a new tab)" style={{ width: '40px', height: '40px', borderRadius: '8px', background: 'var(--surface-2)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <a href="https://www.facebook.com/sesoris" target="_blank" rel="noopener noreferrer" aria-label="Sesoris on Facebook (opens in a new tab)" style={{ width: '40px', height: '40px', borderRadius: 'var(--radius)', background: 'var(--surface-2)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <Facebook style={{ width: '18px', height: '18px', color: 'var(--ink-2)' }} />
                 </a>
-                <a href="https://www.instagram.com/sesoris_com" target="_blank" rel="noopener noreferrer" aria-label="Sesoris on Instagram (opens in a new tab)" style={{ width: '40px', height: '40px', borderRadius: '8px', background: 'var(--surface-2)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <a href="https://www.instagram.com/sesoris_com" target="_blank" rel="noopener noreferrer" aria-label="Sesoris on Instagram (opens in a new tab)" style={{ width: '40px', height: '40px', borderRadius: 'var(--radius)', background: 'var(--surface-2)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <Instagram style={{ width: '18px', height: '18px', color: 'var(--ink-2)' }} />
                 </a>
-                <a href="https://www.youtube.com/@sesoris" target="_blank" rel="noopener noreferrer" aria-label="Sesoris on YouTube (opens in a new tab)" style={{ width: '40px', height: '40px', borderRadius: '8px', background: 'var(--surface-2)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <a href="https://www.youtube.com/@sesoris" target="_blank" rel="noopener noreferrer" aria-label="Sesoris on YouTube (opens in a new tab)" style={{ width: '40px', height: '40px', borderRadius: 'var(--radius)', background: 'var(--surface-2)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <Youtube style={{ width: '18px', height: '18px', color: 'var(--ink-2)' }} />
                 </a>
               </div>
@@ -142,7 +142,7 @@ export default function ContactPageClient() {
 
           {/* Contact Form */}
           <div>
-            <h2 style={{ fontSize: '20px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>Send a Message</h2>
+            <h2 style={{ fontSize: '20px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>Send a Message</h2>
             <form onSubmit={handleSubmit}>
               <div className="contact-form-row" style={{ display: 'grid', gap: '20px', marginBottom: '20px' }}>
                 <div>
@@ -158,7 +158,7 @@ export default function ContactPageClient() {
                     style={{
                       width: '100%',
                       padding: '12px 16px',
-                      borderRadius: '8px',
+                      borderRadius: 'var(--radius)',
                       border: '1px solid var(--line)',
                       fontSize: '15px'
                     }}
@@ -177,7 +177,7 @@ export default function ContactPageClient() {
                     style={{
                       width: '100%',
                       padding: '12px 16px',
-                      borderRadius: '8px',
+                      borderRadius: 'var(--radius)',
                       border: '1px solid var(--line)',
                       fontSize: '15px'
                     }}
@@ -194,7 +194,7 @@ export default function ContactPageClient() {
                   style={{
                     width: '100%',
                     padding: '12px 16px',
-                    borderRadius: '8px',
+                    borderRadius: 'var(--radius)',
                     border: '1px solid var(--line)',
                     fontSize: '15px',
                     background: 'white'
@@ -220,7 +220,7 @@ export default function ContactPageClient() {
                   style={{
                     width: '100%',
                     padding: '12px 16px',
-                    borderRadius: '8px',
+                    borderRadius: 'var(--radius)',
                     border: '1px solid var(--line)',
                     fontSize: '15px',
                     resize: 'vertical'
@@ -243,12 +243,12 @@ export default function ContactPageClient() {
                 {' '}or email <a href="mailto:admin@sesoris.com" style={{ color: 'var(--brand)', fontWeight: 500 }}>admin@sesoris.com</a>.
               </p>
               {status === 'sent' && (
-                <p role="status" style={{ marginTop: '16px', padding: '12px 16px', borderRadius: '8px', background: 'var(--brand-tint)', color: 'var(--brand)', fontSize: '14px' }}>
+                <p role="status" style={{ marginTop: '16px', padding: '12px 16px', borderRadius: 'var(--radius)', background: 'var(--brand-tint)', color: 'var(--brand)', fontSize: '14px' }}>
                   Your message has been sent. We will get back to you within 1-2 business days.
                 </p>
               )}
               {status === 'fallback' && (
-                <p role="alert" style={{ marginTop: '16px', padding: '12px 16px', borderRadius: '8px', background: '#FFF3E0', color: '#8A4B08', fontSize: '14px' }}>
+                <p role="alert" style={{ marginTop: '16px', padding: '12px 16px', borderRadius: 'var(--radius)', background: 'var(--brand-tint)', color: 'var(--ink)', fontSize: '14px' }}>
                   Email is temporarily unavailable. <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--brand)', fontWeight: 600 }}>Continue via WhatsApp</a> so your message is not lost.
                 </p>
               )}
@@ -261,14 +261,14 @@ export default function ContactPageClient() {
           marginTop: '64px',
           height: '300px',
           background: 'var(--surface-2)',
-          borderRadius: '16px',
+          borderRadius: 'var(--radius-lg)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
           color: 'var(--ink-muted)',
         }}>
           <div style={{ textAlign: 'center' }}>
-            <MapPin style={{ width: '32px', height: '32px', marginBottom: '12px', color: 'var(--brand)' }} />
+            <MapPin style={{ width: '32px', height: '32px', margin: '0 auto 12px', color: 'var(--brand)' }} />
             <div style={{ fontWeight: 600, color: 'var(--ink)' }}>Sesoris Online Store - Yogyakarta</div>
             <div style={{ fontSize: '14px' }}>Ships to US addresses only</div>
           </div>
@@ -276,19 +276,19 @@ export default function ContactPageClient() {
 
         <section style={{ marginTop: '56px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '24px' }}>
           <div>
-            <h2 style={{ fontSize: '20px', fontWeight: 600, color: 'var(--ink)', marginBottom: '12px' }}>Organizer Shopping Help</h2>
+            <h2 style={{ fontSize: '20px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>Organizer Shopping Help</h2>
             <p style={{ color: 'var(--ink-2)', lineHeight: 1.7, fontSize: '15px' }}>
               Talk to our team about home storage, kitchen racks, desk organizers, or travel gear. We help recommend the right size, material, and product for your space.
             </p>
           </div>
           <div>
-            <h2 style={{ fontSize: '20px', fontWeight: 600, color: 'var(--ink)', marginBottom: '12px' }}>Orders and Shipping</h2>
+            <h2 style={{ fontSize: '20px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>Orders and Shipping</h2>
             <p style={{ color: 'var(--ink-2)', lineHeight: 1.7, fontSize: '15px' }}>
               Reach out to check order status, shipping estimates, returns, or invoice requests. Orders ship from a US warehouse to US addresses only.
             </p>
           </div>
           <div>
-            <h2 style={{ fontSize: '20px', fontWeight: 600, color: 'var(--ink)', marginBottom: '12px' }}>Wholesale Partnerships</h2>
+            <h2 style={{ fontSize: '20px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>Wholesale Partnerships</h2>
             <p style={{ color: 'var(--ink-2)', lineHeight: 1.7, fontSize: '15px' }}>
               For office, hampers, reseller, or bulk orders, send your requirements via the form. We will prepare product recommendations and special offers.
             </p>

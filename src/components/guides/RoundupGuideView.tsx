@@ -78,40 +78,42 @@ function buildSchemas(guide: RoundupGuide) {
 
 export default function RoundupGuideView({ guide }: { guide: RoundupGuide }) {
   const picks = resolvePicks(guide);
-  const cell = 'p-4 align-top text-sm leading-6 text-slate-600';
+  const cell = 'p-4 align-top text-sm leading-6 text-[var(--ink-2)]';
   const head = 'p-4 text-left text-sm font-bold text-[var(--brand-deep)]';
 
   return (
-    <main className="min-h-screen bg-[var(--surface-2)] text-[var(--ink)]">
+    <main className="min-h-screen text-[var(--ink)]">
       {buildSchemas(guide).map((schema, index) => (
         <script key={index} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       ))}
 
-      <section className="mx-auto max-w-6xl px-5 pb-10 pt-16 md:pt-24">
-        <p className="mb-3 text-sm font-bold uppercase tracking-[0.16em] text-[var(--brand)]">{guide.eyebrow}</p>
-        <h1 className="max-w-4xl text-4xl font-bold leading-tight text-[var(--brand-deep)] md:text-6xl">{guide.title}</h1>
-        <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-600">{guide.description}</p>
-        <p className="mt-4 text-sm text-slate-500">
+      <section className="page-band">
+        <p className="band-tag">{guide.eyebrow}</p>
+        <h1>{guide.title}</h1>
+        <p>{guide.description}</p>
+        <p className="band-note">
           By Sesoris · Last updated <time dateTime={guide.dateModified}>{formatGuideDate(guide.dateModified)}</time> · Every product listed is sold by Sesoris
         </p>
-        <div className="mt-8 rounded-3xl border border-orange-200 bg-orange-50 p-6 md:p-8">
-          <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--accent-ink)]">Short answer</h2>
+      </section>
+      <section className="mx-auto max-w-[1440px] px-[var(--gut)] pb-6">
+        <div className="tape-box">
+          <h2 className="text-xs font-bold text-[var(--accent-ink)]">Short answer</h2>
           <p className="mt-3 text-lg font-semibold leading-8 text-[var(--brand-deep)]">{guide.answer}</p>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 py-6" aria-labelledby="key-numbers">
+      <section className="mx-auto max-w-[1440px] px-[var(--gut)] py-6" aria-labelledby="key-numbers">
         <h2 id="key-numbers" className="text-3xl font-bold text-[var(--brand-deep)]">Key numbers</h2>
         <ul className="mt-5 grid gap-3 md:grid-cols-2">
           {guide.keyNumbers.map((item) => (
-            <li key={item} className="rounded-2xl border border-[var(--brand-line)] bg-white p-5 leading-7 text-slate-700">{item}</li>
+            <li key={item} className="rounded-2xl border border-[var(--brand-line)] bg-white p-5 leading-7 text-[var(--ink-2)]">{item}</li>
           ))}
         </ul>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 py-10" aria-labelledby="at-a-glance">
+      <section className="mx-auto max-w-[1440px] px-[var(--gut)] py-10" aria-labelledby="at-a-glance">
         <h2 id="at-a-glance" className="text-3xl font-bold text-[var(--brand-deep)]">The picks at a glance</h2>
-        <div className="mt-6 overflow-x-auto rounded-3xl border border-[var(--brand-line)] bg-white shadow-[0_24px_80px_rgba(18,53,36,0.08)]">
+        <div className="mt-6 overflow-x-auto rounded-2xl border border-[var(--brand-line)] bg-white">
           <table className="w-full min-w-[960px] border-collapse">
             <caption className="sr-only">{guide.title}: each pick with its price and listed specifications</caption>
             <thead className="bg-[var(--brand-tint)]">
@@ -124,7 +126,7 @@ export default function RoundupGuideView({ guide }: { guide: RoundupGuide }) {
             </thead>
             <tbody>
               {picks.map(({ pick, product }, index) => (
-                <tr key={product.slug} className="border-t border-slate-100">
+                <tr key={product.slug} className="border-t border-[var(--line)]">
                   <td className={`${cell} font-bold`}>{index + 1}</td>
                   <th scope="row" className="p-4 text-left align-top text-sm">
                     <Link href={`/product/${product.slug}`} className="font-bold text-[var(--brand-deep)] underline decoration-[var(--brand-line)] underline-offset-4 hover:text-[var(--brand)]">{product.name}</Link>
@@ -139,21 +141,21 @@ export default function RoundupGuideView({ guide }: { guide: RoundupGuide }) {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 py-6" aria-labelledby="picks">
+      <section className="mx-auto max-w-[1440px] px-[var(--gut)] py-6" aria-labelledby="picks">
         <h2 id="picks" className="text-3xl font-bold text-[var(--brand-deep)]">Why each pick made the list</h2>
         <div className="mt-6 grid gap-5">
           {picks.map(({ pick, product }, index) => (
-            <article key={product.slug} className="flex flex-col gap-5 rounded-3xl border border-[var(--brand-line)] bg-white p-5 md:flex-row md:p-6">
+            <article key={product.slug} className="flex flex-col gap-5 rounded-2xl border border-[var(--brand-line)] bg-white p-5 md:flex-row md:p-6">
               <Link href={`/product/${product.slug}`} className="shrink-0">
-                <Image src={product.images[0].url} alt={product.images[0].alt} width={160} height={160} className="h-36 w-36 rounded-2xl bg-slate-50 object-contain md:h-40 md:w-40" />
+                <Image src={product.images[0].url} alt={product.images[0].alt} width={160} height={160} className="h-36 w-36 rounded-2xl bg-[var(--surface-2)] object-contain md:h-40 md:w-40" />
               </Link>
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[var(--brand)]">{index + 1}. {pick.award}</p>
+                <p className="text-xs font-bold text-[var(--brand)]">{index + 1}. {pick.award}</p>
                 <h3 className="mt-2 text-xl font-bold text-[var(--brand-deep)]">
                   <Link href={`/product/${product.slug}`} className="hover:text-[var(--brand)]">{product.name}</Link>
                 </h3>
-                <p className="mt-2 leading-7 text-slate-600">{pick.why}</p>
-                <p className="mt-2 leading-7 text-slate-600"><strong className="text-[var(--brand-deep)]">Watch out:</strong> {pick.watchOut}</p>
+                <p className="mt-2 leading-7 text-[var(--ink-2)]">{pick.why}</p>
+                <p className="mt-2 leading-7 text-[var(--ink-2)]"><strong className="text-[var(--brand-deep)]">Watch out:</strong> {pick.watchOut}</p>
                 <Link href={`/product/${product.slug}`} className="mt-3 inline-block font-bold text-[var(--accent-ink)]">${product.price.toFixed(2)} · View product</Link>
               </div>
             </article>
@@ -163,7 +165,7 @@ export default function RoundupGuideView({ guide }: { guide: RoundupGuide }) {
 
       <section className="mx-auto max-w-4xl px-5 pt-12" aria-labelledby="method">
         <h2 id="method" className="text-3xl font-bold text-[var(--brand-deep)]">How we picked and calculated</h2>
-        <div className="mt-6 space-y-4 rounded-3xl border border-[var(--brand-line)] bg-white p-6 leading-7 text-slate-600 md:p-8">
+        <div className="mt-6 space-y-4 rounded-2xl border border-[var(--brand-line)] bg-white p-6 leading-7 text-[var(--ink-2)] md:p-8">
           {guide.method.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           {guide.sources.length > 0 && (
             <div>
@@ -175,17 +177,17 @@ export default function RoundupGuideView({ guide }: { guide: RoundupGuide }) {
               </ul>
             </div>
           )}
-          <p className="text-sm text-slate-500">Table last checked against the Sesoris catalog on <time dateTime={guide.dateModified}>{formatGuideDate(guide.dateModified)}</time>.</p>
+          <p className="text-sm text-[var(--ink-muted)]">Table last checked against the Sesoris catalog on <time dateTime={guide.dateModified}>{formatGuideDate(guide.dateModified)}</time>.</p>
         </div>
       </section>
 
       <section className="mx-auto max-w-4xl px-5 py-12">
         <h2 className="text-3xl font-bold text-[var(--brand-deep)]">Frequently asked questions</h2>
-        <div className="mt-6 divide-y divide-slate-200 rounded-3xl border border-[var(--brand-line)] bg-white px-6 md:px-8">
+        <div className="mt-6 divide-y divide-[var(--line)] rounded-2xl border border-[var(--brand-line)] bg-white px-6 md:px-8">
           {guide.faqs.map((faq) => (
             <article key={faq.question} className="py-6">
               <h3 className="text-lg font-bold text-[var(--brand-deep)]">{faq.question}</h3>
-              <p className="mt-2 leading-7 text-slate-600">{faq.answer}</p>
+              <p className="mt-2 leading-7 text-[var(--ink-2)]">{faq.answer}</p>
             </article>
           ))}
         </div>

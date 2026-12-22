@@ -79,9 +79,9 @@ export default function CareersPage() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -92,41 +92,26 @@ export default function CareersPage() {
       </div>
 
       {/* Hero */}
-      <div style={{
-        background: 'linear-gradient(135deg, var(--brand) 0%, var(--brand-strong) 100%)',
-        padding: '80px 16px',
-        color: 'white',
-        textAlign: 'center',
-      }}>
-        <div className="container">
-          <h1 style={{ fontSize: '42px', fontWeight: 700, marginBottom: '16px' }}>
+      <div className="page-band">
+        <h1>
             Join the Sesoris Team
           </h1>
-          <p style={{ fontSize: '18px', opacity: 0.9, maxWidth: '600px', margin: '0 auto 32px' }}>
+        <p>
             Build a meaningful career with us. We are looking for the best talent
             to create products that help millions of people live more organized lives.
           </p>
-          <a href="#openings" style={{
-            display: 'inline-block',
-            background: 'white',
-            color: 'var(--brand)',
-            padding: '14px 32px',
-            borderRadius: '10px',
-            fontWeight: 600,
-            fontSize: '15px',
-          }}>
+        <a href="#openings" className="btn btn-light">
             View Open Positions
           </a>
-        </div>
       </div>
 
-      <div className="container" style={{ padding: '64px 16px 80px' }}>
+      <div className="container" style={{ paddingBlock: '16px 80px' }}>
         {/* Why Join Us */}
         <div style={{ marginBottom: '64px' }}>
-          <h2 style={{ fontSize: '28px', fontWeight: 700, color: 'var(--ink)', textAlign: 'center', marginBottom: '16px' }}>
+          <h2 style={{ fontSize: '28px', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>
             Why Join Sesoris?
           </h2>
-          <p style={{ color: 'var(--ink-muted)', textAlign: 'center', maxWidth: '600px', margin: '0 auto 40px' }}>
+          <p style={{ color: 'var(--ink-muted)', maxWidth: '600px', marginBottom: '32px' }}>
             We believe that happy employees produce the best work
           </p>
           <div className="careers-benefits-grid" style={{ display: 'grid', gap: '24px' }}>
@@ -134,22 +119,10 @@ export default function CareersPage() {
               <div key={benefit.title} style={{
                 padding: '24px',
                 background: 'var(--surface-2)',
-                borderRadius: '16px',
-                textAlign: 'center',
+                borderRadius: 'var(--radius-lg)',
               }}>
-                <div style={{
-                  width: '56px',
-                  height: '56px',
-                  borderRadius: '50%',
-                  background: 'var(--brand-tint)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  margin: '0 auto 16px',
-                }}>
-                  <benefit.icon style={{ width: '24px', height: '24px', color: 'var(--brand)' }} />
-                </div>
-                <h3 style={{ fontSize: '16px', fontWeight: 600, color: 'var(--ink)', marginBottom: '8px' }}>
+                <benefit.icon aria-hidden style={{ width: '26px', height: '26px', color: 'var(--brand)', marginBottom: '14px' }} />
+                <h3 style={{ fontSize: '16px', fontWeight: 700, color: 'var(--ink)', marginBottom: '8px' }}>
                   {benefit.title}
                 </h3>
                 <p style={{ fontSize: '14px', color: 'var(--ink-muted)', margin: 0, lineHeight: 1.5 }}>
@@ -171,13 +144,13 @@ export default function CareersPage() {
                 padding: '24px',
                 background: 'white',
                 border: '1px solid var(--line)',
-                borderRadius: '16px',
-                display: 'grid',
-                gridTemplateColumns: '1fr auto',
-                gap: '24px',
+                borderRadius: 'var(--radius-lg)',
+                display: 'flex',
+                flexWrap: 'wrap',
+                gap: '18px 24px',
                 alignItems: 'center',
               }}>
-                <div>
+                <div style={{ flex: '1 1 260px' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '8px' }}>
                     <span style={{
                       background: 'var(--brand-tint)',
@@ -190,7 +163,7 @@ export default function CareersPage() {
                       {job.department}
                     </span>
                   </div>
-                  <h3 style={{ fontSize: '18px', fontWeight: 600, color: 'var(--ink)', marginBottom: '8px' }}>
+                  <h3 style={{ fontSize: '18px', fontWeight: 700, color: 'var(--ink)', marginBottom: '8px' }}>
                     {job.title}
                   </h3>
                   <p style={{ fontSize: '14px', color: 'var(--ink-muted)', marginBottom: '12px' }}>
@@ -207,19 +180,7 @@ export default function CareersPage() {
                     </div>
                   </div>
                 </div>
-                <button style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '8px',
-                  background: 'var(--brand)',
-                  color: 'white',
-                  padding: '12px 24px',
-                  borderRadius: '10px',
-                  border: 'none',
-                  cursor: 'pointer',
-                  fontWeight: 500,
-                  fontSize: '14px',
-                }}>
+                <button className="btn btn-primary">
                   Apply
                   <ArrowRight style={{ width: '16px', height: '16px' }} />
                 </button>
@@ -233,11 +194,11 @@ export default function CareersPage() {
           marginTop: '64px',
           padding: 'clamp(24px, 4vw, 48px)',
           background: 'var(--surface-2)',
-          borderRadius: '16px',
+          borderRadius: 'var(--radius-lg)',
           textAlign: 'center',
         }}>
-          <Briefcase style={{ width: '40px', height: '40px', color: 'var(--brand)', marginBottom: '16px' }} />
-          <h3 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '12px' }}>
+          <Briefcase style={{ width: '40px', height: '40px', color: 'var(--brand)', margin: '0 auto 16px' }} />
+          <h3 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
             Don&apos;t see a position that fits?
           </h3>
           <p style={{ color: 'var(--ink-muted)', marginBottom: '24px', maxWidth: '500px', margin: '0 auto 24px' }}>
@@ -248,7 +209,7 @@ export default function CareersPage() {
             background: 'var(--brand)',
             color: 'white',
             padding: '14px 32px',
-            borderRadius: '10px',
+            borderRadius: 'var(--radius)',
             fontWeight: 600,
             fontSize: '15px',
           }}>

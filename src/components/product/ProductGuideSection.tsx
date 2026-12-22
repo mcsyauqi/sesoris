@@ -75,7 +75,7 @@ export function ProductGuideSection({ product }: { product: Product }) {
             <h2 style={headingStyle}>{product.name} questions, answered</h2>
             {guide.faqs.map((faq, i) => (
               <div key={i} style={{ marginBottom: '20px', maxWidth: '760px' }}>
-                <h3 style={{ fontSize: '15px', fontWeight: 600, color: 'var(--ink)', marginBottom: '6px' }}>
+                <h3 style={{ fontSize: '15px', fontWeight: 700, color: 'var(--ink)', marginBottom: '6px' }}>
                   {faq.question}
                 </h3>
                 <p style={{ fontSize: '15px', color: 'var(--ink-2)', lineHeight: 1.75 }}>{faq.answer}</p>
@@ -89,57 +89,25 @@ export function ProductGuideSection({ product }: { product: Product }) {
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
             <Link
               href={`/category/${product.category.slug}`}
-              style={{
-                padding: '8px 16px',
-                borderRadius: '20px',
-                border: '1px solid var(--brand)',
-                color: 'var(--brand)',
-                fontSize: '13px',
-                fontWeight: 500,
-                textDecoration: 'none',
-              }}
+              className="chip"
             >
               All {product.category.name}
             </Link>
             <Link
               href="/shop"
-              style={{
-                padding: '8px 16px',
-                borderRadius: '20px',
-                border: '1px solid var(--brand)',
-                color: 'var(--brand)',
-                fontSize: '13px',
-                fontWeight: 500,
-                textDecoration: 'none',
-              }}
+              className="chip"
             >
               Full catalog
             </Link>
             <Link
               href="/shipping"
-              style={{
-                padding: '8px 16px',
-                borderRadius: '20px',
-                border: '1px solid var(--brand)',
-                color: 'var(--brand)',
-                fontSize: '13px',
-                fontWeight: 500,
-                textDecoration: 'none',
-              }}
+              className="chip"
             >
               Shipping and delivery
             </Link>
             <Link
               href="/returns"
-              style={{
-                padding: '8px 16px',
-                borderRadius: '20px',
-                border: '1px solid var(--brand)',
-                color: 'var(--brand)',
-                fontSize: '13px',
-                fontWeight: 500,
-                textDecoration: 'none',
-              }}
+              className="chip"
             >
               30-day returns
             </Link>

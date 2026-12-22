@@ -58,10 +58,10 @@ export function FrequentlyBoughtTogether({ currentProductId, allProducts, bundle
             <div
               key={bundle.id}
               style={{
-                border: '2px solid var(--brand-tint)',
-                borderRadius: '16px',
+                border: '1.5px solid var(--brand-line)',
+                borderRadius: 'var(--radius-lg)',
                 padding: '24px',
-                background: 'linear-gradient(135deg, var(--brand-tint) 0%, #FFFFFF 100%)',
+                background: 'var(--brand-tint)',
               }}
             >
               {/* Bundle badge + name */}
@@ -73,7 +73,7 @@ export function FrequentlyBoughtTogether({ currentProductId, allProducts, bundle
                     fontSize: '11px',
                     fontWeight: 700,
                     padding: '3px 10px',
-                    borderRadius: '20px',
+                    borderRadius: 'var(--radius-sm)',
                     letterSpacing: '0.5px',
                     textTransform: 'uppercase',
                   }}>
@@ -101,7 +101,7 @@ export function FrequentlyBoughtTogether({ currentProductId, allProducts, bundle
                       gap: '10px',
                       background: 'white',
                       border: product.id === currentProductId ? '2px solid var(--brand)' : '1px solid var(--line)',
-                      borderRadius: '10px',
+                      borderRadius: 'var(--radius)',
                       padding: '8px 12px',
                     }}>
                       <div style={{ width: '40px', height: '40px', position: 'relative', flexShrink: 0 }}>
@@ -142,7 +142,7 @@ export function FrequentlyBoughtTogether({ currentProductId, allProducts, bundle
                       fontSize: '12px',
                       fontWeight: 700,
                       padding: '2px 8px',
-                      borderRadius: '20px',
+                      borderRadius: 'var(--radius-sm)',
                     }}>
                       -{bundle.discountPercent}%
                     </span>
@@ -161,7 +161,7 @@ export function FrequentlyBoughtTogether({ currentProductId, allProducts, bundle
                     background: isAdded ? 'var(--success)' : 'var(--brand)',
                     color: 'white',
                     border: 'none',
-                    borderRadius: '10px',
+                    borderRadius: 'var(--radius)',
                     padding: '12px 20px',
                     fontSize: '14px',
                     fontWeight: 600,

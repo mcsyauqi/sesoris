@@ -25,9 +25,9 @@ export default function NewArrivalsPage() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -37,29 +37,20 @@ export default function NewArrivalsPage() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '48px 16px 80px' }}>
-        <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-          <span style={{
-            display: 'inline-block',
-            background: 'var(--brand-tint)',
-            color: 'var(--brand)',
-            padding: '6px 16px',
-            borderRadius: '50px',
-            fontSize: '14px',
-            fontWeight: 500,
-            marginBottom: '16px',
-          }}>
+      <div className="container" style={{ paddingBlock: '0 80px' }}>
+        <div className="page-band">
+          <span className="band-tag">
             Latest Collection
           </span>
-          <h1 style={{ fontSize: '36px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
+          <h1>
             New Arrivals
           </h1>
-          <p style={{ color: 'var(--ink-muted)', fontSize: '16px', maxWidth: '600px', margin: '0 auto' }}>
+          <p>
             Discover our latest collection with modern designs and premium quality
           </p>
         </div>
 
-        <div className="product-grid-4" style={{ display: 'grid', gap: '24px' }}>
+        <div className="grid-products is-five">
           {newProducts.map((product, index) => <ProductCard key={product.id} product={product} priority={index < 2} />)}
         </div>
 
@@ -72,8 +63,8 @@ export default function NewArrivalsPage() {
 
       {/* SEO Content Section */}
       <div style={{ background: 'var(--surface-2)', padding: '48px 0' }}>
-        <div className="container" style={{ maxWidth: '800px', margin: '0 auto', padding: '0 16px' }}>
-          <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '16px' }}>
+        <div className="container seo-copy">
+          <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>
             Fresh Arrivals at Sesoris
           </h2>
           <p style={{ color: 'var(--ink-2)', lineHeight: '1.7', marginBottom: '16px' }}>
@@ -86,13 +77,13 @@ export default function NewArrivalsPage() {
             Be the first to discover the latest home living products. New items are added weekly, so bookmark this page and check back regularly to find the freshest additions to our catalog.
           </p>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-            <Link href="/best-sellers" style={{ padding: '8px 16px', borderRadius: '20px', border: '1px solid var(--brand)', color: 'var(--brand)', fontSize: '14px', fontWeight: 500, textDecoration: 'none' }}>
+            <Link href="/best-sellers" className="chip">
               Best Sellers
             </Link>
-            <Link href="/on-sale" style={{ padding: '8px 16px', borderRadius: '20px', border: '1px solid var(--brand)', color: 'var(--brand)', fontSize: '14px', fontWeight: 500, textDecoration: 'none' }}>
+            <Link href="/on-sale" className="chip">
               On Sale
             </Link>
-            <Link href="/shop" style={{ padding: '8px 16px', borderRadius: '20px', border: '1px solid var(--brand)', color: 'var(--brand)', fontSize: '14px', fontWeight: 500, textDecoration: 'none' }}>
+            <Link href="/shop" className="chip">
               Shop All
             </Link>
           </div>

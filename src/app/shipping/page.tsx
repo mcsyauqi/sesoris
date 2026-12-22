@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Home, ChevronRight, Truck, Clock, MapPin, Package, CheckCircle } from 'lucide-react';
+import { Home, ChevronRight, Clock, MapPin, Package } from 'lucide-react';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
 import { products } from '@/data/products';
 import { FREE_SHIPPING_MIN, SHIPPING_FEE } from '@/lib/shipping';
@@ -35,9 +35,9 @@ export default function ShippingPage() {
   return (
     <>
       {/* Breadcrumb */}
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -47,38 +47,26 @@ export default function ShippingPage() {
         </div>
       </div>
 
-      <div className="container" style={{ padding: '48px 16px 80px' }}>
+      <div className="container" style={{ paddingBlock: '0 80px' }}>
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-          <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-            <div style={{
-              width: '64px',
-              height: '64px',
-              borderRadius: '50%',
-              background: 'var(--brand-tint)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              margin: '0 auto 20px',
-            }}>
-              <Truck style={{ width: '32px', height: '32px', color: 'var(--brand)' }} />
-            </div>
-            <h1 style={{ fontSize: '36px', fontWeight: 700, color: 'var(--ink)', marginBottom: '12px' }}>
+          <div className="page-band">
+            <h1>
               Shipping Information
             </h1>
-            <p style={{ color: 'var(--ink-muted)', fontSize: '16px' }}>
+            <p>
               We are committed to delivering your orders quickly and safely
             </p>
           </div>
 
           {/* Shipping rate: one option, exactly what checkout charges */}
           <div style={{ marginBottom: '48px' }}>
-            <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>
+            <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>
               Shipping Rate
             </h2>
             <div style={{
               padding: '20px',
               border: '1px solid var(--line)',
-              borderRadius: '12px',
+              borderRadius: 'var(--radius-lg)',
               display: 'grid',
               gridTemplateColumns: '1fr auto',
               gap: '16px',
@@ -100,15 +88,15 @@ export default function ShippingPage() {
 
           {/* Free Shipping */}
           <div style={{
-            background: 'linear-gradient(135deg, var(--brand) 0%, var(--brand-strong) 100%)',
-            borderRadius: '16px',
+            background: 'var(--brand-deep)',
+            borderRadius: 'var(--radius-lg)',
             padding: '32px',
             color: 'white',
             marginBottom: '48px',
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '12px' }}>
               <Package style={{ width: '24px', height: '24px' }} />
-              <h3 style={{ fontSize: '20px', fontWeight: 600, margin: 0 }}>Free Shipping!</h3>
+              <h3 style={{ fontSize: '20px', fontWeight: 700, margin: 0 }}>Free Shipping!</h3>
             </div>
             <p style={{ opacity: 0.9, marginBottom: '16px' }}>
               Enjoy free shipping on all orders over ${FREE_SHIPPING_MIN}. No promo code needed!
@@ -118,7 +106,7 @@ export default function ShippingPage() {
               background: 'white',
               color: 'var(--brand)',
               padding: '10px 24px',
-              borderRadius: '8px',
+              borderRadius: 'var(--radius)',
               fontWeight: 500,
               fontSize: '14px',
             }}>
@@ -128,10 +116,10 @@ export default function ShippingPage() {
 
           {/* Coverage Area */}
           <div style={{ marginBottom: '48px' }}>
-            <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>
+            <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>
               Where We Ship
             </h2>
-            <div style={{ padding: '20px', background: 'var(--surface-2)', borderRadius: '12px' }}>
+            <div style={{ padding: '20px', background: 'var(--surface-2)', borderRadius: 'var(--radius-lg)' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
                 <MapPin style={{ width: '18px', height: '18px', color: 'var(--brand)' }} />
                 <span style={{ fontWeight: 600, color: 'var(--ink)' }}>United States only</span>
@@ -144,7 +132,7 @@ export default function ShippingPage() {
 
           {/* Carriers and tracking */}
           <div style={{ marginBottom: '48px' }}>
-            <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>
+            <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>
               Carriers and Tracking
             </h2>
             <p style={{ color: 'var(--ink-muted)', lineHeight: 1.7 }}>
@@ -156,7 +144,7 @@ export default function ShippingPage() {
 
           {/* FAQ */}
           <div>
-            <h2 style={{ fontSize: '24px', fontWeight: 600, color: 'var(--ink)', marginBottom: '24px' }}>
+            <h2 style={{ fontSize: '24px', fontWeight: 700, color: 'var(--ink)', marginBottom: '24px' }}>
               Frequently Asked Questions
             </h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
@@ -165,7 +153,7 @@ export default function ShippingPage() {
                 { q: 'Do you ship outside the United States?', a: 'Not at the moment. Sesoris ships only to addresses in the United States, and checkout accepts US addresses only.' },
                 { q: 'What if my package is damaged during shipping?', a: 'If your package arrives damaged, please contact us within 48 hours with photos of the damage. We will arrange a replacement or refund.' },
               ].map((item, i) => (
-                <div key={i} style={{ padding: '20px', background: 'var(--surface-2)', borderRadius: '12px' }}>
+                <div key={i} style={{ padding: '20px', background: 'var(--surface-2)', borderRadius: 'var(--radius-lg)' }}>
                   <div style={{ fontWeight: 600, color: 'var(--ink)', marginBottom: '8px' }}>{item.q}</div>
                   <div style={{ fontSize: '14px', color: 'var(--ink-muted)', lineHeight: 1.6 }}>{item.a}</div>
                 </div>
@@ -178,7 +166,7 @@ export default function ShippingPage() {
             marginTop: '48px',
             padding: '24px',
             background: 'var(--surface-2)',
-            borderRadius: '12px',
+            borderRadius: 'var(--radius-lg)',
             textAlign: 'center',
           }}>
             <p style={{ color: 'var(--ink-muted)', marginBottom: '12px' }}>

@@ -79,9 +79,9 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profileLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
-      <div style={{ background: 'var(--surface-2)', padding: '12px 0' }}>
+      <div className="crumb">
         <div className="container">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px' }}>
+          <div className="crumb-list">
             <Link href="/" aria-label="Home" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-muted)' }}>
               <Home style={{ width: '14px', height: '14px' }} />
             </Link>
@@ -93,14 +93,12 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
         </div>
       </div>
 
-      <section style={{ padding: '48px 0 24px' }}>
+      <section style={{ padding: '0 0 24px' }}>
         <div className="container"><div className="article-measure">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '20px' }}>
+          <div className="page-band">
             <span className="article-avatar" aria-hidden>{author.avatar}</span>
-            <div>
-              <h1 style={{ fontSize: 'clamp(28px, 5vw, 40px)', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>{author.name}</h1>
-              <div style={{ color: 'var(--ink-muted)', fontSize: '15px' }}>{author.role} at Sesoris</div>
-            </div>
+            <h1>{author.name}</h1>
+            <p>{author.role} at Sesoris</p>
           </div>
           {author.bio.map((para) => (
             <p key={para.slice(0, 40)} style={{ color: 'var(--ink)', fontSize: '17px', lineHeight: 1.7, marginBottom: '16px' }}>{para}</p>
