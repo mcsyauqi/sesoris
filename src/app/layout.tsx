@@ -1,3 +1,4 @@
+import { products } from '@/data/products';
 import type { Metadata } from 'next';
 import './globals.css';
 import { Header, Footer, AnnouncementBar, NewsletterPopup } from '@/components/layout';
@@ -74,6 +75,10 @@ export const metadata: Metadata = {
   },
 };
 
+// Follows the catalog, so the store schema never shows an old price range.
+const prices = products.map((p) => p.price);
+const PRICE_RANGE = `$${Math.min(...prices).toFixed(2)} - $${Math.max(...prices).toFixed(2)}`;
+
 export default function RootLayout({
   children,
 }: {
@@ -99,7 +104,7 @@ export default function RootLayout({
               url: 'https://www.sesoris.com',
               logo: 'https://www.sesoris.com/logo.webp',
               description: 'Sesoris is an independent Yogyakarta-founded online home organization store for storage, kitchen, desk, and tidy-living products. It is not affiliated with similarly named fashion or jewelry websites.',
-              priceRange: '$5 - $50',
+              priceRange: PRICE_RANGE,
               address: {
                 '@type': 'PostalAddress',
                 addressLocality: 'Yogyakarta',

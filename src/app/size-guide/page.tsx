@@ -17,6 +17,10 @@ export const metadata: Metadata = {
   },
 };
 
+// '15 x 10 x 8 cm' -> '5.9 x 3.9 x 3.1 in. (15 x 10 x 8 cm)'
+const withInches = (cm: string) =>
+  `${cm.replace(' cm', '').replace(/\d+/g, (n) => String(Math.round((Number(n) / 2.54) * 10) / 10))} in. (${cm.replace(/ /g, '\u00a0')})`;
+
 export default function SizeGuidePage() {
   return (
     <>
@@ -69,7 +73,7 @@ export default function SizeGuidePage() {
                   ].map((row, i) => (
                     <tr key={row.size} style={{ background: i % 2 === 0 ? 'var(--surface-2)' : 'white' }}>
                       <td style={{ padding: '14px 16px', fontWeight: 600, color: 'var(--brand)' }}>{row.size}</td>
-                      <td style={{ padding: '14px 16px', color: 'var(--ink)' }}>{row.dim}</td>
+                      <td style={{ padding: '14px 16px', color: 'var(--ink)' }}>{withInches(row.dim)}</td>
                       <td style={{ padding: '14px 16px', color: 'var(--ink)' }}>{row.cap}</td>
                       <td style={{ padding: '14px 16px', color: 'var(--ink-muted)' }}>{row.use}</td>
                     </tr>
@@ -104,7 +108,7 @@ export default function SizeGuidePage() {
                   ].map((row, i) => (
                     <tr key={row.prod} style={{ background: i % 2 === 0 ? 'var(--surface-2)' : 'white' }}>
                       <td style={{ padding: '14px 16px', fontWeight: 500, color: 'var(--ink)' }}>{row.prod}</td>
-                      <td style={{ padding: '14px 16px', color: 'var(--ink)' }}>{row.size}</td>
+                      <td style={{ padding: '14px 16px', color: 'var(--ink)' }}>{withInches(row.size)}</td>
                       <td style={{ padding: '14px 16px', color: 'var(--brand)', fontWeight: 500 }}>{row.cap}</td>
                       <td style={{ padding: '14px 16px', color: 'var(--ink-muted)' }}>{row.portion}</td>
                     </tr>
@@ -138,7 +142,7 @@ export default function SizeGuidePage() {
                   ].map((row, i) => (
                     <tr key={row.type} style={{ background: i % 2 === 0 ? 'var(--surface-2)' : 'white' }}>
                       <td style={{ padding: '14px 16px', fontWeight: 500, color: 'var(--ink)' }}>{row.type}</td>
-                      <td style={{ padding: '14px 16px', color: 'var(--ink)' }}>{row.dim}</td>
+                      <td style={{ padding: '14px 16px', color: 'var(--ink)' }}>{withInches(row.dim)}</td>
                       <td style={{ padding: '14px 16px', color: 'var(--ink-muted)' }}>{row.use}</td>
                     </tr>
                   ))}

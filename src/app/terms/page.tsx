@@ -133,7 +133,6 @@ export default function TermsPage() {
               <ul style={{ color: 'var(--ink-2)', lineHeight: 1.8, paddingLeft: '20px' }}>
                 <li style={{ marginBottom: '8px' }}>Refunds are processed within 7-14 business days after the product is received and verified.</li>
                 <li style={{ marginBottom: '8px' }}>Refunds will be credited to the original payment method.</li>
-                <li style={{ marginBottom: '8px' }}>For COD payments, refunds are issued via bank transfer.</li>
               </ul>
               <p style={{ color: 'var(--ink-2)', lineHeight: 1.7, marginTop: '16px' }}>
                 For full details, please visit our{' '}

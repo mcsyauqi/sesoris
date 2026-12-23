@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const alt = 'Sesoris - Hidup Lebih Teratur';
+export const alt = 'Sesoris - Home Organizers & Storage Solutions';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -39,7 +39,7 @@ export default function Image() {
             fontWeight: 400,
             letterSpacing: '0',
           }}>
-            Hidup Lebih Teratur
+            Home Organizers & Storage Solutions
           </div>
           <div style={{
             marginTop: '24px',

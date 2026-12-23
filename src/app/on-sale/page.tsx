@@ -7,14 +7,14 @@ import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
 export const metadata: Metadata = {
   title: 'Sale on Home Organizers & Storage',
-  description: 'Shop Sesoris sale items: discounted home organizers, storage solutions, kitchen racks and lifestyle essentials while current deals and stock last.',
+  description: 'When a Sesoris home organizer, storage solution or kitchen rack goes on sale, it shows up here with its original and reduced price side by side.',
   alternates: selfReferencingAlternates('/on-sale'),
   openGraph: {
     url: '/on-sale',
     type: 'website',
     siteName: 'Sesoris',
     title: 'Sale on Home Organizers & Storage | Sesoris',
-    description: 'Shop Sesoris sale items: discounted home organizers, storage solutions, kitchen racks and lifestyle essentials while current deals and stock last.',
+    description: 'When a Sesoris home organizer, storage solution or kitchen rack goes on sale, it shows up here with its original and reduced price side by side.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],
   },
 };
@@ -43,7 +43,7 @@ export default function OnSalePage() {
               SPECIAL SALE
             </h1>
         <p>
-            Up to 50% off on selected products!
+            Products with a reduced price show up here.
           </p>
       </div>
 

@@ -1,3 +1,5 @@
+import { products } from './products';
+
 export interface CategorySEOContent {
   seoTitle: string;
   seoDescription: string;
@@ -6,6 +8,15 @@ export interface CategorySEOContent {
   faqs: { question: string; answer: string }[];
   relatedCategories: string[];
 }
+
+// Counts and prices follow the catalog, so the Kitchen & Pantry copy cannot go stale.
+const facts = (list: typeof products) => {
+  const prices = list.map((p) => p.price);
+  return { count: list.length, range: `$${Math.min(...prices).toFixed(2)} to $${Math.max(...prices).toFixed(2)}` };
+};
+const kitchenProducts = products.filter((p) => p.category.slug === 'kitchen-dining');
+const kitchen = facts(kitchenProducts);
+const kitchenInStock = facts(kitchenProducts.filter((p) => p.inStock));
 
 /**
  * Category copy is written answer-first: the opening sentence of every section
@@ -56,8 +67,8 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "kitchen-dining": {
     "seoTitle": "Kitchen Organizers, Spice Racks & Bread Boxes",
-    "seoDescription": "Shop 54 spice racks, bread boxes, kitchen carts and cabinet organizers at Sesoris, priced $15.99 to $126.99. Every item ships from a US warehouse to US addres",
-    "intro": "Kitchen & Pantry at Sesoris is a collection of 54 spice racks, bread boxes, kitchen carts and cabinet organizers, priced from $15.99 to $126.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": `Shop ${kitchen.count} spice racks, bread boxes, kitchen carts and cabinet organizers at Sesoris, priced ${kitchen.range}. Every item ships from a US warehouse to US addresses.`,
+    "intro": `Kitchen & Pantry at Sesoris is a collection of ${kitchen.count} spice racks, bread boxes, kitchen carts and cabinet organizers, priced from ${kitchen.range}. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.`,
     "sections": [
       {
         "heading": "What is in the Kitchen & Pantry collection",
@@ -79,7 +90,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Kitchen & Pantry?",
-        "answer": "There are 54 products in stock in this collection right now, priced from $15.99 to $126.99."
+        "answer": `There are ${kitchenInStock.count} products in stock in this collection right now, priced from ${kitchenInStock.range}.`
       }
     ],
     "relatedCategories": [
