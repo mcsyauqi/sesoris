@@ -153,15 +153,6 @@
     "sheetRow": 729
   },
   {
-    "keyword": "bag in bag organizer",
-    "volume": 4400,
-    "category": "Bags & Pouches",
-    "intent": "Head",
-    "priority": "Tier 3",
-    "sheetTab": "Keyword Database",
-    "sheetRow": 129
-  },
-  {
     "keyword": "organizer laundry",
     "volume": 2900,
     "category": "Home Organization",

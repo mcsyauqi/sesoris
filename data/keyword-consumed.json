@@ -4114,5 +4114,18 @@
     "date": "2026-12-28",
     "status": "published",
     "note": "Created content/blog/kitchen-utensil-organizer-ideas.json (dated 2026-12-28). Hand-written by Claude Code (cycle #120 /cek-daily-artikel runway fill, generator paused by API spend cap). Images: Wikimedia Commons photos with visible credits and Sesoris branded graphics rendered with Playwright."
+  },
+  {
+    "keyword": "bag in bag organizer",
+    "volume": 4400,
+    "category": "Bags & Pouches",
+    "intent": "Head",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 129,
+    "slug": "bag-in-bag-organizer",
+    "date": "2026-12-29",
+    "status": "published",
+    "note": "Created content/blog/bag-in-bag-organizer.json (dated 2026-12-29). Hand-written by Claude Code (stok artikel Des 2026). Images: AI hero illustration, licensed or catalog photos with visible credits, and Sesoris branded graphics rendered with Playwright."
   }
 ]
