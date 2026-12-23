@@ -87,7 +87,7 @@ export default function SesorisVsMarketplacePage() {
           ['Use guides before buying', 'For storage and organizer products, measure the space first, define the category, and pick products based on function before style.'],
         ].map(([title, body]) => (
           <article key={title} style={{ background: 'white', border: '1px solid var(--line)', borderRadius: 'var(--radius-lg)', padding: '24px' }}>
-            <h2 style={{ color: 'var(--brand-deep)', fontSize: '22px', marginTop: 0 }}>{title}</h2>
+            <h2 style={{ color: 'var(--brand-deep)', fontSize: '22px', margin: '0 0 10px' }}>{title}</h2>
             <p style={{ color: 'var(--ink-2)', lineHeight: 1.75 }}>{body}</p>
           </article>
         ))}
