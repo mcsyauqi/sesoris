@@ -4426,5 +4426,18 @@
     "date": "2027-01-25",
     "status": "published",
     "note": "Created content/blog/boot-storage-ideas.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "backpack storage ideas",
+    "volume": null,
+    "category": "how-to and storage gaps",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 1079,
+    "slug": "backpack-storage-ideas",
+    "date": "2027-01-26",
+    "status": "published",
+    "note": "Created content/blog/backpack-storage-ideas.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-25, volume not measured. Images: real photos with visible credits (Sesoris catalog, or Wikimedia Commons CC0 for the vinyl hero) and Sesoris branded graphics, no AI images."
   }
 ]
