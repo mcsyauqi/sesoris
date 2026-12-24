@@ -4361,5 +4361,70 @@
     "date": "2027-01-20",
     "status": "published",
     "note": "Created content/blog/how-to-organize-tupperware.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "how to store potatoes and onions",
+    "volume": null,
+    "category": "how-to and storage gaps",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 1067,
+    "slug": "how-to-store-potatoes-and-onions",
+    "date": "2027-01-21",
+    "status": "published",
+    "note": "Created content/blog/how-to-store-potatoes-and-onions.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "how to organize a filing cabinet",
+    "volume": null,
+    "category": "how-to and storage gaps",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 1068,
+    "slug": "how-to-organize-a-filing-cabinet",
+    "date": "2027-01-22",
+    "status": "published",
+    "note": "Created content/blog/how-to-organize-a-filing-cabinet.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "watch storage ideas",
+    "volume": null,
+    "category": "how-to and storage gaps",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 1072,
+    "slug": "watch-storage-ideas",
+    "date": "2027-01-23",
+    "status": "published",
+    "note": "Created content/blog/watch-storage-ideas.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "how to store comforters",
+    "volume": null,
+    "category": "how-to and storage gaps",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 1077,
+    "slug": "how-to-store-comforters",
+    "date": "2027-01-24",
+    "status": "published",
+    "note": "Created content/blog/how-to-store-comforters.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "boot storage ideas",
+    "volume": null,
+    "category": "how-to and storage gaps",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 1078,
+    "slug": "boot-storage-ideas",
+    "date": "2027-01-25",
+    "status": "published",
+    "note": "Created content/blog/boot-storage-ideas.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
   }
 ]
