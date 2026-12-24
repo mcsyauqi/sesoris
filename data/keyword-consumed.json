@@ -4335,5 +4335,18 @@
     "date": "2027-01-18",
     "status": "published",
     "note": "Created content/blog/board-game-storage-ideas.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "coffee mug storage ideas",
+    "volume": null,
+    "category": "how-to and storage gaps",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 1075,
+    "slug": "coffee-mug-storage-ideas",
+    "date": "2027-01-19",
+    "status": "published",
+    "note": "Created content/blog/coffee-mug-storage-ideas.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
   }
 ]
