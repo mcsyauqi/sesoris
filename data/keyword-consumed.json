@@ -4465,5 +4465,18 @@
     "date": "2027-01-28",
     "status": "published",
     "note": "Created content/blog/hair-tool-storage-ideas.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-25, volume not measured. Images: real photos with visible credits (Sesoris catalog, or Wikimedia Commons CC0 for the vinyl hero) and Sesoris branded graphics, no AI images."
+  },
+  {
+    "keyword": "how to store coffee beans",
+    "volume": null,
+    "category": "how-to and storage gaps",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 1082,
+    "slug": "how-to-store-coffee-beans",
+    "date": "2027-01-29",
+    "status": "published",
+    "note": "Created content/blog/how-to-store-coffee-beans.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-25, volume not measured. Images: real photos with visible credits (Sesoris catalog, or Wikimedia Commons CC0 for the vinyl hero) and Sesoris branded graphics, no AI images."
   }
 ]
