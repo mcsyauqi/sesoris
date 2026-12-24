@@ -4153,5 +4153,83 @@
     "date": "2026-12-31",
     "status": "published",
     "note": "Created content/blog/built-in-wall-shelf-ideas.json (dated 2026-12-31). Hand-written by Claude Code (stok artikel Des 2026). Images: AI hero illustration, licensed or catalog photos with visible credits, and Sesoris branded graphics rendered with Playwright."
+  },
+  {
+    "keyword": "organizer laundry",
+    "volume": 2900,
+    "category": "",
+    "intent": "",
+    "priority": "",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 287,
+    "slug": "laundry-organizer",
+    "date": "2027-01-01",
+    "status": "published",
+    "note": "Already covered by content/blog/laundry-organizer.json (dated 2027-01-01). Moved out of the queue so the generator does not write it twice."
+  },
+  {
+    "keyword": "bike storage",
+    "volume": 8100,
+    "category": "",
+    "intent": "",
+    "priority": "",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 334,
+    "slug": "bike-storage",
+    "date": "2027-01-06",
+    "status": "published",
+    "note": "Created content/blog/bike-storage.json. Hand-written by Claude Code (stok artikel Jan 2027). Images: AI hero illustration, licensed or catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "indian pantry organization ideas",
+    "volume": 30,
+    "category": "pantry organization ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 951,
+    "slug": "indian-pantry-organization-ideas",
+    "date": "2027-01-07",
+    "status": "published",
+    "note": "Created content/blog/indian-pantry-organization-ideas.json. Hand-written by Claude Code (stok artikel Jan 2027). Images: AI hero illustration, licensed or catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "garage attic storage solutions",
+    "volume": 30,
+    "category": "garage storage solutions",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 989,
+    "slug": "garage-attic-storage-solutions",
+    "date": "2027-01-08",
+    "status": "published",
+    "note": "Created content/blog/garage-attic-storage-solutions.json. Hand-written by Claude Code (stok artikel Jan 2027). Images: AI hero illustration, licensed or catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "wall shelf hanging ideas",
+    "volume": 40,
+    "category": "wall shelf ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 914,
+    "slug": "wall-shelf-hanging-ideas",
+    "date": "2027-01-09",
+    "status": "published",
+    "note": "Created content/blog/wall-shelf-hanging-ideas.json. Hand-written by Claude Code (stok artikel Jan 2027). Images: AI hero illustration, licensed or catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "shoe storage box ideas",
+    "volume": 70,
+    "category": "shoe storage ideas",
+    "intent": "Long-tail",
+    "priority": "Tier 3",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 801,
+    "slug": "shoe-storage-box-ideas",
+    "date": "2027-01-10",
+    "status": "published",
+    "note": "Created content/blog/shoe-storage-box-ideas.json. Hand-written by Claude Code (stok artikel Jan 2027). Images: AI hero illustration, licensed or catalog photos with visible credits, and Sesoris branded graphics."
   }
 ]

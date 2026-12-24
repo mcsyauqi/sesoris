@@ -153,15 +153,6 @@
     "sheetRow": 729
   },
   {
-    "keyword": "organizer laundry",
-    "volume": 2900,
-    "category": "Home Organization",
-    "intent": "Long-tail",
-    "priority": "Tier 3",
-    "sheetTab": "Keyword Database",
-    "sheetRow": 287
-  },
-  {
     "keyword": "cable organizer bag",
     "volume": 390,
     "category": "Bags & Pouches",
@@ -376,15 +367,6 @@
     "priority": "Tier 3",
     "sheetTab": "Keyword Database",
     "sheetRow": 910
-  },
-  {
-    "keyword": "wall shelf hanging ideas",
-    "volume": 40,
-    "category": "wall shelf ideas",
-    "intent": "Long-tail",
-    "priority": "Tier 3",
-    "sheetTab": "Keyword Database",
-    "sheetRow": 914
   },
   {
     "keyword": "affordable garage storage solutions",
