@@ -4348,5 +4348,18 @@
     "date": "2027-01-19",
     "status": "published",
     "note": "Created content/blog/coffee-mug-storage-ideas.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "how to organize tupperware",
+    "volume": null,
+    "category": "how-to and storage gaps",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 1076,
+    "slug": "how-to-organize-tupperware",
+    "date": "2027-01-20",
+    "status": "published",
+    "note": "Created content/blog/how-to-organize-tupperware.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
   }
 ]
