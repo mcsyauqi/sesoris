@@ -4296,5 +4296,18 @@
     "date": "2027-01-15",
     "status": "published",
     "note": "Created content/blog/how-to-dry-clothes-indoors.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
+  },
+  {
+    "keyword": "how to store sweaters",
+    "volume": null,
+    "category": "how-to and storage gaps",
+    "intent": "Body",
+    "priority": "Tier 2",
+    "sheetTab": "Keyword Database",
+    "sheetRow": 1073,
+    "slug": "how-to-store-sweaters",
+    "date": "2027-01-16",
+    "status": "published",
+    "note": "Created content/blog/how-to-store-sweaters.json. Hand-written by Claude Code (stok artikel Jan 2027). Keyword from WebSearch research 2026-12-24, volume not measured. Images: AI hero illustration, catalog photos with visible credits, and Sesoris branded graphics."
   }
 ]
