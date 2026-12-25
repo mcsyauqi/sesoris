@@ -106,5 +106,8 @@
     "Write names next to tasks, match jobs to ability, rotate the least popular ones and review the plan together once a month.",
     "## Final Thoughts",
     "A cleaning organization schedule takes the guesswork out of housework. Start with a short daily reset, add a weekly session or a zone per day, then give monthly and seasonal tasks a fixed date. Store supplies where each job happens, keep chemicals safely stored and follow product labels. Review the plan every month, and let it change as your home does."
-  ]
+  ],
+  "productPicks": {
+    "skip": "A cleaning schedule, not a storage decision; no cleaning tools in the catalog."
+  }
 }

@@ -184,5 +184,14 @@
     "Ready to find the right products to bring your closet organization vision to life? Explore the full range of home organization solutions at [Sesoris](https://www.sesoris.com) and check out our [best sellers](https://www.sesoris.com/best-sellers) for the most popular storage picks. You can also browse [new arrivals](https://www.sesoris.com/new-arrivals) for the latest additions to our home organization lineup. Live More Organized starts right here."
   ],
   "imageCaption": "A compact closet with shelves, folded clothing and clearly separated storage bins.",
-  "dateModified": "2026-10-26"
+  "dateModified": "2026-10-26",
+  "productPicks": {
+    "section": 5,
+    "products": [
+      "freestanding-garment-rack-shelves-white",
+      "over-the-door-shoe-organizer-24-pocket",
+      "closet-organizer-acrylic-shelf-dividers-12-pack"
+    ],
+    "why": "A freestanding rack, clear door pockets, and dividers each add space where a small closet has none."
+  }
 }

@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import type { ProductPicks } from '@/lib/article-products';
 import { resolveAuthor, toPostAuthorRef, type PostAuthorRef } from '@/data/authors';
 
 export interface BlogPost {
@@ -16,6 +17,8 @@ export interface BlogPost {
   readTime: string;
   author: PostAuthorRef;
   content: string[];
+  /** Catalog products shown in the body, or a skip reason. Required on every live article. */
+  productPicks?: ProductPicks;
   retired?: boolean;
   redirectTo?: string;
 }

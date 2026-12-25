@@ -5,6 +5,9 @@ import { notFound, redirect, permanentRedirect } from 'next/navigation';
 import { Metadata } from 'next';
 import { getPostBySlug, getAllPosts, findClosestSlug, getBlogSeoTitle, getRelatedPosts, getArchiveDeepLinks } from '@/lib/blog';
 import { getShopLinksForPost } from '@/lib/shopLinks';
+import { resolveArticleProducts } from '@/lib/article-products';
+import { ArticleProducts } from '@/components/blog/ArticleProducts';
+import { ArticleToc, type TocItem } from '@/components/blog/ArticleToc';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
 import { seoDescription } from '@/lib/utils';
 import { NewsletterForm } from '@/components/layout/NewsletterForm';
@@ -170,6 +173,18 @@ function headingAnchor(text: string): string {
   return text.toLowerCase().replace(/[^a-z0-9\s]/g, '').replace(/\s+/g, '-');
 }
 
+/** Heading ids in document order; a repeated heading gets -2, -3. TOC and body each walk the same order. */
+function headingIds(): (text: string) => string {
+  const used = new Set<string>();
+  return (text) => {
+    const base = headingAnchor(text) || 'section';
+    let id = base;
+    for (let n = 2; used.has(id); n++) id = `${base}-${n}`;
+    used.add(id);
+    return id;
+  };
+}
+
 /**
  * Collect the answer blocks that follow a question at `start`. The first block is the
  * answer (the same one the JSON-LD uses). Further blocks join it while another question
@@ -192,16 +207,24 @@ function collectFaqAnswer(content: string[], start: number, inFaqSection: boolea
   return { blocks: content.slice(start, end).filter((b) => b.trim() !== ''), next: end };
 }
 
-function renderContentBlocks(rawContent: string[]): React.ReactNode[] {
+function renderContentBlocks(
+  rawContent: string[],
+  /** Rendered once, at the end of the nth H2 section (1-based). */
+  insert?: { section: number; node: React.ReactNode },
+): React.ReactNode[] {
   const content = flattenContentBlocks(rawContent);
   const elements: React.ReactNode[] = [];
   let i = 0;
   let inFaqSection = false;
+  let h2Count = 0;
+  const nextId = headingIds();
 
   while (i < content.length) {
     const line = content[i];
 
     if (line.startsWith('## ')) {
+      if (insert && h2Count === insert.section) elements.push(insert.node);
+      h2Count++;
       inFaqSection = FAQ_H2.test(plainText(line.split('\n')[0]));
     }
 
@@ -216,7 +239,7 @@ function renderContentBlocks(rawContent: string[]): React.ReactNode[] {
           : qLine.replace(/^###\s+/, '');
         const { blocks, next } = collectFaqAnswer(content, i + 1, inFaqSection);
         items.push(
-          <details key={`faq-${i}`} className="faq-item blog-faq-item" id={isGenerated ? undefined : headingAnchor(question)}>
+          <details key={`faq-${i}`} className="faq-item blog-faq-item" id={isGenerated ? undefined : nextId(question)}>
             <summary>
               <span>{renderInline(question, `fq${i}-`)}</span>
               <Plus aria-hidden="true" />
@@ -234,7 +257,7 @@ function renderContentBlocks(rawContent: string[]): React.ReactNode[] {
     if (line.startsWith('## ')) {
       // Only treat the FIRST line as the heading; never absorb body text into heading.
       const headingText = line.split('\n')[0].replace('## ', '');
-      const headingId = headingText.toLowerCase().replace(/[^a-z0-9\s]/g, '').replace(/\s+/g, '-');
+      const headingId = nextId(headingText);
       elements.push(
         <h2 key={i} id={headingId} style={{
           fontSize: 'clamp(1.5rem, 1.3rem + 0.8vw, 1.875rem)',
@@ -255,7 +278,7 @@ function renderContentBlocks(rawContent: string[]): React.ReactNode[] {
     // H3 heading
     if (line.startsWith('### ')) {
       elements.push(
-        <h3 key={i} style={{
+        <h3 key={i} id={nextId(line.split('\n')[0].replace('### ', ''))} style={{
           fontSize: '20px',
           fontWeight: 650,
           color: 'var(--ink)',
@@ -558,12 +581,14 @@ function renderContentBlocks(rawContent: string[]): React.ReactNode[] {
     i++;
   }
 
+  if (insert && h2Count <= insert.section) elements.push(insert.node);
   return elements;
 }
 
 // --- Table of Contents ---
 
-function generateTOC(content: string[]): { text: string; id: string; level: number }[] {
+function generateTOC(content: string[]): TocItem[] {
+  const nextId = headingIds();
   return flattenContentBlocks(content)
     .filter((line) => line.startsWith('## ') || line.startsWith('### '))
     .map((line) => {
@@ -571,8 +596,7 @@ function generateTOC(content: string[]): { text: string; id: string; level: numb
       // Take only the first line of the heading (in case any single-block ## still has trailing text)
       const headingLine = line.split('\n')[0];
       const text = headingLine.replace(/^#{2,3}\s/, '');
-      const id = text.toLowerCase().replace(/[^a-z0-9\s]/g, '').replace(/\s+/g, '-');
-      return { text, id, level };
+      return { text: plainText(text), id: nextId(text), level };
     });
 }
 
@@ -642,7 +666,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   }
 
   const toc = generateTOC(post.content);
-  const contentBlocks = renderContentBlocks(post.content);
+  const hasToc = toc.length > 3;
+  const picks = resolveArticleProducts(post.productPicks);
+  const contentBlocks = renderContentBlocks(post.content, picks ? {
+    section: picks.section,
+    node: <ArticleProducts key="article-products" why={picks.why} items={picks.items} />,
+  } : undefined);
   // Related posts: slug-seeded rotation across the whole archive so internal
   // links are distributed evenly (fixes 89% orphaned posts -> 0%, which was
   // causing GSC "Discovered - currently not indexed"). 2026-06-04.
@@ -650,7 +679,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   // Extra deep-link block targeting a different archive slice, multiplying
   // inbound internal links to older/deep posts.
   const archiveDeepLinks = getArchiveDeepLinks(post, 8);
-  const shopLinks = getShopLinksForPost(post, 2);
+  const shopLinks = getShopLinksForPost(post, picks?.items);
   const revisionMarker = {
     'kitchen-bakers-rack-ideas': 'sesoris-20261119-9181b5c-rack-qa-v1',
     'holiday-decoration-storage-hacks': 'sesoris-20261117-holiday-safety-v1',
@@ -882,7 +911,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </div>
       </div>
 
-      <article>
+      <article className={hasToc ? 'has-toc' : undefined}>
         {/* Header */}
         <header className="article-head">
           <div className="article-measure">
@@ -929,39 +958,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
         <div className="container">
           <div className="article-measure">
-            <div data-revision-marker={revisionMarker} data-article-content={post.slug} style={{ padding: '40px 0 48px' }}>
+            <div data-revision-marker={revisionMarker} data-article-content={post.slug} style={{ position: 'relative', padding: '40px 0 48px' }}>
             {contentBlocks.slice(0, 1)}
             {/* Table of Contents follows the answer-first opening. */}
-            {toc.length > 3 && (
-              <nav aria-label="Table of contents" style={{
-                background: 'var(--surface-2)',
-                borderRadius: 'var(--radius-lg)',
-                padding: '24px 28px',
-                margin: '40px 0',
-              }}>
-                <div style={{ fontWeight: 650, fontSize: '16px', color: 'var(--ink)', marginBottom: '14px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                  <BookOpen style={{ width: '16px', height: '16px' }} />
-                  Table of Contents
-                </div>
-                <ol style={{ listStyle: 'none', padding: 0, margin: 0, counterReset: 'toc' }}>
-                  {toc.map((item, idx) => (
-                    <li key={idx} style={{
-                      marginBottom: '6px',
-                      paddingLeft: item.level === 3 ? '20px' : '0',
-                    }}>
-                      <a href={`#${item.id}`} className="toc-link" style={{
-                        color: item.level === 2 ? 'var(--ink-2)' : 'var(--ink-muted)',
-                        fontSize: item.level === 2 ? '15px' : '14px',
-                        fontWeight: item.level === 2 ? 500 : 400,
-                        lineHeight: 1.6,
-                      }}>
-                        {item.text}
-                      </a>
-                    </li>
-                  ))}
-                </ol>
-              </nav>
-            )}
+            {hasToc && <ArticleToc items={toc} />}
 
               {contentBlocks.slice(1)}
             </div>
@@ -986,7 +986,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               </div>
             </aside>
 
-            {/* Shop the Solution — links this article to real product/category pages */}
+            {/* Collection links. The products themselves sit inside the article body (ArticleProducts). */}
             <div style={{
               background: 'var(--brand-tint)',
               borderRadius: 'var(--radius-lg)',
@@ -994,27 +994,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               marginBottom: '48px',
             }}>
               <h3 style={{ fontSize: '22px', fontWeight: 700, color: 'var(--ink)', marginBottom: '18px' }}>
-                Shop the solution
+                {picks ? 'Shop the solution' : 'Browse our collections'}
               </h3>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(180px, 1fr))', gap: '16px', marginBottom: '16px' }}>
-                {shopLinks.products.map((product) => (
-                  <Link key={product.slug} href={`/product/${product.slug}`} style={{ textDecoration: 'none' }}>
-                    <div style={{ borderRadius: 'var(--radius)', overflow: 'hidden', background: '#fff' }}>
-                      <div style={{ position: 'relative', aspectRatio: '1/1' }}>
-                        <Image src={product.images[0]?.url} alt={product.images[0]?.alt ?? product.name} fill sizes="180px" style={{ objectFit: 'contain', padding: '8%' }} />
-                      </div>
-                      <div style={{ padding: '10px 12px' }}>
-                        <div style={{ fontSize: '13px', fontWeight: 600, color: 'var(--ink)', lineHeight: 1.4, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
-                          {product.name}
-                        </div>
-                        <div style={{ fontSize: '14px', color: 'var(--ink)', fontWeight: 700, marginTop: '4px' }}>
-                          ${product.price.toFixed(2)}
-                        </div>
-                      </div>
-                    </div>
-                  </Link>
-                ))}
-              </div>
               <Link href={`/category/${shopLinks.categorySlug}`} className="text-link">
                 Browse all {shopLinks.categoryName}
                 <ArrowRight aria-hidden />

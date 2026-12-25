@@ -143,5 +143,8 @@
     "The durable wins come from one simple pattern: choose the object that changes most often, pair it with the right tracker, and build the routine around that single constraint. Every room follows the same logic, scaled appropriately, rather than requiring a unique rigid system per category.",
     "Consistency beats sophistication every time. A five-minute daily check completed reliably will outperform a fifteen-minute weekly routine with elaborate automation that nobody maintains. Invest the extra minutes in maintenance rather than buying devices that will outlive their usefulness within a year.",
     "With the right foundation, smart tools reduce the cognitive load of maintaining order while increasing the daily value each room delivers. The household emerges from repeated practice with fewer complaints, less clutter buildup, and a satisfaction that comes from knowing the home works better than before any attempt at organization began."
-  ]
+  ],
+  "productPicks": {
+    "skip": "Smart home sensors and apps: not sold here."
+  }
 }

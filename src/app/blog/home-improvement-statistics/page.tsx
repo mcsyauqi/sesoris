@@ -4,6 +4,8 @@ import Link from 'next/link';
 import { Home, ChevronRight, ArrowLeft } from 'lucide-react';
 import { Metadata } from 'next';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
+import { withHeadingIds } from '@/lib/stat-toc';
+import { ArticleToc } from '@/components/blog/ArticleToc';
 import { DEFAULT_AUTHOR, authorUrl } from '@/data/authors';
 import './stats.css';
 
@@ -52,7 +54,8 @@ export function generateMetadata(): Metadata {
 }
 
 export default function HomeImprovementStatisticsPage() {
-  const { meta, html } = load();
+  const { meta, html: source } = load();
+  const { html, toc } = withHeadingIds(source);
   const author = DEFAULT_AUTHOR;
   return (
     <>
@@ -72,7 +75,7 @@ export default function HomeImprovementStatisticsPage() {
         </div>
       </div>
 
-      <article>
+      <article className="has-toc">
         <header className="article-head">
           <div className="article-measure">
             <span className="text-link" style={{ fontSize: '14px' }}>Data &amp; Research</span>
@@ -96,7 +99,10 @@ export default function HomeImprovementStatisticsPage() {
 
         <div className="container">
           <div className="article-measure">
-            <div className="stat-page" style={{ padding: '32px 0 48px' }} dangerouslySetInnerHTML={{ __html: html }} />
+            <div style={{ position: 'relative' }}>
+              <ArticleToc items={toc} />
+              <div className="stat-page" style={{ padding: '32px 0 48px' }} dangerouslySetInnerHTML={{ __html: html }} />
+            </div>
 
             <div style={{ paddingBottom: '48px', borderTop: '1px solid var(--line)', paddingTop: '24px' }}>
               <Link href="/blog" className="text-link">

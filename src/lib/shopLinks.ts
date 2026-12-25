@@ -1,4 +1,4 @@
-import { categories, getProductsByCategory } from '@/data/products';
+import { categories } from '@/data/products';
 import type { BlogPost } from '@/lib/blog';
 import type { Product } from '@/types';
 
@@ -25,16 +25,17 @@ function slugSeed(slug: string): number {
 
 export function getShopLinksForPost(
   post: BlogPost,
-  productCount = 2,
+  /** Products shown in the article body; their categories lead when present. */
+  picks: Product[] = [],
   secondaryCount = 2,
 ): {
   categorySlug: string;
   categoryName: string;
-  products: Product[];
   secondaryCategories: { slug: string; name: string }[];
 } {
   const haystack = `${post.title} ${post.excerpt} ${post.content.join(' ')}`.toLowerCase();
 
+  const pickSlugs = [...new Set(picks.map((p) => p.category.slug))];
   const allSlugs = Object.keys(CATEGORY_KEYWORDS);
   const scored = allSlugs.map((slug) => ({
     slug,
@@ -49,6 +50,8 @@ export function getShopLinksForPost(
       bestSlug = entry.slug;
     }
   }
+
+  if (pickSlugs.length > 0) bestSlug = pickSlugs[0];
 
   if (!bestSlug) {
     bestSlug = allSlugs[slugSeed(post.slug) % allSlugs.length];
@@ -68,18 +71,17 @@ export function getShopLinksForPost(
     .filter((entry) => entry.slug !== bestSlug)
     .sort((a, b) => (b.score - a.score) || ((slugSeed(a.slug) + seed) % 97) - ((slugSeed(b.slug) + seed) % 97));
 
-  const secondaryCategories = secondaryPool.slice(0, Math.max(0, secondaryCount)).map((entry) => {
-    const cat = categories.find((c) => c.slug === entry.slug);
-    return { slug: entry.slug, name: cat?.name ?? entry.slug };
+  const secondarySlugs = [...new Set([...pickSlugs.slice(1), ...secondaryPool.map((entry) => entry.slug)])];
+  const secondaryCategories = secondarySlugs.slice(0, Math.max(0, secondaryCount)).map((slug) => {
+    const cat = categories.find((c) => c.slug === slug);
+    return { slug, name: cat?.name ?? slug };
   });
 
   const category = categories.find((c) => c.slug === bestSlug);
-  const products = getProductsByCategory(bestSlug).slice(0, productCount);
 
   return {
     categorySlug: bestSlug,
     categoryName: category?.name ?? bestSlug,
-    products,
     secondaryCategories,
   };
 }

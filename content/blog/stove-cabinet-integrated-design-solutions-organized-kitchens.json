@@ -118,5 +118,8 @@
     "Maintain at least 6 inches clearance on sides and 24 inches above the cooking surface. Check local building codes and manufacturer specifications for exact requirements in your area.",
     "**Q: Are stove cabinets safe for rental properties?**",
     "Yes, when properly installed and maintained. Portable options work well for rentals, offering flexibility while maintaining safety standards. Always ensure compliance with local rental property regulations."
-  ]
+  ],
+  "productPicks": {
+    "skip": "Stove cabinets: not sold here."
+  }
 }

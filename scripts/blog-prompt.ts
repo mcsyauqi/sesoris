@@ -1,6 +1,7 @@
 // Shared blog article prompt builder for rich content generation
 import fs from 'fs';
 import path from 'path';
+import { getCatalogContext, PRODUCT_PICK_RULES } from './product-picks';
 
 const blogDir = path.join(process.cwd(), 'content', 'blog');
 
@@ -148,6 +149,14 @@ Also add 1-2 "Related Articles" boxes between sections.
 
 ${internalLinks}
 
+PRODUCTS FROM OUR SHOP (REQUIRED, the "product_picks" field):
+The site renders these as product cards with the real photo, name and price inside the article. Do not describe
+them again in "content" and never write a "Related Products" section or a product price there.
+${PRODUCT_PICK_RULES}
+
+CATALOG, in stock only (slug | name | category):
+${getCatalogContext()}
+
 EXISTING ARTICLES (do not duplicate topics):
 ${existingTitles || 'No articles yet.'}
 
@@ -158,6 +167,7 @@ RESPOND ONLY in JSON format (without markdown code block):
   "excerpt": "Meta description in 1-2 sentences, max 160 characters",
   "category": "Tips & Tricks or Tutorial or Inspiration or Lifestyle or Review",
   "readTime": "X min read",
+  "product_picks": { "section": "exact text of one H2 heading", "products": ["catalog-slug", "catalog-slug"], "why": "One sentence on why they fit this topic" },
   "image_prompts": [
     {
       "filename": "hero",

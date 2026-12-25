@@ -9,6 +9,8 @@ import { scrubBrandsFromCaption, scrubBrandsFromImageLines } from './brand-scrub
 // Article quality gate (2026-10-09). Same module the pre-publish guard runs, so
 // a pass here is a pass there. See scripts/article-quality.mjs.
 import { checkArticle } from './article-quality.mjs';
+import { ensureProductPicks } from './product-picks';
+import type { ProductPicks } from '../src/lib/article-products';
 
 // DRY_RUN=1: generate and gate one article without touching the keyword queue,
 // the ledger, or content/blog. Used by the workflow_dispatch dry_run input to
@@ -234,32 +236,6 @@ function getNextKeyword(): { keyword: QueuedKeyword; slug: string; putback: (sta
   return { keyword: consumed, slug, putback };
 }
 
-
-const productLinkSuggestions = [
-  { match: /(desk|office|workspace|meja|lamp|charging|wireless)/i, links: ['[Stackable Storage Bins, 24 Pack](/product/stackable-storage-bins-24-pack)', '[Slide-Out Cabinet Drawer, Black Steel](/product/slide-out-cabinet-drawer-black)', '[Home & Decor collection](/category/home-living)'] },
-  { match: /(dish|rack|kitchen|dapur|pantry|container|food|meal|cook)/i, links: ['[Pull-Out Cabinet Organizer, 14 in. Wide](/product/pull-out-cabinet-organizer-14-inch)', '[Over-the-Door Pantry Organizer, 8 Tier](/product/over-the-door-pantry-organizer-8-tier)', '[Kitchen & Dining collection](/category/kitchen-dining)'] },
-  { match: /(storage|box|organizer|declutter|home|shelf|rak|closet|room)/i, links: ['[Stackable Storage Bins, 24 Pack](/product/stackable-storage-bins-24-pack)', '[Pull-Out Cabinet Organizer, 17 in. Wide](/product/pull-out-cabinet-organizer-17-inch)', '[Home & Decor collection](/category/home-living)'] },
-  { match: /(travel|pouch|bag|packing|outdoor|trip)/i, links: ['[Packing Cubes, 9-Piece Set](/product/packing-cubes-9-piece-set)', '[Large Travel Makeup Bag](/product/travel-makeup-bag-large)', '[Travel & Outdoor collection](/category/outdoor-travel)'] },
-  { match: /(self care|wellness|aroma|bath|beauty|skincare|diffuser)/i, links: ['[Corner Shower Caddy, Stainless Steel](/product/corner-shower-caddy-silver)', '[Aluminum Makeup Train Case with Mirror](/product/aluminum-makeup-train-case)', '[Bags & Pouches collection](/category/bags-pouches)'] },
-];
-
-function buildRelatedProductBlock(slug: string, title: string, category: string): string[] {
-  const haystack = `${slug} ${title} ${category}`;
-  const picked = productLinkSuggestions.find((item) => item.match.test(haystack)) ?? productLinkSuggestions[2];
-  return [
-    '## Related Products from Sesoris',
-    `If you want to turn this guide into a real setup, start with ${picked.links[0]} and ${picked.links[1]}. For broader options, browse the ${picked.links[2]} so the article journey does not stop at reading only.`,
-    `Our practical rule: choose one product that solves the main clutter problem first, then add supporting organizers only when the daily workflow is already clear. This keeps the shopping path useful, not pushy.`,
-  ];
-}
-
-function injectRelatedProductLinks(content: string[], slug: string, title: string, category: string): string[] {
-  if (content.some((line) => line.includes('/product/'))) return content;
-  const insertAt = content.findIndex((line) => line.startsWith('## Frequently Asked Questions') || line.startsWith('## FAQ'));
-  const block = buildRelatedProductBlock(slug, title, category);
-  if (insertAt >= 0) return [...content.slice(0, insertAt), ...block, ...content.slice(insertAt)];
-  return [...content, ...block];
-}
 
 const topicsByDay: Record<number, string> = {
   0: 'lifestyle',        // Sunday
@@ -693,8 +669,6 @@ TOPIC CONTEXT:
     for (const change of scrubbed) console.log(`    ${change}`);
   }
 
-  contentArray = injectRelatedProductLinks(contentArray, generated.slug, generated.title, generated.category);
-
   const post = {
     slug: generated.slug,
     title: generated.title,
@@ -706,6 +680,7 @@ TOPIC CONTEXT:
     readTime: generated.readTime,
     author,
     content: contentArray as string[],
+    productPicks: undefined as ProductPicks | undefined,
   };
 
   // QUALITY GATE (2026-10-09). The prompt asks for 2,000+ words, 4+ images,
@@ -741,6 +716,15 @@ TOPIC CONTEXT:
   const finalIdHits = (finalText.match(ID_FUNCTION_WORDS) || []).length;
   if ((finalIdHits / Math.max(1, finalText.split(/\s+/).length)) * 1000 > 1) {
     verdict = { ...verdict, pass: false, failures: [...verdict.failures, 'language drifted during repair'] };
+  }
+  // PRODUCT GATE (2026-12-25): every article shows 2-4 real, in-stock catalog products that fit
+  // its topic, or records why none does. Runs after the repairs because they can move headings.
+  if (verdict.pass) {
+    try {
+      post.productPicks = await ensureProductPicks(client, 'claude-sonnet-4-6', post, generated.product_picks);
+    } catch (err) {
+      verdict = { ...verdict, pass: false, failures: [...verdict.failures, (err as Error).message.slice(0, 300)] };
+    }
   }
   if (!verdict.pass) {
     // Do not leave the rejected article's images behind for `git add public/images/blog/`.

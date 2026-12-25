@@ -24,6 +24,17 @@
 6. Verify the canonical domain with a cache-busting query. Require HTTP 200, the expected revision marker or content, the correct final URL, and valid rendered output before reporting completion.
 7. Treat `https://www.sesoris.com` as production truth. A successful GitHub push or a ready Vercel observer alone is not completion proof.
 
+## Products inside articles (hard rule, Syauqi 2026-12-25)
+
+- Every article in `content/blog` carries `productPicks`: `{ "section": n, "products": [2-4 slugs], "why": "one sentence" }`, or `{ "skip": "reason" }` when nothing in the catalog honestly fits. `section` = the nth H2; the cards render at the end of that section, in the body.
+- Judge the fit by use, not by shared words. In stock only. Store slugs only: name, photo and price come from `src/data/products.ts` on render. Never paste product cards, prices or a "Related Products" text section into `content`.
+- Gate: `npx tsx scripts/check-article-products.ts` (`--list` prints article, products and reason). It also runs inside `check-scheduled-publishing.mjs`. Rules live in `src/lib/article-products.ts`; the generators choose through `scripts/product-picks.ts`.
+- When a product goes out of stock its card disappears by itself and the gate prints a warning: pick a replacement.
+
+## Table of contents (hard rule, Syauqi 2026-12-25)
+
+- Every article type uses `src/components/blog/ArticleToc.tsx`: sticky left column from 1100px, panel in the text on phones, and the section being read is marked with `aria-current="true"`. A new article template must use it too (`has-toc` on `<article>`; ready-made HTML goes through `withHeadingIds`).
+
 ## Daily cap (hard rule, Syauqi 2026-10-19)
 
 - Maximum 3 articles per publish date (`date` field, non-retired). Normal day = 1-3 from the cron; never stack hand-written or Trello articles on a date that already has 3.

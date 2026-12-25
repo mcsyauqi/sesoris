@@ -4,6 +4,7 @@ import path from 'path';
 import { getBoardCards, moveCardToList, addComment, addAttachment, type TrelloCard } from './trello-client';
 import { authors } from './authors';
 import { buildRichContentPrompt } from './blog-prompt';
+import { ensureProductPicks } from './product-picks';
 import { generateArticleImages } from './generate-image';
 // Brand-caption scrub, shared with generate-blog-post.ts (cycle #66).
 import { scrubBrandsFromCaption, scrubBrandsFromImageLines } from './brand-scrub';
@@ -163,6 +164,7 @@ async function processContentTask(card: TrelloCard): Promise<{ url: string; titl
     readTime: generated.readTime,
     author,
     content: contentArray,
+    productPicks: await ensureProductPicks(client, 'claude-sonnet-4-6', { title: generated.title, content: contentArray }, generated.product_picks),
   };
 
   fs.writeFileSync(filePath, JSON.stringify(post, null, 2), 'utf-8');
