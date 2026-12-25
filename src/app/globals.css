@@ -3705,6 +3705,10 @@ footer :focus-visible,
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.article-products .pcard-name {
+  -webkit-line-clamp: 3;
+}
+
 .article-products .pcard-media,
 .article-products .pcard:hover .pcard-media {
   background: #fff;
@@ -3739,10 +3743,6 @@ footer :focus-visible,
   .article-products .pcard-body {
     min-width: 0;
     padding-top: 0;
-  }
-
-  .article-products .pcard-name {
-    -webkit-line-clamp: 3;
   }
 }
 
