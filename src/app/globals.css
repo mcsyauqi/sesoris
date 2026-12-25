@@ -3847,3 +3847,17 @@ footer :focus-visible,
     font-size: 13px;
   }
 }
+
+/* Short messages (empty cart, wishlist, order placed, 404) stand in the middle of the band, and closing copy is one centered column. */
+.page-band:is(.is-tall, .is-404) {
+  text-align: center;
+}
+.page-band:is(.is-tall, .is-404) :is(h1, p) {
+  margin-inline: auto;
+}
+.page-band.is-404 div:has(> .btn) {
+  justify-content: center;
+}
+.container.seo-copy {
+  max-width: calc(860px + 2 * var(--gut));
+}

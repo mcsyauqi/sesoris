@@ -48,14 +48,14 @@ export default function OnSalePage() {
       </div>
 
       <div className="container" style={{ paddingBlock: '48px 80px' }}>
-        <div className="grid-products is-five">
-          {saleProducts.length === 0 && <p style={{ color: 'var(--ink-muted)', gridColumn: '1 / -1' }}>Nothing is on sale right now. <Link href="/shop" style={{ color: 'var(--brand)' }}>Browse all products</Link>.</p>}
-          {saleProducts.map((product, index) => <ProductCard key={product.id} product={product} priority={index < 2} />)}
-        </div>
-
-        {saleProducts.length === 0 && (
-          <div style={{ textAlign: 'center', padding: '60px 20px' }}>
-            <p style={{ color: 'var(--ink-muted)' }}>No products on sale right now. Stay tuned for upcoming deals!</p>
+        {saleProducts.length === 0 ? (
+          <div style={{ textAlign: 'center', padding: '24px 0' }}>
+            <p style={{ color: 'var(--ink-2)', marginBottom: '20px' }}>Nothing is on sale right now. Stay tuned for upcoming deals!</p>
+            <Link href="/shop" className="btn btn-primary">Browse all products</Link>
+          </div>
+        ) : (
+          <div className="grid-products is-five">
+            {saleProducts.map((product, index) => <ProductCard key={product.id} product={product} priority={index < 2} />)}
           </div>
         )}
       </div>
