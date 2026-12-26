@@ -35,6 +35,7 @@
     "",
     "## Building the Foundation Before Adding Devices",
     "Before selecting a smart plug, scanner, or app workflow, inventory the physical objects that actually move through the space. Most failed smart setups ignore this step and spend money on sensors for items that never change position.",
+    "![Three-step staircase graphic for smart home organization: declutter first, then zones and labels, then one device that solves a real problem](/images/blog/smart-home-organization-order-steps.webp)",
     "Start with three measurements. Width, depth, and how long something stays in a given zone count toward planning. A hallway cabinet intended to hold ten bags of rice looks different than a snack station meant to hold six jars. The cabinet needs deeper shelves; the snack station needs shorter rows.",
     "Map each object to a single controlling zone. Common failures happen when a planner assigns one item to two zones at once, causing the app to send conflicting reminders. Each object should report to one zone so reminders stay unambiguous.",
     "Identify the one property that changes most often in your zone. For the entryway, that is number of bags entering or leaving. For the kitchen, it is food rotation frequency. For the bedroom, it is laundry load completion. The frequency of change predicts which app feature matters most and which features are wasted complexity.",
