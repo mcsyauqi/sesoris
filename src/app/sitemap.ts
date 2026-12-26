@@ -144,7 +144,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // tools kept live per user strategy decision)
     {
       url: `${baseUrl}/tools/penggaris-alat-ukur-online`,
-      lastModified: LAST_INFO_UPDATE,
+      lastModified: '2026-12-26T00:00:00.000Z',
       changeFrequency: 'monthly',
       priority: 0.5,
     },
@@ -156,7 +156,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/tools/kalkulator-kapasitas-kebutuhan-storage-box`,
-      lastModified: LAST_INFO_UPDATE,
+      lastModified: '2026-12-26T00:00:00.000Z',
       changeFrequency: 'monthly',
       priority: 0.5,
     },

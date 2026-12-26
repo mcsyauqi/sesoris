@@ -6,18 +6,20 @@ import { formatPrice } from '@/lib/utils';
 import { shortDimensions } from '@/lib/product-dims';
 import { FREE_SHIPPING_MIN } from '@/lib/shipping';
 
-// Real catalog items, not mood photography: the hero sells what the store actually ships.
+// Real catalog items, not mood photography: the first three that are in stock are shown.
 const HERO_SLUGS = [
   'pull-out-under-sink-organizer-2-tier-black',
   'slide-out-cabinet-drawer-black',
   'swivel-cabinet-spice-rack-20-bottles-white',
+  'pull-out-spice-rack-2-tier-4-inch',
+  'expandable-cabinet-shelf-2-tier-black',
 ];
 
 // Folder tabs above the trio. The first one is the category the trio comes from; all are plain links.
 const TABS = ['kitchen-dining', 'shoe-storage', 'closet-storage', 'bathroom-storage', 'garage-storage'];
 
 export function HeroSlider() {
-  const tiles = HERO_SLUGS.map((s) => getProductBySlug(s)).filter((p) => p !== undefined);
+  const tiles = HERO_SLUGS.map((s) => getProductBySlug(s)).filter((p) => p !== undefined).filter((p) => p.inStock).slice(0, 3);
   const tabs = TABS.map((s) => categories.find((c) => c.slug === s)).filter((c) => c !== undefined);
 
   return (

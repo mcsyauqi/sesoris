@@ -1,65 +1,103 @@
 'use client';
-import { useEffect, useRef, useState } from 'react';
-import { widgetCardStyle, widgetTitleStyle, widgetButtonRowStyle, widgetResultStyle } from '../tool-ui';
+import { useState } from 'react';
+import { widgetButtonRowStyle, widgetCardStyle, widgetResultStyle, widgetTitleStyle } from '../tool-ui';
 
-const FORM_HTML = "\n    <div style=\"margin-bottom: 16px;\">\n      <label for=\"boxLiter\" style=\"display: block; margin-bottom: 4px; font-weight: 600;\">Box Capacity (liters)</label>\n      <select id=\"boxLiter\" style=\"width: 100%; padding: 12px; border: 1px solid var(--line-strong); border-radius: 8px; font-size: 16px;\">\n        <option value=\"30\">30 L (small)</option>\n        <option value=\"50\" selected>50 L (medium)</option>\n        <option value=\"80\">80 L (large)</option>\n        <option value=\"120\">120 L (jumbo)</option>\n      </select>\n    </div>\n    <div style=\"margin-bottom: 16px;\">\n      <label for=\"baju\" style=\"display: block; margin-bottom: 4px; font-weight: 600;\">Number of Clothes / Garments (pcs)</label>\n      <input type=\"number\" min=\"0\" inputmode=\"numeric\" id=\"baju\" placeholder=\"e.g. 30\" style=\"width: 100%; padding: 12px; border: 1px solid var(--line-strong); border-radius: 8px; font-size: 16px;\" />\n    </div>\n    <div style=\"margin-bottom: 16px;\">\n      <label for=\"buku\" style=\"display: block; margin-bottom: 4px; font-weight: 600;\">Number of Books</label>\n      <input type=\"number\" min=\"0\" inputmode=\"numeric\" id=\"buku\" placeholder=\"e.g. 15\" style=\"width: 100%; padding: 12px; border: 1px solid var(--line-strong); border-radius: 8px; font-size: 16px;\" />\n    </div>\n    <div style=\"margin-bottom: 16px;\">\n      <label for=\"sepatu\" style=\"display: block; margin-bottom: 4px; font-weight: 600;\">Pairs of Shoes</label>\n      <input type=\"number\" min=\"0\" inputmode=\"numeric\" id=\"sepatu\" placeholder=\"e.g. 5\" style=\"width: 100%; padding: 12px; border: 1px solid var(--line-strong); border-radius: 8px; font-size: 16px;\" />\n    </div>\n    <div style=\"margin-bottom: 16px;\">\n      <label for=\"kecil\" style=\"display: block; margin-bottom: 4px; font-weight: 600;\">Other Small Items (pcs)</label>\n      <input type=\"number\" min=\"0\" inputmode=\"numeric\" id=\"kecil\" placeholder=\"e.g. 20\" style=\"width: 100%; padding: 12px; border: 1px solid var(--line-strong); border-radius: 8px; font-size: 16px;\" />\n    </div>";
-const FORMULA_JS = "\n    var VOL = { baju: 1.5, buku: 1.0, sepatu: 3.0, kecil: 0.5 };\n    function calc() {\n      var box = parseFloat(document.getElementById('boxLiter').value) || 50;\n      var baju = Math.max(0, parseInt(document.getElementById('baju').value) || 0);\n      var buku = Math.max(0, parseInt(document.getElementById('buku').value) || 0);\n      var sepatu = Math.max(0, parseInt(document.getElementById('sepatu').value) || 0);\n      var kecil = Math.max(0, parseInt(document.getElementById('kecil').value) || 0);\n      var totalLiter = baju * VOL.baju + buku * VOL.buku + sepatu * VOL.sepatu + kecil * VOL.kecil;\n      var efficiency = 0.75;\n      var boxesNeeded = totalLiter > 0 ? Math.ceil(totalLiter / (box * efficiency)) : 0;\n      return { totalLiter: totalLiter, boxesNeeded: boxesNeeded, box: box };\n    }";
-const RESULT_RENDER = "\n    var r = calc();\n    result.innerHTML = '<strong>Estimated total volume:</strong> ' + r.totalLiter.toFixed(1) + ' L<br><strong>Storage boxes needed:</strong> ' + r.boxesNeeded + ' x ' + r.box + ' L<br><small style=\"color:#666\">Assumes 75% packing efficiency (gaps between items).</small>';";
+const PACKING = 0.75;
+const ITEMS = [
+  { id: 'clothes', label: 'Clothes (pieces)', liters: 1.5, example: 30 },
+  { id: 'comforters', label: 'Thick comforters or quilts', liters: 49, example: 2 },
+  { id: 'books', label: 'Books', liters: 1, example: 15 },
+  { id: 'shoes', label: 'Pairs of shoes', liters: 3, example: 5 },
+  { id: 'small', label: 'Other small items', liters: 0.5, example: 20 },
+];
+const SIZES = [30, 50, 66, 80, 100, 120];
+const SIDES = ['Length', 'Width', 'Height'];
+
+const labelStyle = { display: 'block', marginBottom: '4px', fontWeight: 600, fontSize: '15px', color: 'var(--ink)' } as const;
+const full = { width: '100%' } as const;
 
 export default function ToolWidget() {
-  const formRef = useRef<HTMLDivElement>(null);
-  const resultRef = useRef<HTMLDivElement>(null);
-  const [resultVisible, setResultVisible] = useState(false);
+  const [size, setSize] = useState('50');
+  const [unit, setUnit] = useState<'in' | 'cm'>('in');
+  const [sides, setSides] = useState(['', '', '']);
+  const [counts, setCounts] = useState<Record<string, string>>({});
 
-  useEffect(() => {
-    if (!formRef.current || !resultRef.current) return;
-    const result = resultRef.current;
-    const fn = new Function('result', FORMULA_JS + '\n; return function() {' + RESULT_RENDER + '};');
-    const handler = fn(result);
+  const perUnit = unit === 'in' ? 2.54 : 1;
+  const measured = sides.reduce((v, s) => v * Math.max(0, Number(s) || 0) * perUnit, 1) / 1000;
+  const box = size === 'custom' ? measured : Number(size);
+  const total = ITEMS.reduce((sum, i) => sum + Math.max(0, Math.floor(Number(counts[i.id]) || 0)) * i.liters, 0);
+  const boxes = box > 0 ? Math.ceil(total / (box * PACKING)) : 0;
 
-    const btn = document.getElementById('calcBtn');
-    const resetBtn = document.getElementById('resetBtn');
-
-    function onCalc() {
-      setResultVisible(true);
-      handler();
-    }
-    function onReset() {
-      const root = formRef.current;
-      if (root) {
-        const inputs = root.querySelectorAll('input, select, textarea');
-        inputs.forEach((el: Element) => {
-          const node = el as HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
-          if (node instanceof HTMLInputElement && (node.type === 'radio' || node.type === 'checkbox')) {
-            node.checked = node.defaultChecked;
-          } else if (node instanceof HTMLSelectElement) {
-            node.selectedIndex = 0;
-          } else {
-            node.value = '';
-          }
-        });
-      }
-      result.innerHTML = '';
-      setResultVisible(false);
-    }
-
-    btn && btn.addEventListener('click', onCalc);
-    resetBtn && resetBtn.addEventListener('click', onReset);
-    return () => {
-      btn && btn.removeEventListener('click', onCalc);
-      resetBtn && resetBtn.removeEventListener('click', onReset);
-    };
-  }, []);
+  function reset() {
+    setSize('50');
+    setSides(['', '', '']);
+    setCounts({});
+  }
 
   return (
-    <section style={widgetCardStyle}>
-      <h2 style={widgetTitleStyle}>Calculator Tool</h2>
-      <div ref={formRef} dangerouslySetInnerHTML={{ __html: FORM_HTML }} />
-      <div style={widgetButtonRowStyle}>
-        <button id="calcBtn" type="button" className="btn btn-primary">Calculate</button>
-        <button id="resetBtn" type="button" className="btn btn-outline">Reset</button>
+    <section style={widgetCardStyle} aria-labelledby="storage-calc-title">
+      <h2 id="storage-calc-title" style={widgetTitleStyle}>How many boxes do you need?</h2>
+      <div style={{ display: 'grid', gap: '16px' }}>
+        <div>
+          <label htmlFor="boxLiter" style={labelStyle}>Box capacity</label>
+          <select id="boxLiter" className="field" style={full} value={size} onChange={(e) => setSize(e.target.value)}>
+            {SIZES.map((s) => (
+              <option key={s} value={s}>{s} L ({(s / 3.785412).toFixed(0)} gal)</option>
+            ))}
+            <option value="custom">Work it out from the box dimensions</option>
+          </select>
+        </div>
+        {size === 'custom' && (
+          <div>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(110px, 1fr))', gap: '12px' }}>
+              {SIDES.map((name, i) => (
+                <div key={name}>
+                  <label htmlFor={`side-${i}`} style={labelStyle}>{name}</label>
+                  <input id={`side-${i}`} className="field" style={full} type="number" min="0" step="0.1" inputMode="decimal" value={sides[i]} onChange={(e) => setSides(sides.map((s, n) => (n === i ? e.target.value : s)))} />
+                </div>
+              ))}
+              <div>
+                <label htmlFor="side-unit" style={labelStyle}>Unit</label>
+                <select id="side-unit" className="field" style={full} value={unit} onChange={(e) => setUnit(e.target.value as 'in' | 'cm')}>
+                  <option value="in">inches</option>
+                  <option value="cm">cm</option>
+                </select>
+              </div>
+            </div>
+            <p style={{ margin: '10px 0 0', fontSize: '15px', color: 'var(--ink-2)' }}>
+              {measured > 0
+                ? `This box holds about ${measured.toFixed(1)} L (${(measured / 3.785412).toFixed(1)} gal). Use inside dimensions if you have them.`
+                : 'Enter all three sides to get the capacity in liters and gallons.'}
+            </p>
+          </div>
+        )}
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px' }}>
+          {ITEMS.map((i) => (
+            <div key={i.id}>
+              <label htmlFor={i.id} style={labelStyle}>{i.label}</label>
+              <input id={i.id} className="field" style={full} type="number" min="0" inputMode="numeric" placeholder={`e.g. ${i.example}`} value={counts[i.id] ?? ''} onChange={(e) => setCounts({ ...counts, [i.id]: e.target.value })} />
+            </div>
+          ))}
+        </div>
       </div>
-      <div ref={resultRef} style={{ ...widgetResultStyle, display: resultVisible ? 'block' : 'none' }} />
+      <div role="status" style={widgetResultStyle}>
+        {total === 0 ? (
+          'Enter at least one item above and the number of boxes appears here.'
+        ) : box === 0 ? (
+          'Enter the box dimensions to see how many you need.'
+        ) : (
+          <>
+            <strong>Boxes needed: {boxes} x {Number(box.toFixed(1))} L</strong>
+            <br />
+            Estimated volume of your items: {total.toFixed(1)} L
+            <br />
+            <small style={{ color: 'var(--ink-muted)' }}>Assumes 75% of each box is filled, because items leave gaps.</small>
+          </>
+        )}
+      </div>
+      <div style={widgetButtonRowStyle}>
+        <button type="button" className="btn btn-outline" onClick={reset}>Reset</button>
+      </div>
     </section>
   );
 }

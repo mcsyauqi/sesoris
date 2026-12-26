@@ -1,65 +1,210 @@
 'use client';
-import { useEffect, useRef, useState } from 'react';
-import { widgetCardStyle, widgetTitleStyle, widgetButtonRowStyle, widgetResultStyle } from '../tool-ui';
+import { useState, useSyncExternalStore, type MouseEvent } from 'react';
+import {
+  DEFAULT_PX_PER_MM,
+  MAX_PX_PER_MM,
+  MIN_PX_PER_MM,
+  MM_PER_INCH,
+  REFERENCES,
+  clampScale,
+  fromStored,
+  tickPath,
+  toStored,
+  type ReferenceKey,
+} from '@/lib/ruler';
+import { widgetButtonRowStyle, widgetCardStyle } from '../tool-ui';
 
-const FORM_HTML = "\n    <div style=\"padding:12px;background:var(--brand-tint);border-radius:8px;margin-bottom:16px;font-size:13px;color:#555;\">\n      <strong>Note:</strong> Accuracy depends on your screen resolution. For precise calibration, match a reference object on screen (e.g. a credit card, 3.37 in / 8.56 cm) against its real size.\n    </div>\n    <div style=\"margin-bottom: 16px;\">\n      <label for=\"objLen\" style=\"display: block; margin-bottom: 4px; font-weight: 600;\">Object Length (cm)</label>\n      <input type=\"number\" id=\"objLen\" value=\"10\" min=\"0.1\" max=\"30\" step=\"0.1\" style=\"width: 100%; padding: 12px; border: 1px solid var(--line-strong); border-radius: 8px; font-size: 16px;\" />\n    </div>\n    <div style=\"margin-bottom: 16px;\">\n      <label style=\"display: block; margin-bottom: 4px; font-weight: 600;\">Unit</label>\n      <label style=\"display:inline-block;margin-right:12px;\"><input type=\"radio\" name=\"unitMode\" value=\"cm\" checked /> cm / mm</label>\n      <label style=\"display:inline-block;\"><input type=\"radio\" name=\"unitMode\" value=\"inch\" /> inches</label>\n    </div>";
-const FORMULA_JS = "\n    // 1 cm at 96dpi = 96/2.54 = ~37.795 px\n    var PX_PER_CM = 37.795;\n    function buildRulerSvg(unit, objLen) {\n      var w = unit === 'cm' ? 30 * PX_PER_CM : 12 * PX_PER_CM * 2.54;\n      var h = 80;\n      var svg = '<svg viewBox=\"0 0 ' + w + ' ' + h + '\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;width:100%;height:auto;background:#fff;border:1px solid #ccc;border-radius:4px;\">';\n      svg += '<rect x=\"0\" y=\"0\" width=\"' + w + '\" height=\"' + h + '\" fill=\"#fffbe6\" />';\n      if (unit === 'cm') {\n        for (var i = 0; i <= 30; i++) {\n          var x = i * PX_PER_CM;\n          svg += '<line x1=\"' + x + '\" y1=\"0\" x2=\"' + x + '\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.5\" />';\n          svg += '<text x=\"' + (x+2) + '\" y=\"32\" font-size=\"10\" fill=\"#333\" font-family=\"sans-serif\">' + i + '</text>';\n          if (i < 30) {\n            for (var j = 1; j < 10; j++) {\n              var mx = x + j * PX_PER_CM / 10;\n              var mh = j === 5 ? 12 : 7;\n              svg += '<line x1=\"' + mx + '\" y1=\"0\" x2=\"' + mx + '\" y2=\"' + mh + '\" stroke=\"#666\" stroke-width=\"0.8\" />';\n            }\n          }\n        }\n      } else {\n        var pxPerInch = PX_PER_CM * 2.54;\n        for (var i = 0; i <= 12; i++) {\n          var x = i * pxPerInch;\n          svg += '<line x1=\"' + x + '\" y1=\"0\" x2=\"' + x + '\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.5\" />';\n          svg += '<text x=\"' + (x+2) + '\" y=\"32\" font-size=\"10\" fill=\"#333\" font-family=\"sans-serif\">' + i + '\"</text>';\n          for (var j = 1; j < 16; j++) {\n            var mx = x + j * pxPerInch / 16;\n            var mh = (j % 8 === 0) ? 13 : (j % 4 === 0 ? 10 : (j % 2 === 0 ? 8 : 5));\n            svg += '<line x1=\"' + mx + '\" y1=\"0\" x2=\"' + mx + '\" y2=\"' + mh + '\" stroke=\"#666\" stroke-width=\"0.7\" />';\n          }\n        }\n      }\n      // Object bar\n      if (objLen) {\n        var barW = unit === 'cm' ? objLen * PX_PER_CM : objLen * PX_PER_CM * 2.54;\n        svg += '<rect x=\"0\" y=\"50\" width=\"' + barW + '\" height=\"18\" fill=\"#1B5E3B\" rx=\"3\" />';\n        svg += '<text x=\"' + (barW/2) + '\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">' + objLen + ' ' + (unit === 'cm' ? 'cm' : 'in') + '</text>';\n      }\n      svg += '</svg>';\n      return svg;\n    }\n    function calc() {\n      var unit = document.querySelector('input[name=unitMode]:checked').value;\n      var objLen = parseFloat(document.getElementById('objLen').value) || 0;\n      return { unit: unit, objLen: objLen, svg: buildRulerSvg(unit, objLen) };\n    }";
-const RESULT_RENDER = "\n    var r = calc();\n    var conv = r.unit === 'cm'\n      ? r.objLen + ' cm = ' + (r.objLen * 10).toFixed(1) + ' mm = ' + (r.objLen / 2.54).toFixed(2) + ' in'\n      : r.objLen + ' in = ' + (r.objLen * 2.54).toFixed(2) + ' cm = ' + (r.objLen * 25.4).toFixed(1) + ' mm';\n    result.innerHTML = '<div style=\"overflow-x:auto;\">' + r.svg + '</div><div style=\"margin-top:8px;padding:10px;background:#f3f4f6;border-radius:6px;text-align:center;font-weight:600;\">' + conv + '</div>';";
+const KEY = 'sesoris-ruler-scale';
+const CHANGED = 'sesoris-ruler-changed';
+const LENGTH_MM = 300;
+const INCHES = 11;
+const PAD = 14;
+const HEIGHT = 132;
+
+function subscribe(onChange: () => void) {
+  const events = ['resize', 'storage', CHANGED];
+  events.forEach((e) => window.addEventListener(e, onChange));
+  return () => events.forEach((e) => window.removeEventListener(e, onChange));
+}
+function readScale(): string {
+  let saved = '';
+  try { saved = localStorage.getItem(KEY) ?? ''; } catch { /* storage blocked: default scale */ }
+  return `${saved}|${window.devicePixelRatio || 1}`;
+}
+
+const round = (n: number, digits: number) => String(Number(n.toFixed(digits)));
+const labelStyle = { display: 'block', marginBottom: '4px', fontWeight: 600, fontSize: '14px', color: 'var(--ink)' } as const;
 
 export default function ToolWidget() {
-  const formRef = useRef<HTMLDivElement>(null);
-  const resultRef = useRef<HTMLDivElement>(null);
-  const [resultVisible, setResultVisible] = useState(false);
+  const [saved, dprText] = useSyncExternalStore(subscribe, readScale, () => '|1').split('|');
+  const dpr = Number(dprText);
+  const stored = fromStored(saved || null, dpr);
+  const [draft, setDraft] = useState<number | null>(null);
+  const [open, setOpen] = useState(false);
+  const [message, setMessage] = useState('');
+  const [reference, setReference] = useState<ReferenceKey>('card');
+  const [mm, setMm] = useState(50);
+  const [typed, setTyped] = useState<{ unit: 'cm' | 'in'; text: string } | null>(null);
 
-  useEffect(() => {
-    if (!formRef.current || !resultRef.current) return;
-    const result = resultRef.current;
-    const fn = new Function('result', FORMULA_JS + '\n; return function() {' + RESULT_RENDER + '};');
-    const handler = fn(result);
+  const scale = draft ?? stored ?? DEFAULT_PX_PER_MM;
+  const ref = REFERENCES[reference];
+  const width = LENGTH_MM * scale + PAD * 2;
 
-    const btn = document.getElementById('calcBtn');
-    const resetBtn = document.getElementById('resetBtn');
-
-    function onCalc() {
-      setResultVisible(true);
-      handler();
+  function save() {
+    try {
+      localStorage.setItem(KEY, toStored(scale, dpr));
+      window.dispatchEvent(new Event(CHANGED));
+      setDraft(null);
+      setMessage('Saved. This browser will open the ruler at this size next time.');
+    } catch {
+      setMessage('Your browser blocks storage, so this size lasts until you close the page.');
     }
-    function onReset() {
-      const root = formRef.current;
-      if (root) {
-        const inputs = root.querySelectorAll('input, select, textarea');
-        inputs.forEach((el: Element) => {
-          const node = el as HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
-          if (node instanceof HTMLInputElement && (node.type === 'radio' || node.type === 'checkbox')) {
-            node.checked = node.defaultChecked;
-          } else if (node instanceof HTMLSelectElement) {
-            node.selectedIndex = 0;
-          } else {
-            node.value = '';
-          }
-        });
-      }
-      result.innerHTML = '';
-      setResultVisible(false);
-    }
-
-    btn && btn.addEventListener('click', onCalc);
-    resetBtn && resetBtn.addEventListener('click', onReset);
-    return () => {
-      btn && btn.removeEventListener('click', onCalc);
-      resetBtn && resetBtn.removeEventListener('click', onReset);
-    };
-  }, []);
+    setOpen(false);
+  }
+  function reset() {
+    try { localStorage.removeItem(KEY); } catch { /* nothing was stored */ }
+    window.dispatchEvent(new Event(CHANGED));
+    setDraft(null);
+    setMessage('Calibration cleared. The ruler is back to the estimated size.');
+  }
+  function place(e: MouseEvent<SVGSVGElement>) {
+    const x = e.clientX - e.currentTarget.getBoundingClientRect().left - PAD;
+    setTyped(null);
+    setMm(Math.min(LENGTH_MM, Math.max(0, Math.round((x / scale) * 2) / 2)));
+  }
+  function type(unit: 'cm' | 'in', text: string) {
+    setTyped({ unit, text });
+    const n = Number(text);
+    if (text && n >= 0) setMm(Math.min(LENGTH_MM, n * (unit === 'cm' ? 10 : MM_PER_INCH)));
+  }
 
   return (
-    <section style={widgetCardStyle}>
-      <h2 style={widgetTitleStyle}>Ruler Tool</h2>
-      <div ref={formRef} dangerouslySetInnerHTML={{ __html: FORM_HTML }} />
-      <div style={widgetButtonRowStyle}>
-        <button id="calcBtn" type="button" className="btn btn-primary">Generate</button>
-        <button id="resetBtn" type="button" className="btn btn-outline">Reset</button>
+    <section style={{ ...widgetCardStyle, margin: '0 0 32px', padding: '16px' }} aria-labelledby="ruler-title">
+      <h2 id="ruler-title" style={{ fontSize: '18px', fontWeight: 700, color: 'var(--ink)', marginBottom: '4px' }}>
+        On-screen ruler: cm, mm and inches
+      </h2>
+      <p style={{ fontSize: '14px', lineHeight: 1.5, color: 'var(--ink-2)', margin: '0 0 12px' }} data-calibrated={stored !== null}>
+        {draft !== null
+          ? 'Adjusting the size now.'
+          : stored !== null
+            ? 'Calibrated for this screen.'
+            : 'Estimated size. Calibrate with a bank card before you trust a measurement.'}
+      </p>
+
+      <div
+        className="ruler-scroll"
+        role="region"
+        aria-label="Ruler, scroll sideways to see all 30 cm"
+        tabIndex={0}
+        style={{ overflowX: 'auto', margin: '0 -16px', background: '#fff', borderBlock: '1px solid var(--line)' }}
+      >
+        <svg
+          width={width}
+          height={HEIGHT}
+          onClick={place}
+          role="img"
+          aria-label="Ruler with centimeters and millimeters on the top edge and inches on the bottom edge"
+          style={{ display: 'block', maxWidth: 'none', cursor: 'crosshair' }}
+        >
+          <g transform={`translate(${PAD} 0)`} stroke="var(--ink)" strokeWidth="1" fill="none">
+            <path data-ruler="mm" d={tickPath(LENGTH_MM, 1, scale, 0, 1, (i) => (i % 10 === 0 ? 30 : i % 5 === 0 ? 21 : 13))} />
+            <path data-ruler="inch" d={tickPath(INCHES * 16, MM_PER_INCH / 16, scale, HEIGHT, -1, (i) => (i % 16 === 0 ? 30 : i % 8 === 0 ? 23 : i % 4 === 0 ? 17 : i % 2 === 0 ? 12 : 8))} />
+          </g>
+          <g transform={`translate(${PAD} 0)`} fill="var(--ink)" fontSize="14" fontWeight="600" textAnchor="middle">
+            {Array.from({ length: LENGTH_MM / 10 + 1 }, (_, i) => (
+              <text key={`c${i}`} x={i * 10 * scale} y={46}>{i}</text>
+            ))}
+            {Array.from({ length: INCHES + 1 }, (_, i) => (
+              <text key={`i${i}`} x={i * MM_PER_INCH * scale} y={HEIGHT - 36}>{i}</text>
+            ))}
+          </g>
+          <g transform={`translate(${PAD} 0)`} fill="var(--ink-muted)" fontSize="12">
+            <text x="10" y={60}>cm</text>
+            <text x="10" y={HEIGHT - 50}>inches</text>
+          </g>
+          <line x1={PAD + mm * scale} x2={PAD + mm * scale} y1="0" y2={HEIGHT} stroke="var(--accent-ink)" strokeWidth="2" data-ruler="line" />
+        </svg>
       </div>
-      <div ref={resultRef} style={{ ...widgetResultStyle, display: resultVisible ? 'block' : 'none' }} />
+
+      <p style={{ fontSize: '14px', lineHeight: 1.6, color: 'var(--ink-2)', margin: '12px 0' }}>
+        Line up one end of the object with 0, then tap the ruler at the other end.
+      </p>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '12px' }}>
+        <div>
+          <label htmlFor="ruler-cm" style={labelStyle}>Length in cm</label>
+          <input
+            id="ruler-cm" className="field" style={{ width: '100%' }} type="number" inputMode="decimal" min="0" max={LENGTH_MM / 10} step="0.1"
+            value={typed?.unit === 'cm' ? typed.text : round(mm / 10, 2)}
+            onChange={(e) => type('cm', e.target.value)} onBlur={() => setTyped(null)}
+          />
+        </div>
+        <div>
+          <label htmlFor="ruler-in" style={labelStyle}>Length in inches</label>
+          <input
+            id="ruler-in" className="field" style={{ width: '100%' }} type="number" inputMode="decimal" min="0" max={round(LENGTH_MM / MM_PER_INCH, 2)} step="0.01"
+            value={typed?.unit === 'in' ? typed.text : round(mm / MM_PER_INCH, 2)}
+            onChange={(e) => type('in', e.target.value)} onBlur={() => setTyped(null)}
+          />
+        </div>
+      </div>
+      <output htmlFor="ruler-cm ruler-in" style={{ display: 'block', marginTop: '10px', fontWeight: 600, color: 'var(--ink)' }}>
+        {round(mm / 10, 2)} cm = {round(mm, 1)} mm = {round(mm / MM_PER_INCH, 2)} in
+      </output>
+
+      <div style={widgetButtonRowStyle}>
+        <button type="button" className={open ? 'btn btn-outline' : 'btn btn-primary'} aria-expanded={open} aria-controls="ruler-calibrate" onClick={() => { setOpen(!open); setDraft(null); setMessage(''); }}>
+          {open ? 'Cancel calibration' : stored !== null ? 'Calibrate again' : 'Calibrate the ruler'}
+        </button>
+        {stored !== null && !open && (
+          <button type="button" className="btn btn-outline" onClick={reset}>Clear calibration</button>
+        )}
+      </div>
+      <p role="status" style={{ fontSize: '14px', color: 'var(--ink-2)', margin: message ? '10px 0 0' : 0 }}>{message}</p>
+
+      {open && (
+        <div id="ruler-calibrate" style={{ marginTop: '20px', paddingTop: '20px', borderTop: '1px solid var(--line)' }}>
+          <h3 style={{ fontSize: '17px', fontWeight: 700, color: 'var(--ink)', marginBottom: '10px' }}>Match a real object</h3>
+          <label htmlFor="ruler-ref" style={labelStyle}>Object you have at hand</label>
+          <select id="ruler-ref" className="field" style={{ width: '100%' }} value={reference} onChange={(e) => setReference(e.target.value as ReferenceKey)}>
+            {Object.entries(REFERENCES).map(([key, r]) => (
+              <option key={key} value={key}>{r.label} ({r.lengthMm.toFixed(2)} mm {key === 'card' ? 'long' : 'across'})</option>
+            ))}
+          </select>
+          <p style={{ fontSize: '14px', lineHeight: 1.6, color: 'var(--ink-2)', margin: '12px 0' }}>
+            {reference === 'card'
+              ? 'Hold the card upright against the screen with its top edge on the top of the green shape. Move the slider until the bottom edges match.'
+              : 'Hold the coin against the screen over the green circle. Move the slider until the edges match.'}
+          </p>
+          <label htmlFor="ruler-size" style={labelStyle}>Size on screen</label>
+          <div style={{ display: 'flex', gap: '10px', alignItems: 'center' }}>
+            <button type="button" className="btn btn-outline" aria-label="Slightly smaller" onClick={() => setDraft(clampScale(scale - 0.01))}>-</button>
+            <input
+              id="ruler-size" type="range" min={MIN_PX_PER_MM} max={MAX_PX_PER_MM} step="0.01" value={scale}
+              aria-valuetext={`${round(scale * MM_PER_INCH, 0)} pixels per inch`}
+              onChange={(e) => setDraft(Number(e.target.value))}
+              style={{ flex: 1, minWidth: 0, height: '44px', accentColor: 'var(--brand)' }}
+            />
+            <button type="button" className="btn btn-outline" aria-label="Slightly larger" onClick={() => setDraft(clampScale(scale + 0.01))}>+</button>
+          </div>
+          <div style={{ ...widgetButtonRowStyle, marginTop: '12px' }}>
+            <button type="button" className="btn btn-primary" onClick={save}>Save this size</button>
+          </div>
+          <div
+            data-ruler="reference"
+            aria-hidden
+            style={{
+              boxSizing: 'border-box',
+              width: `${ref.widthMm * scale}px`,
+              maxWidth: reference === 'card' ? '100%' : undefined,
+              height: `${ref.lengthMm * scale}px`,
+              margin: '20px auto 0',
+              background: 'var(--brand-tint)',
+              border: '1px solid var(--brand)',
+              borderRadius: reference === 'card' ? `${3.18 * scale}px` : '50%',
+            }}
+          />
+        </div>
+      )}
     </section>
   );
 }
