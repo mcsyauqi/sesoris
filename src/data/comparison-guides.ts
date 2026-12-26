@@ -55,6 +55,11 @@ const productComparisonMethod = [
 export const comparisonGuides: ComparisonGuide[] = [
   {
     slug: 'lidded-boxes-vs-open-front-bins',
+    graphic: {
+      src: '/images/guides/snap-lid-box-vs-open-front-bin.webp',
+      alt: 'Side by side graphic of two Sesoris 24-packs: snap-lid plastic boxes that keep tiny beads and pins inside, and stacked open-front bins for parts you reach for every day',
+      caption: 'Sizes and piece counts belong to the two Sesoris products compared here, the Clear Plastic Storage Boxes with Lids (24 Pack) and the Stackable Storage Bins (24 Pack). They are not general figures for every lidded box or open bin.',
+    },
     eyebrow: 'Sesoris product comparison',
     title: 'Lidded Storage Boxes vs Open-Front Bins Compared',
     description: 'Two Sesoris 24-packs compared: clear snap-lid plastic boxes vs stackable open-front PP bins, by size, closure, stacking, cleaning and price per piece.',
@@ -184,6 +189,11 @@ export const comparisonGuides: ComparisonGuide[] = [
   },
   {
     slug: 'stainless-steel-vs-plastic-corner-shower-shelves',
+    graphic: {
+      src: '/images/guides/steel-vs-plastic-shower-shelf-load.webp',
+      alt: 'Side by side graphic of two Sesoris corner shower shelves: the stainless steel caddy rated 22 pounds with an open wire floor and the white plastic shelf rated 8.8 pounds with two hooks',
+      caption: 'Rated loads belong to the two Sesoris products compared here, the Corner Shower Caddy in stainless steel and the Adhesive Corner Shower Shelf with 2 Hooks in white. They are not general figures for every steel or plastic shelf.',
+    },
     eyebrow: 'Sesoris product comparison',
     title: 'Stainless Steel vs Plastic Corner Shower Shelves',
     description: 'Two no-drill Sesoris corner shower shelves compared, 304 stainless steel vs white plastic, by rated load, mounting, drainage, cleaning, extras and price.',

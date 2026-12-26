@@ -39,6 +39,8 @@ export type RoundupGuide = {
   sources: Array<{ label: string; url: string }>;
   faqs: Array<{ question: string; answer: string }>;
   related: Array<{ label: string; href: string }>;
+  /** Explainer graphic (1200x1500) shown above the picks table. */
+  graphic?: { src: string; alt: string; caption?: string };
   datePublished: string;
   dateModified: string;
 };
@@ -122,6 +124,11 @@ const sharedMethod = [
 export const roundupGuides: RoundupGuide[] = [
   {
     slug: 'best-travel-organizer-pouches',
+    graphic: {
+      src: '/images/guides/carry-on-pouches-what-goes-where.webp',
+      alt: 'Graphic of four pouches for a carry-on: three packing cubes for clothes, one clear quart-size bag for liquids of 3.4 ounces or less, a makeup bag with 8 compartments and a flat document organizer with 12 pockets',
+      caption: 'Pouch figures are the listed specifications of Sesoris products in this roundup. The 3.4 oz and quart-size limits are the TSA carry-on rule for liquids.',
+    },
     query: 'best travel organizer pouch',
     eyebrow: 'Travel organizer roundup',
     title: 'Best Travel Organizer Pouches: 7 Picks Compared',
@@ -205,6 +212,11 @@ export const roundupGuides: RoundupGuide[] = [
   },
   {
     slug: 'best-kitchen-organizer-products',
+    graphic: {
+      src: '/images/guides/kitchen-organizers-by-place.webp',
+      alt: 'Graphic of four places for a kitchen organizer: a pull-out tray in a deep cabinet from 14 inches wide, a spice rack in a gap from 5.51 inches wide, a two-tier organizer under the sink and an eight-basket rack on a pantry door',
+      caption: 'Figures are the listed specifications of Sesoris products in this roundup, not general sizes for every organizer.',
+    },
     query: 'best kitchen organizer products',
     eyebrow: 'Kitchen organizer roundup',
     title: 'Best Kitchen Organizer Products: 8 Picks Compared',
@@ -293,6 +305,11 @@ export const roundupGuides: RoundupGuide[] = [
   },
   {
     slug: 'bathroom-organizers-for-small-spaces',
+    graphic: {
+      src: '/images/guides/small-bathroom-organizers-by-spot.webp',
+      alt: 'Graphic of four spots for organizers in a small bathroom: a steel caddy in the shower corner rated 22 pounds, a shelf over the toilet paper roll, a pull-out organizer inside the vanity and a four-tier corner shelf on the floor',
+      caption: 'Figures are the listed specifications of Sesoris products in this roundup, not general sizes for every organizer.',
+    },
     query: 'bathroom organizer for small spaces',
     eyebrow: 'Small bathroom roundup',
     title: 'Bathroom Organizers for Small Spaces: 7 Top Picks',
@@ -375,6 +392,11 @@ export const roundupGuides: RoundupGuide[] = [
   },
   {
     slug: 'desk-organizer-recommendations',
+    graphic: {
+      src: '/images/guides/desk-space-each-organizer-takes.webp',
+      alt: 'Graphic of desk space used by four organizers: a mesh organizer takes 37.5 square inches, drawer trays take none, a monitor riser takes 130 square inches with usable space underneath and wall pockets take none',
+      caption: 'Figures are the listed specifications of Sesoris products in this roundup, not general sizes for every organizer.',
+    },
     query: 'desk organizer recommendations',
     eyebrow: 'Desk organizer roundup',
     title: 'Desk Organizer Recommendations: 5 Picks Compared',
