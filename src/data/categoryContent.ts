@@ -33,12 +33,12 @@ const kitchenInStock = facts(kitchenProducts.filter((p) => p.inStock));
 export const categoryContent: Record<string, CategorySEOContent> = {
   "home-living": {
     "seoTitle": "Bookshelves, Storage Cabinets & Wall Shelves",
-    "seoDescription": "Shop 17 bookshelves, storage cabinets, benches and shelving at Sesoris, priced $13.99 to $146.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Shelves & Furniture at Sesoris is a collection of 17 bookshelves, storage cabinets, benches and shelving, priced from $13.99 to $146.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 19 bookshelves, storage cabinets, benches and shelving at Sesoris, priced $13.99 to $146.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Shelves & Furniture at Sesoris is a collection of 19 bookshelves, storage cabinets, benches and shelving, priced from $13.99 to $146.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Shelves & Furniture collection",
-        "text": "The collection covers bookshelves, storage cabinets, benches and shelving. Examples include the Hanging Wall Organizer, 3 Pockets, Yellow ($13.99), the Bed Risers, Adjustable 8-Piece Set, Black ($44.99), the Metal Storage Cabinet, 61 in. Tall, Arched Doors, White ($146.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers bookshelves, storage cabinets, benches and shelving. Examples include the Hanging Wall Organizer, 3 Pockets, Yellow ($13.99), the Folding Shopping Cart, 4 Wheels, 11.6 Gal, Black Steel ($44.99), the Metal Storage Cabinet, 61 in. Tall, Arched Doors, White ($146.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -56,7 +56,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Shelves & Furniture?",
-        "answer": "There are 17 products in stock in this collection right now, priced from $13.99 to $146.99."
+        "answer": "There are 19 products in stock in this collection right now, priced from $13.99 to $146.99."
       }
     ],
     "relatedCategories": [
@@ -72,7 +72,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
     "sections": [
       {
         "heading": "What is in the Kitchen & Pantry collection",
-        "text": "The collection covers spice racks, bread boxes, kitchen carts and cabinet organizers. Examples include the Glass Storage Container, Pumpkin Jar with Bamboo Lid ($15.99), the 3-Tier Kitchen Utility Cart, Microwave Stand, Rustic Brown ($55.99), the Kitchen Trash Can, 13 Gallon Open Top, Stainless Steel ($126.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers spice racks, bread boxes, kitchen carts and cabinet organizers. Examples include the Glass Storage Container, Pumpkin Jar with Bamboo Lid ($15.99), the 3-Tier Kitchen Utility Cart, Microwave Stand, Rustic Brown ($55.99), the Pantry Cabinet, 41 in. with 12 Door Shelves, Green ($131.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -203,12 +203,12 @@ export const categoryContent: Record<string, CategorySEOContent> = {
   },
   "shoe-storage": {
     "seoTitle": "Shoe Racks, Shoe Benches & Shoe Organizers",
-    "seoDescription": "Shop 13 shoe racks, shoe benches and over-the-door shoe organizers at Sesoris, priced $16.99 to $125.99. Every item ships from a US warehouse to US addresses.",
-    "intro": "Shoe Storage at Sesoris is a collection of 13 shoe racks, shoe benches and over-the-door shoe organizers, priced from $16.99 to $125.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
+    "seoDescription": "Shop 14 shoe racks, shoe benches and over-the-door shoe organizers at Sesoris, priced $16.99 to $125.99. Every item ships from a US warehouse to US addresses.",
+    "intro": "Shoe Storage at Sesoris is a collection of 14 shoe racks, shoe benches and over-the-door shoe organizers, priced from $16.99 to $125.99. Every product in it ships from a US warehouse, and each product page lists its dimensions, materials and estimated delivery time.",
     "sections": [
       {
         "heading": "What is in the Shoe Storage collection",
-        "text": "The collection covers shoe racks, shoe benches and over-the-door shoe organizers. Examples include the Under-Bed Shoe Storage Box, 16 Compartments, Gray ($16.99), the Shoe Rack Bench with Cushion, 16 Cubbies, 55 in., White ($82.99), the Shoe Cabinet, Narrow with 3 Flip Drawers, White ($125.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
+        "text": "The collection covers shoe racks, shoe benches and over-the-door shoe organizers. Examples include the Under-Bed Shoe Storage Box, 16 Compartments, Gray ($16.99), the Shoe Rack Bench with Cushion, 16 Cubbies, 55 in., Oak ($82.99), the Shoe Cabinet, Narrow with 3 Flip Drawers, White ($125.99). Use the filters on the shop page to narrow by price, or open a product to see its full specifications."
       },
       {
         "heading": "How to choose the right size",
@@ -226,7 +226,7 @@ export const categoryContent: Record<string, CategorySEOContent> = {
       },
       {
         "question": "How many products are in Shoe Storage?",
-        "answer": "There are 13 products in stock in this collection right now, priced from $16.99 to $125.99."
+        "answer": "There are 14 products in stock in this collection right now, priced from $16.99 to $125.99."
       }
     ],
     "relatedCategories": [

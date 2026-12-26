@@ -35,6 +35,102 @@ export interface ProductGuide {
  *    published shipping and returns policy, not from an outside claim.
  */
 export const productGuides: Record<string, ProductGuide> = {
+  "display-cabinet-wall-mounted-glass-doors-5-tier-black": {
+    "overview": "This is a shallow glass-front wall case for small collectibles. It shows five rows of figures, model cars or minis and stands out only 3.7 in from the wall.",
+    "bestFor": "Made for collectors of small items in bedrooms, offices and craft rooms. It does not suit plates, large dolls or anything deeper than 3 in.",
+    "howToUse": "Assemble it flat, set the shelf heights around your tallest pieces, then mount the empty case level. Add items only once it is secure. Using plain drywall screws without studs or anchors is the mistake to avoid.",
+    "care": "Keep the door track free of grit so the glass slides smoothly. Stay within 4.4 lb per shelf to prevent sagging, and keep the case out of damp rooms.",
+    "compare": {
+      "heading": "Wall case vs floor curio cabinet",
+      "text": "A floor curio cabinet handles deep and heavy pieces but claims a corner of the room. A wall case keeps the floor clear and suits rows of small items. If most of your collection is under 3 in deep, the wall case shows it better."
+    },
+    "faqs": [
+      {
+        "question": "How deep are the shelves?",
+        "answer": "The inside depth is 3 in (7.6 cm), so check your widest figure or model first."
+      },
+      {
+        "question": "Are the shelves adjustable?",
+        "answer": "Yes. Four shelves can be placed in seven positions."
+      },
+      {
+        "question": "How much can it hold?",
+        "answer": "Each shelf holds up to 4.4 lb."
+      }
+    ]
+  },
+  "folding-shopping-cart-4-wheels-steel-wire-black": {
+    "overview": "This is a four-wheel steel wire cart for walking groceries or laundry home. It carries up to 90 lb and folds to about 7 in thick between trips.",
+    "bestFor": "Handy for apartment living, laundromat runs and markets within walking distance. It has an open wire basket, so it is not the pick for rain or for loose small items without a bag.",
+    "howToUse": "Open it on level ground and make sure the latch is closed before loading. Line the basket with a tote so small items do not slip through. Tip it back slightly to roll the front wheels over a curb.",
+    "care": "Dry the frame after wet trips and wipe the wheels. Dragging it sideways or loading past 90 lb bends the wire and strains the axles.",
+    "compare": {
+      "heading": "Four-wheel cart vs two-wheel cart",
+      "text": "A two-wheel cart must be tilted, so your arm carries part of the load. A four-wheel cart stands on its own and rolls upright, which is easier on long flat routes. Two wheels are still simpler if you climb stairs every day."
+    },
+    "faqs": [
+      {
+        "question": "How big is it when folded?",
+        "answer": "It is 42.1 in long and 7.1 in thick when folded."
+      },
+      {
+        "question": "How much can it carry?",
+        "answer": "Up to 90 lb (40.8 kg) in an 11.6 gallon basket."
+      },
+      {
+        "question": "Does it come with a liner?",
+        "answer": "No liner is listed. Use a tote or laundry bag inside the wire basket for small items."
+      }
+    ]
+  },
+  "shoe-cabinet-2-flip-drawers-narrow-white-24-inch": {
+    "overview": "This is a slim entryway cabinet with two drawers that tip forward and store shoes nearly upright. That layout is what keeps it to 9.4 in deep while holding up to 12 standard pairs.",
+    "bestFor": "Good for hallways, mudrooms and apartments with little floor depth. Skip it for tall boots or a large collection, since it is sized for standard shoes.",
+    "howToUse": "Build it on a soft surface, set it flat against the wall and test both drawers empty. Slide shoes in toe first and adjust the inner board if a pair catches. Forcing a drawer shut on bulky shoes is the main thing to avoid.",
+    "care": "Brush grit out of the drawers and wipe the surfaces with a barely damp cloth. Moisture from wet shoes is what ages particleboard fastest.",
+    "compare": {
+      "heading": "Flip drawer cabinet vs open shoe rack",
+      "text": "An open rack costs less and dries shoes faster, but every pair stays on show and it usually sticks out farther. Flip drawers hide the clutter in less depth. Choose the cabinet for a visible entryway and the rack for a closet or garage."
+    },
+    "faqs": [
+      {
+        "question": "How many shoes fit?",
+        "answer": "Up to 12 pairs of standard shoes. Larger shoes reduce that number."
+      },
+      {
+        "question": "How deep is it?",
+        "answer": "It is 9.4 in (24 cm) deep, 23.6 in long and 31.5 in high."
+      },
+      {
+        "question": "Can I set things on top?",
+        "answer": "Yes, light items such as keys or a tray. The listed weight capacity for the cabinet is 44 lb."
+      }
+    ]
+  },
+  "pantry-cabinet-41-inch-12-door-shelves-green": {
+    "overview": "This is a freestanding 41 inch kitchen cupboard with five inside tiers and 12 door shelves. It gives small jars their own place on the doors so the main shelves stay free for bulky items.",
+    "bestFor": "Works for apartments, small kitchens and dining corners that need closed storage under counter-window height. It is not a full height pantry, and the 19 lb shelf limit rules out heavy stand mixers.",
+    "howToUse": "Assemble it lying down, stand it up, and strap it to the wall before loading. Put cans on the bottom tier and light boxes higher up. Loading the doors first while the shelves are empty is the usual mistake, since it pulls the weight forward.",
+    "care": "Use a damp cloth and mild soap, then dry. Spread weight evenly and keep each door shelf under 4.4 lb so the hinges stay aligned.",
+    "compare": {
+      "heading": "41 inch pantry vs tall 70 inch pantry",
+      "text": "A tall pantry holds more but dominates a small room and puts the top shelves out of reach. A 41 inch cabinet keeps everything within reach and leaves a usable top. Choose the short one if you also want a spot for a coffee maker under 18 lb."
+    },
+    "faqs": [
+      {
+        "question": "How much weight does each shelf hold?",
+        "answer": "Each inside shelf holds 19 lb, each door shelf 4.4 lb and the top 18 lb, with a 143 lb total."
+      },
+      {
+        "question": "Can the shelves be moved?",
+        "answer": "Yes. The middle shelves adjust to three levels."
+      },
+      {
+        "question": "Does it need assembly?",
+        "answer": "Yes. It arrives flat packed with a manual, and it includes anti-tip straps for the wall."
+      }
+    ]
+  },
   "laptop-stand-for-bed-foldable-aluminum-mouse-board": {
     "overview": "This is a foldable aluminum laptop stand that doubles as a small bed or sofa table. Its jointed legs set the height and angle, and a clip-on mouse board gives you room for a mouse.",
     "bestFor": "Good for working or watching in bed or on the couch, and for raising a laptop on a desk. It is not a full desk for a large monitor, and the top fits a laptop up to about 18.9 in wide.",
