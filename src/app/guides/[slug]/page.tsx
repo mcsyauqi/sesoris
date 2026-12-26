@@ -134,6 +134,15 @@ export default async function ComparisonGuidePage({ params }: PageProps) {
         </section>
       )}
 
+      {guide.graphic && (
+        <section className="mx-auto max-w-[1440px] px-[var(--gut)] py-6">
+        <figure className="mx-auto max-w-[640px]">
+          <Image src={guide.graphic.src} alt={guide.graphic.alt} width={1200} height={1500} sizes="(max-width: 700px) 92vw, 640px" className="h-auto w-full rounded-2xl" />
+          {guide.graphic.caption && <figcaption className="mt-3 text-sm leading-6 text-[var(--ink-muted)]">{guide.graphic.caption}</figcaption>}
+        </figure>
+        </section>
+      )}
+
       <section className="mx-auto max-w-[1440px] px-[var(--gut)] py-10">
         <h2 className="text-3xl font-bold text-[var(--brand-deep)]">Side-by-side comparison</h2>
         {isProductComparison ? (

@@ -21,6 +21,8 @@ export type ComparisonGuide = {
   method?: string[];
   /** Hand-picked internal links shown as a Related reading list at the end of the page. */
   related?: Array<{ label: string; href: string }>;
+  /** Explainer graphic (1200x1500) shown above the comparison table. */
+  graphic?: { src: string; alt: string; caption?: string };
   /** ISO dates (YYYY-MM-DD). Shown on the page and used for Article schema + sitemap lastmod. */
   datePublished?: string;
   dateModified?: string;
@@ -114,6 +116,11 @@ export const comparisonGuides: ComparisonGuide[] = [
   },
   {
     slug: 'expandable-vs-fixed-shelving',
+    graphic: {
+      src: '/images/guides/expandable-shelf-vs-wire-rack-sizes.webp',
+      alt: 'Side by side graphic of two Sesoris products: the Expandable Stacking Cabinet Shelves 16 to 25.6 inches wide rated 22.05 pounds per shelf and the 3-Tier Wire Shelving Rack 11.8 inches wide rated 66 pounds per shelf',
+      caption: 'Sizes and rated loads belong to the two Sesoris products compared here, the Expandable Stacking Cabinet Shelves (Set of 2) and the 3-Tier Wire Shelving Rack in chrome. They are not general figures for every expandable or fixed rack.',
+    },
     eyebrow: 'Sesoris product comparison',
     title: 'Expandable Cabinet Shelves vs a Fixed 3-Tier Wire Rack',
     description: 'Compare the Sesoris expandable steel cabinet shelves with the fixed-size 3-tier chrome wire rack by width, height, rated load, cleaning, assembly, and price.',
@@ -236,6 +243,10 @@ export const comparisonGuides: ComparisonGuide[] = [
   },
   {
     slug: 'shoe-storage-types',
+    graphic: {
+      src: '/images/guides/three-shoe-storage-types-compared.webp',
+      alt: 'Graphic of three shoe storage types: a hanging organizer on a door, an open tiered rack and a closed cabinet',
+    },
     eyebrow: 'Shoe storage buying guide',
     title: 'Hanging vs Tiered vs Enclosed Shoe Storage',
     description: 'Compare hanging, tiered, and enclosed shoe storage by capacity, footprint, visibility, dust protection, access, and room fit.',
@@ -260,6 +271,10 @@ export const comparisonGuides: ComparisonGuide[] = [
   },
   {
     slug: 'storage-box-materials',
+    graphic: {
+      src: '/images/guides/plastic-fabric-woven-by-use.webp',
+      alt: 'Graphic of three storage box materials: plastic for damp places and stacking, fabric for light dry items on shelves, woven baskets for open living rooms',
+    },
     eyebrow: 'Storage box buying guide',
     title: 'Plastic vs Fabric vs Woven Storage Boxes',
     description: 'Compare plastic, fabric, and woven storage boxes by moisture resistance, structure, visibility, weight, appearance, and ideal use.',
@@ -284,6 +299,10 @@ export const comparisonGuides: ComparisonGuide[] = [
   },
   {
     slug: 'kitchen-rack-types',
+    graphic: {
+      src: '/images/guides/three-kitchen-rack-types-scene.webp',
+      alt: 'Graphic of a kitchen with three rack types: a wall-mounted shelf above the counter, a small corner rack and a freestanding rack on the floor',
+    },
     eyebrow: 'Kitchen rack buying guide',
     title: 'Wall-Mounted vs Freestanding vs Corner Kitchen Racks',
     description: 'Compare wall-mounted, freestanding, and corner kitchen racks by installation, capacity, counter use, flexibility, access, and cleaning.',
@@ -311,6 +330,10 @@ export const comparisonGuides: ComparisonGuide[] = [
   },
   {
     slug: 'desk-organizer-capacity',
+    graphic: {
+      src: '/images/guides/desk-organizer-types-by-capacity.webp',
+      alt: 'Graphic of four desk organizer types by capacity: a tray for few tools, drawers for many small supplies, a vertical file for paper and a modular system that scales',
+    },
     eyebrow: 'Desk organizer buying guide',
     title: 'Desk Organizers Compared by Capacity and Cost',
     description: 'Compare trays, drawer units, vertical organizers, and modular systems by capacity, footprint, access, flexibility, and relative cost.',
@@ -339,6 +362,10 @@ export const comparisonGuides: ComparisonGuide[] = [
   },
   {
     slug: 'small-home-storage-under-400-square-feet',
+    graphic: {
+      src: '/images/guides/small-home-four-storage-types.webp',
+      alt: 'Graphic of a small home with four storage types: a wall shelf, boxes under the bed, a rolling cart and a shallow tall shelf',
+    },
     eyebrow: 'Small-home storage guide',
     title: 'How to Choose Storage for a Home Under 400 Square Feet',
     description: 'A practical guide to choosing vertical, hidden, mobile, and modular storage for homes around 400 square feet or less.',

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
@@ -285,6 +286,12 @@ export default function FoodContainerDataPage() {
           <div className="rounded-2xl border border-[var(--brand-line)] bg-white p-5"><p className="text-3xl font-bold text-[var(--brand-deep)]">2 brands</p><p className="mt-1 text-sm text-[var(--ink-2)]">Rubbermaid and Glasslock</p></div>
           <div className="rounded-2xl border border-[var(--brand-line)] bg-white p-5"><p className="text-3xl font-bold text-[var(--brand-deep)]">mL + cup</p><p className="mt-1 text-sm text-[var(--ink-2)]">capacity shown in both units</p></div>
         </div>
+      </section>
+
+      <section className="mx-auto max-w-[1440px] px-[var(--gut)] py-6">
+        <figure className="mx-auto max-w-[640px]">
+          <Image src="/images/guides/food-container-size-by-milliliters.webp" alt="Graphic of four food container sizes: under 500 mL for sauces and snacks, 500 to 1,000 mL for lunch, 1,000 to 2,000 mL for family sides and over 2,000 mL for pantry storage" width={1200} height={1500} sizes="(max-width: 700px) 92vw, 640px" className="h-auto w-full rounded-2xl" />
+        </figure>
       </section>
 
       <section className="mx-auto max-w-[1440px] px-[var(--gut)] py-8">
