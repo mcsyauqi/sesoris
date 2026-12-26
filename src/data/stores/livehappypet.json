@@ -1538,5 +1538,411 @@
   "price": 152.99,
   "vid": "2003450633634033665",
   "inStock": true
+ },
+ {
+  "sku": "cat-exercise-wheel-31-inch-locking-gray:2119974891033063426",
+  "name": "Cat Exercise Wheel, 31.5 in., Locking, Washable Track, Gray",
+  "price": 99.99,
+  "vid": "2119974891033063426",
+  "inStock": true
+ },
+ {
+  "sku": "wooden-cat-wheel-36-inch-natural:1992920161144193026",
+  "name": "Wooden Cat Wheel, 35.8 in. Outer Diameter, Natural",
+  "price": 113.99,
+  "vid": "1992920161144193026",
+  "inStock": true
+ },
+ {
+  "sku": "large-cat-exercise-wheel-43-inch-black:1992920024913199106",
+  "name": "Large Cat Exercise Wheel, 43.3 in. Wood, Black",
+  "price": 158.99,
+  "vid": "1992920024913199106",
+  "inStock": true
+ },
+ {
+  "sku": "cat-tree-54-inch-2-condos-ladder:1898265961791201282",
+  "name": "Cat Tree with 2 Condos and Ladder, 54 in. (Light Gray)",
+  "price": 77.99,
+  "vid": "1898265961791201282",
+  "inStock": true
+ },
+ {
+  "sku": "cat-tree-54-inch-2-condos-ladder:1898265961791201283",
+  "name": "Cat Tree with 2 Condos and Ladder, 54 in. (Pink)",
+  "price": 77.99,
+  "vid": "1898265961791201283",
+  "inStock": true
+ },
+ {
+  "sku": "cat-tower-44-inch-condo-hammock:1977650504618631173",
+  "name": "Cat Tower with Condo and Hammock, 44 in. (Beige)",
+  "price": 46.99,
+  "vid": "1977650504618631173",
+  "inStock": true
+ },
+ {
+  "sku": "cat-tower-44-inch-condo-hammock:1977650504618631170",
+  "name": "Cat Tower with Condo and Hammock, 44 in. (Light Gray)",
+  "price": 46.99,
+  "vid": "1977650504618631170",
+  "inStock": true
+ },
+ {
+  "sku": "cat-tower-44-inch-condo-hammock:1977650504618631171",
+  "name": "Cat Tower with Condo and Hammock, 44 in. (Dark Gray)",
+  "price": 46.99,
+  "vid": "1977650504618631171",
+  "inStock": true
+ },
+ {
+  "sku": "cat-tower-44-inch-condo-hammock:1977650504618631169",
+  "name": "Cat Tower with Condo and Hammock, 44 in. (Pink)",
+  "price": 46.99,
+  "vid": "1977650504618631169",
+  "inStock": true
+ },
+ {
+  "sku": "stainless-steel-litter-box-with-lid-24-inch-mat:1976569563917737988",
+  "name": "Stainless Steel Litter Box with Lid, 23.6 in., Scoop and Mat",
+  "price": 50.99,
+  "vid": "1976569563917737988",
+  "inStock": true
+ },
+ {
+  "sku": "pop-up-cat-tent-3-tier-outdoor-54-inch:2123280406194675714",
+  "name": "Pop-Up Cat Tent, 3-Tier Outdoor Mesh Enclosure, 54 in.",
+  "price": 97.99,
+  "vid": "2123280406194675714",
+  "inStock": true
+ },
+ {
+  "sku": "outdoor-cat-tunnel-98-inch-wood-white:2034277758563176449",
+  "name": "Outdoor Cat Tunnel, 98 in. Modular Wood and Wire, White",
+  "price": 159.99,
+  "vid": "2034277758563176449",
+  "inStock": true
+ },
+ {
+  "sku": "outdoor-cat-house-3-story-5-doors-48-inch-gray:2003460718394646530",
+  "name": "Outdoor Cat House, 3-Story with 5 Doors, 48 in., Gray",
+  "price": 217.99,
+  "vid": "2003460718394646530",
+  "inStock": true
+ },
+ {
+  "sku": "catio-metal-wire-69-inch-cover-hammock:2034277543852150785",
+  "name": "Metal Wire Catio with Cover, 4 Perches and Hammock, 69 in.",
+  "price": 261.99,
+  "vid": "2034277543852150785",
+  "inStock": true
+ },
+ {
+  "sku": "catio-on-wheels-66-inch-wood-hammock-gray:2003463611928211458",
+  "name": "Wooden Catio on Wheels with Hammock, 66 in., Gray",
+  "price": 261.99,
+  "vid": "2003463611928211458",
+  "inStock": true
+ },
+ {
+  "sku": "woven-cat-bed-rotating-egg-basket-23-inch:2003459750697410562",
+  "name": "Woven Cat Bed, Rotating Egg Basket on Stand, 23.5 in.",
+  "price": 86.99,
+  "vid": "2003459750697410562",
+  "inStock": true
+ },
+ {
+  "sku": "covered-litter-box-drawer-top-exit-19-inch-pink:2123280762567524354",
+  "name": "Covered Litter Box with Pull-Out Drawer, 18.9 in., Pink",
+  "price": 44.99,
+  "vid": "2123280762567524354",
+  "inStock": true
+ },
+ {
+  "sku": "enclosed-litter-box-front-door-top-exit-22-inch:2003461792026177537",
+  "name": "Enclosed Litter Box, Front Door and Top Exit, 21.7 in.",
+  "price": 63.99,
+  "vid": "2003461792026177537",
+  "inStock": true
+ },
+ {
+  "sku": "stainless-steel-litter-box-enclosed-hood-24-inch:2130366330428923905",
+  "name": "Stainless Steel Litter Box, Enclosed Hood, 23.8 in., Gray",
+  "price": 57.99,
+  "vid": "2130366330428923905",
+  "inStock": true
+ },
+ {
+  "sku": "cat-cage-4-tier-narrow-41-inch-litter-box:2000919918117941255",
+  "name": "Narrow Cat Cage, 4-Tier with Hammock and Litter Box, 55 in.",
+  "price": 92.99,
+  "vid": "2000919918117941255",
+  "inStock": true
+ },
+ {
+  "sku": "small-cat-cage-3-tier-28-x-14-inch-wire:2084853952047386625",
+  "name": "Small Cat Cage, 3-Tier Wire Playpen, 28 x 14 x 41 in.",
+  "price": 50.99,
+  "vid": "2084853952047386625",
+  "inStock": true
+ },
+ {
+  "sku": "door-hanging-cat-tree-4-level-61-inch:2054119862262714370",
+  "name": "Door Hanging Cat Tree, 4 Levels, 58.5 to 61.5 in. (Beige and Natural)",
+  "price": 90.99,
+  "vid": "2054119862262714370",
+  "inStock": true
+ },
+ {
+  "sku": "door-hanging-cat-tree-4-level-61-inch:2054119862262714371",
+  "name": "Door Hanging Cat Tree, 4 Levels, 58.5 to 61.5 in. (Gray and Natural)",
+  "price": 90.99,
+  "vid": "2054119862262714371",
+  "inStock": true
+ },
+ {
+  "sku": "cat-wall-shelves-9-piece-pine-climbing-set:1993036293044215809",
+  "name": "Cat Wall Shelves, 9-Piece Pine Climbing Set with 2 Houses",
+  "price": 102.99,
+  "vid": "1993036293044215809",
+  "inStock": true
+ },
+ {
+  "sku": "hard-cat-carrier-top-window-22-inch-blue:2048999402769338372",
+  "name": "Hard Cat Carrier with Wire Door, 22.4 in., Gray and Blue",
+  "price": 44.99,
+  "vid": "2048999402769338372",
+  "inStock": true
+ },
+ {
+  "sku": "cat-tunnel-bed-foldable-50-inch-green:2122674008660283394",
+  "name": "Cat Tunnel Bed with Cushion and Hanging Balls, 49.6 in.",
+  "price": 39.99,
+  "vid": "2122674008660283394",
+  "inStock": true
+ },
+ {
+  "sku": "foldable-cat-stroller-4-wheel-tray-28-lb-blue:2082750163410534402",
+  "name": "Foldable Cat Stroller, 4 Wheels with Tray, 28 lb, Blue",
+  "price": 74.99,
+  "vid": "2082750163410534402",
+  "inStock": true
+ },
+ {
+  "sku": "ferret-cage-2-tier-rolling-metal-34-inch:1992890334529896450",
+  "name": "Ferret Cage, 2-Tier Rolling Metal, 34 in, Black",
+  "price": 67.99,
+  "vid": "1992890334529896450",
+  "inStock": true
+ },
+ {
+  "sku": "chinchilla-cage-4-tier-rolling-hammock-45-inch:2003467694512054274",
+  "name": "Chinchilla Cage, 4-Tier Rolling with Hammock, 45 in",
+  "price": 108.99,
+  "vid": "2003467694512054274",
+  "inStock": true
+ },
+ {
+  "sku": "hamster-cage-5-tier-tubes-tunnels-blue-18-inch:2003467974023426050",
+  "name": "Hamster Cage, 5-Tier with Tubes and Tunnels, 18.5 in, Blue",
+  "price": 59.99,
+  "vid": "2003467974023426050",
+  "inStock": true
+ },
+ {
+  "sku": "large-hamster-cage-2-tier-deep-base-tubes-23-inch:1991255400777814018",
+  "name": "Large Hamster Cage, 2-Tier with 11.8 in Deep Base, Black",
+  "price": 113.99,
+  "vid": "1991255400777814018",
+  "inStock": true
+ },
+ {
+  "sku": "wooden-hamster-cage-3-level-extra-large-45-inch:2003459470404657153",
+  "name": "Wooden Hamster Cage, 3-Level, Extra Large, 45 in",
+  "price": 119.99,
+  "vid": "2003459470404657153",
+  "inStock": true
+ },
+ {
+  "sku": "bunny-cage-rolling-hay-feeder-ramp-green-35-inch:2034278083566800897",
+  "name": "Bunny Cage, Rolling with Ramp and Hay Feeder, 35 in, Green",
+  "price": 78.99,
+  "vid": "2034278083566800897",
+  "inStock": true
+ },
+ {
+  "sku": "indoor-rabbit-cage-rolling-ramp-platform-41-inch:2003466330276929537",
+  "name": "Indoor Rabbit Cage, Rolling with Ramp and Platform, 41 in",
+  "price": 125.99,
+  "vid": "2003466330276929537",
+  "inStock": true
+ },
+ {
+  "sku": "rabbit-hutch-outdoor-2-story-pull-out-trays-54-inch:2003459503808094210",
+  "name": "Outdoor Rabbit Hutch, 2-Story with Pull-Out Trays, 54 in",
+  "price": 188.99,
+  "vid": "2003459503808094210",
+  "inStock": true
+ },
+ {
+  "sku": "rabbit-hutch-elevated-metal-frame-tray-36-inch:2130430656728735746",
+  "name": "Rabbit Hutch, Elevated with Metal Frame and Tray, 36 in",
+  "price": 107.99,
+  "vid": "2130430656728735746",
+  "inStock": true
+ },
+ {
+  "sku": "indoor-rabbit-hutch-feeding-trough-gray-44-inch:2130402768197459969",
+  "name": "Indoor Rabbit Hutch with Feeding Trough, 44 in, Gray",
+  "price": 116.99,
+  "vid": "2130402768197459969",
+  "inStock": true
+ },
+ {
+  "sku": "rabbit-pen-metal-run-with-shade-cover-73-inch:2003470586487615489",
+  "name": "Rabbit Pen, Metal Run with Shade Cover, 73 in, Green",
+  "price": 77.99,
+  "vid": "2003470586487615489",
+  "inStock": true
+ },
+ {
+  "sku": "parakeet-cage-detachable-rolling-stand-45-inch:2034276980054216705",
+  "name": "Parakeet Cage with Detachable Rolling Stand, 45 in, Black",
+  "price": 88.99,
+  "vid": "2034276980054216705",
+  "inStock": true
+ },
+ {
+  "sku": "large-bird-cage-rolling-stand-roof-top-62-inch:2123999927602565122",
+  "name": "Large Bird Cage with Rolling Stand, Roof Top, 62 in, Black",
+  "price": 108.99,
+  "vid": "2123999927602565122",
+  "inStock": true
+ },
+ {
+  "sku": "bird-cage-wide-flight-cage-slide-out-tray-30-inch:1992887555902447617",
+  "name": "Bird Cage, Wide Flight Style with Slide-Out Tray, 30 in",
+  "price": 48.99,
+  "vid": "1992887555902447617",
+  "inStock": true
+ },
+ {
+  "sku": "conure-cage-open-top-wrought-iron-18-x-18-x-30:2000871328150482946",
+  "name": "Conure Cage, Open Top Wrought Iron, 18 x 18 x 30 in",
+  "price": 66.99,
+  "vid": "2000871328150482946",
+  "inStock": true
+ },
+ {
+  "sku": "bird-perch-rolling-t-stand-tray-bowls-48-inch:2003458805427793921",
+  "name": "Bird Perch, Rolling T-Stand with Tray and Bowls, 48 in",
+  "price": 71.99,
+  "vid": "2003458805427793921",
+  "inStock": true
+ },
+ {
+  "sku": "bird-stand-3-ladders-toy-hook-rolling-63-inch:2003458980031799297",
+  "name": "Bird Stand with 3 Ladders, Toy Hook and Tray, 63 in, Gray",
+  "price": 96.99,
+  "vid": "2003458980031799297",
+  "inStock": true
+ },
+ {
+  "sku": "bird-bath-shell-basin-planter-base-32-inch-verdigris:2034261600300208130",
+  "name": "Bird Bath, Shell Basin with Planter Base, 32 in, Verdigris",
+  "price": 57.99,
+  "vid": "2034261600300208130",
+  "inStock": true
+ },
+ {
+  "sku": "bird-bath-flower-basin-planter-base-28-inch-bronze:2003365350285946882",
+  "name": "Bird Bath, Flower Basin with Planter Base, 28 in, Bronze",
+  "price": 42.99,
+  "vid": "2003365350285946882",
+  "inStock": true
+ },
+ {
+  "sku": "bird-bath-pedestal-cutout-rim-28-inch-green:2003362150755487746",
+  "name": "Bird Bath, Pedestal with Cutout Rim, 28 in, Antique Green",
+  "price": 44.99,
+  "vid": "2003362150755487746",
+  "inStock": true
+ },
+ {
+  "sku": "large-walk-in-chicken-coop-run-metal-10-x-20-ft:2120044340980019201",
+  "name": "Large Walk-In Chicken Coop Run, Metal, 9.8 x 19.5 ft",
+  "price": 238.99,
+  "vid": "2120044340980019201",
+  "inStock": true
+ },
+ {
+  "sku": "chicken-run-walk-in-metal-cover-6-6-x-3-3-ft:2001515203425386498",
+  "name": "Chicken Run, Walk-In Metal with Cover, 6.6 x 3.3 ft",
+  "price": 137.99,
+  "vid": "2001515203425386498",
+  "inStock": true
+ },
+ {
+  "sku": "chicken-tunnel-metal-run-with-cover-157-inch:2001480791712309250",
+  "name": "Chicken Tunnel, Metal Run with Cover and Corners, 157.5 in",
+  "price": 103.99,
+  "vid": "2001480791712309250",
+  "inStock": true
+ },
+ {
+  "sku": "duck-house-wooden-openable-roof-ramp-36-inch:2003470551433539585",
+  "name": "Duck House, Wooden with Openable Roof and Ramp, 36 in",
+  "price": 171.99,
+  "vid": "2003470551433539585",
+  "inStock": true
+ },
+ {
+  "sku": "chicken-nesting-box-4-hole-roll-out-with-legs:1932284240653107202",
+  "name": "Chicken Nesting Box, 4-Hole Roll-Out with Legs, Green",
+  "price": 101.99,
+  "vid": "1932284240653107202",
+  "inStock": true
+ },
+ {
+  "sku": "tortoise-enclosure-4-room-wooden-balcony-44-inch:2120051317500080130",
+  "name": "Tortoise Enclosure, 4-Room Wooden with Balcony, 44 in",
+  "price": 154.99,
+  "vid": "2120051317500080130",
+  "inStock": true
+ },
+ {
+  "sku": "tortoise-house-2-room-wooden-pull-out-tray-38-inch:2120055970737369090",
+  "name": "Tortoise House, 2-Room Wooden with Pull-Out Tray, 38 in",
+  "price": 104.99,
+  "vid": "2120055970737369090",
+  "inStock": true
+ },
+ {
+  "sku": "reptile-terrarium-wooden-sliding-glass-doors-31-inch:2034277857645219842",
+  "name": "Reptile Terrarium, Wooden with Sliding Glass Doors, 31.5 in",
+  "price": 86.99,
+  "vid": "2034277857645219842",
+  "inStock": true
+ },
+ {
+  "sku": "turtle-enclosure-wooden-3-windows-gray-36-inch:2034277795665989633",
+  "name": "Turtle Enclosure, Wooden with 3 Clear Windows, 36 in, Gray",
+  "price": 97.99,
+  "vid": "2034277795665989633",
+  "inStock": true
+ },
+ {
+  "sku": "walk-in-chicken-coop-metal-with-cover-6-6-x-6-6-ft:2001883780619739138",
+  "name": "Walk-In Chicken Coop, Metal with Cover, 6.6 x 6.6 ft",
+  "price": 125.99,
+  "vid": "2001883780619739138",
+  "inStock": true
+ },
+ {
+  "sku": "bearded-dragon-tank-120-gallon-glass-terrarium-48x24x24:2132438926907654145",
+  "name": "Bearded Dragon Tank 120 Gallon Glass Terrarium, 48x24x24",
+  "price": 274.99,
+  "vid": "2132438926907654145",
+  "inStock": true
  }
 ]
