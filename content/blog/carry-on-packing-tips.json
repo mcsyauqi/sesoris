@@ -111,7 +111,7 @@
     "Knowing what to leave out is just as important as knowing what to include. The TSA maintains a detailed list of prohibited items at [TSA.gov](https://www.tsa.gov/travel/security-screening/whatcanibring/all), but here are the most commonly forgotten ones that cause problems at security:",
     "• Full-size aerosol cans like hairspray, dry shampoo, or sunscreen over 3.4 ounces",
     "• Snow globes (yes, they count as a liquid)",
-    "• Lithium battery power banks over 100 watt-hours in checked bags (these must go in carry on, not checked luggage)",
+    "• Power banks and spare lithium batteries in checked bags. The [FAA requires them in carry-on](https://www.faa.gov/hazmat/packsafe/lithium-batteries) and limits lithium ion batteries to 100 watt-hours each without airline approval",
     "• Sharp objects like scissors with blades longer than 4 inches, box cutters, or multi-tools with blades",
     "• Gel shoe inserts or gel ice packs above the 3.4-ounce limit",
     "• Wrapped gifts (TSA may need to unwrap them for inspection)",
@@ -141,5 +141,6 @@
       "zippered-travel-document-organizer-silver-gray"
     ],
     "why": "Cubes keep outfits together, a flat-opening bag holds toiletries, and a document organizer keeps the passport and tickets in one pocket."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

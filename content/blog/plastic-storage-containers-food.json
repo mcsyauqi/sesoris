@@ -36,12 +36,12 @@
     "![Clear BPA-free plastic food storage containers with colorful prepped food inside a refrigerator](/images/blog/plastic-storage-containers-food-section-bpa-free.webp)",
     "### Common Plastic Types Used in Food Containers",
     "The type of plastic used in your containers matters. Most food-safe containers use one of these materials:",
-    "• **Polypropylene (PP, resin code 5):** One of the most common and food-safe plastics. It is microwave-safe, dishwasher-safe, and does not leach chemicals into food under normal use. Look for PP containers as your everyday workhorse.",
-    "• **High-Density Polyethylene (HDPE, resin code 2):** Sturdy and food-safe, often used for larger bulk storage containers. Good for dry goods and pantry items.",
+    "• Widely used for food containers. Many PP containers are sold as microwave-safe and dishwasher-safe, but check the mark on the piece you own. Look for PP containers as your everyday workhorse.",
+    "• Sturdy and often used for larger bulk storage containers. Good for dry goods and pantry items.",
     "• **Tritan copolyester:** A premium, BPA-free plastic that is exceptionally clear and durable. It resists staining and odor absorption better than standard polypropylene.",
     "• **Low-Density Polyethylene (LDPE, resin code 4):** Softer and more flexible, often found in squeeze bottles and bag-style containers rather than rigid storage containers.",
-    "**Avoid** containers made from polycarbonate (resin code 7 with \"PC\" marking) unless they are explicitly labeled BPA-free, as older polycarbonate products were the primary source of BPA concerns.",
-    "> Always check the bottom of your containers for the resin code and look for \"BPA-Free\" or \"Food Safe\" labeling before purchasing.",
+    "If you want to avoid BPA, skip polycarbonate. The NIEHS says [some, but not all, plastics marked 3 or 7 may be made with BPA](https://www.niehs.nih.gov/health/topics/agents/sya-bpa) and advises against microwaving polycarbonate food containers.",
+    "> > The resin code [tells you the type of plastic](https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables), not whether it is safe for food. For that, look for a \"BPA-free\" and a food-contact statement from the maker.",
     "For more guidance on food-safe plastics, [Good Housekeeping](https://www.goodhousekeeping.com) recommends looking for the microwave-safe and dishwasher-safe symbols on the container itself, as these tests also reflect the stability of the plastic under heat.",
     ":::read-also",
     "- [Food Storage Containers BPA Free: Ultimate Guide to Safe Food Storage in 2026](/blog/storage-containers-for-food-bpa-free-complete-tutorial-guide-2026)",
@@ -119,7 +119,7 @@
     "• Cons: can stain or retain odors, not suitable for very high heat, lifespan is shorter than glass or metal",
     "**Glass containers:**",
     "• Best for: oven-to-fridge meals, reheating food, long-term food storage, and adults who prefer non-porous surfaces",
-    "• Pros: non-porous, does not stain or absorb odors, can go from fridge to oven, more durable long-term",
+    "• Pros: non-porous, does not stain or absorb odors, many can be used in a preheated oven, lasts a long time if not dropped",
     "• Cons: heavy, breakable, more expensive per piece",
     "**Stainless steel containers:**",
     "• Best for: zero-waste households, packed lunches, outdoor activities, and dry goods",
@@ -130,7 +130,7 @@
     "**Q: Are all plastic food storage containers microwave-safe?**",
     "No. Not all plastic containers are rated for microwave use. Always check the bottom of the container for a microwave-safe symbol, which typically looks like a small microwave icon or wavy lines. Even microwave-safe plastics should not be used to cook food at high power for extended periods. Transfer food to a microwave-safe dish if you need to heat it for more than a couple of minutes.",
     "**Q: How long can food safely stay in plastic storage containers in the refrigerator?**",
-    "This depends on the food itself, not the container. As a general rule, most cooked leftovers are safe in the refrigerator for 3 to 4 days. Raw marinated proteins should be used within 2 days. Always label containers with the date stored and practice a first-in, first-out rotation. The container keeps food fresh, but it does not stop the natural process of food deterioration.",
+    "This depends on the food itself, not the container. The FDA storage chart gives [3 to 4 days in the refrigerator for cooked meat dishes, soups and stews](https://www.fda.gov/media/74435/download). It gives raw poultry and ground meat just 1 to 2 days. Always label containers with the date stored and practice a first-in, first-out rotation. The container keeps food fresh, but it does not stop the natural process of food deterioration.",
     "**Q: Can I freeze food in plastic storage containers?**",
     "Many plastic containers are freezer-safe, but you should always check the label. Look for a snowflake symbol or \"freezer-safe\" marking on the container. Leave about an inch of space at the top of the container when freezing liquids or soups, as they expand when frozen. Avoid freezing greasy or oily foods in standard plastic containers, as fat can cause the plastic to deteriorate faster. For more on freezer storage, see our [freezable food storage containers guide](/blog/freezable-food-storage-containers-ultimate-guide-safe-freezer-organization-2026).",
     "**Q: How do I get rid of tomato sauce stains on plastic containers?**",
@@ -152,5 +152,6 @@
       "rotating-snack-tray-food-storage-container-6-compartment"
     ],
     "why": "For the fridge and cabinet: an egg holder, an expandable shelf, and a divided tray with a lid."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

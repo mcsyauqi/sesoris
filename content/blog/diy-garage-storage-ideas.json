@@ -152,7 +152,7 @@
     "**Q: What wood should I use for DIY garage shelves?**",
     "For most DIY garage shelving, standard construction-grade 2x4 lumber for the frame and 3/4-inch plywood or OSB (oriented strand board) for the shelves is an excellent and affordable choice. Avoid using particleboard in the garage as it does not handle moisture or heavy loads as well as plywood.",
     "**Q: How much weight can a DIY pegboard wall hold?**",
-    "A properly mounted pegboard with hooks anchored to wall studs can typically hold individual hooks rated for 25 to 50 pounds each. Always check the manufacturer's rating on your specific hooks and distribute weight evenly across the board for the safest installation.",
+    "Check the rating on each hook, and remember that the board and its screws have a limit too, so spread heavy tools across several studs. Always check the manufacturer's rating on your specific hooks and distribute weight evenly across the board for the safest installation.",
     "**Q: How do I keep my garage organized after I set it up?**",
     "The most effective method is assigning a specific home to every single item in your garage and labeling everything clearly. When something has a designated place and everyone knows where that place is, the system maintains itself with minimal effort.",
     "**Q: Can I do these DIY garage projects as a complete beginner?**",
@@ -169,5 +169,6 @@
       "39-drawer-tool-organizer-cabinet-orange-black"
     ],
     "why": "Mix these with your own builds: a boltless floor unit, rails for long tools, and drawers for screws and nails."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

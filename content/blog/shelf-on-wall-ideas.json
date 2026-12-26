@@ -33,7 +33,7 @@
     "This is the step most DIY guides skip, and it is the one that causes the most problems. The type of wall you are working with determines which hardware you need, how much weight your shelf can safely hold, and whether a standard drill will even do the job.",
     "![Cross-section graphic of three wall types: a screw into a stud, a toggle bolt behind hollow drywall and an anchor in brick](/images/blog/shelf-fixing-by-wall-type.webp)",
     "### Drywall with Wood Studs",
-    "This is the most common wall type in US homes built after the 1950s. Wood studs run vertically behind the drywall, typically spaced 16 inches apart (though 24-inch spacing is also common in newer construction). A shelf bracket screwed directly into a stud can support significant weight, often 50 pounds or more per bracket depending on the screw size and bracket design. Use a stud finder before you mark anything. A good stud finder costs under $20 at any hardware store and will save you from the frustration of anchoring into nothing.",
+    "This is the most common wall type in US homes built after the 1950s. Wood studs run vertically behind the drywall, typically spaced 16 inches apart (though 24-inch spacing is also common in newer construction). A shelf bracket screwed directly into a stud can support significant weight, depending on the screw size and bracket design. Use a stud finder before you mark anything. A good stud finder costs under $20 at any hardware store and will save you from the frustration of anchoring into nothing.",
     "### Plaster Walls",
     "Older homes, particularly those built before the 1950s, often have plaster over wood lath rather than drywall. Plaster is harder and more brittle than drywall, and it requires carbide-tipped drill bits. Studs behind plaster walls are still your best anchor point. Avoid toggle bolts in plaster if you can, since the vibration from drilling can crack the plaster around the hole.",
     "### Concrete or Brick",
@@ -99,7 +99,7 @@
     "Floating shelves use a concealed mounting system, typically a metal rod or channel that slides into a hollow shelf board, so there are no visible brackets. They look clean and modern and work in nearly every room. The trade-off is that they are harder to install perfectly level and are generally limited to lighter loads unless the mounting rod is anchored directly into studs.",
     "**Best for:** Living rooms, bedrooms, entryways, and anywhere aesthetics are a priority.",
     "### Open Steel Industrial Shelves",
-    "Pipe-and-flange bracket systems using black steel pipe have remained popular because they are strong, affordable, and visually interesting. A standard 3/4-inch black iron pipe flange screwed into a stud can support well over 100 pounds. The industrial look pairs well with reclaimed wood shelf boards.",
+    "Pipe-and-flange bracket systems using black steel pipe have remained popular because they are strong, affordable, and visually interesting. A standard 3/4-inch black iron pipe flange screwed into a stud is one of the strongest options. The industrial look pairs well with reclaimed wood shelf boards.",
     "**Best for:** Kitchens, home offices, garages, and spaces with a modern-industrial or farmhouse aesthetic.",
     "### Adjustable Track Shelving",
     "Track systems use vertical metal tracks screwed into the wall, with bracket clips that slot in at any height. This is the most functional option for spaces where your storage needs change regularly, like a pantry, laundry room, or closet wall.",
@@ -134,7 +134,7 @@
     "For broader home organization strategies that complement your wall shelf setup, explore the [home organization ideas for small spaces](/blog/home-organization-ideas-for-small-spaces) resource.",
     "## FAQ: Frequently Asked Questions About Shelf on Wall Ideas",
     "**Q: How much weight can a floating shelf hold?**",
-    "It depends entirely on how the shelf is mounted. A floating shelf anchored into two wood studs with 3-inch screws can typically hold between 50 and 100 pounds depending on the bracket design. A floating shelf using only drywall anchors is usually limited to 20 to 30 pounds total. Always check the weight rating listed by the bracket or anchor manufacturer and plan conservatively.",
+    "It depends entirely on how the shelf is mounted. A floating shelf anchored into two wood studs with 3-inch screws is the stronger choice, up to the bracket maker's rating. A floating shelf using only drywall anchors should carry light items only. Always check the weight rating listed by the bracket or anchor manufacturer and plan conservatively.",
     "**Q: What is the best height to mount a wall shelf?**",
     "For shelves in living areas, 48 to 60 inches from the floor (roughly eye level for most adults) is the most ergonomic and visually balanced starting point. For shelves above a desk or workspace, 18 to 24 inches above the desk surface keeps items accessible without blocking sightlines. In kitchens, shelves are typically mounted 18 inches above the countertop to clear appliances and allow easy access.",
     "**Q: Can I install wall shelves in an apartment without damaging the walls?**",
@@ -149,5 +149,6 @@
   ],
   "productPicks": {
     "skip": "Wall shelves and mounting advice: not sold here."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

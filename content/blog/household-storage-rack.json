@@ -74,7 +74,7 @@
     "### What is a safe load capacity for a metal shelving unit?",
     "It depends on the product, but household units are typically rated 45 to 110 lbs per shelf. Always check the listing, distribute weight evenly, and put the heaviest items on the bottom tier so the rack stays stable and cannot tip.",
     "### Is it safe to mount wall shelves on drywall or block walls?",
-    "Yes, as long as you use the right anchors: toggle or butterfly anchors for drywall, and sleeve anchors or specialty plugs for lightweight concrete block. For loads above roughly 20 lbs per mounting point, anchor into studs or solid masonry, never into the surface layer alone. When in doubt, bring in an experienced handyman.",
+    "Yes, as long as you use the right anchors: toggle or butterfly anchors for drywall, and sleeve anchors or specialty plugs for lightweight concrete block. For heavy items, anchor into studs or solid masonry, never into the surface layer alone. When in doubt, bring in an experienced handyman.",
     "### How do I keep a metal rack from rusting near the laundry area?",
     "Choose a quality powder-coated or chrome finish, wipe it dry as soon as it gets wet, and keep it at least 12 inches from splash sources. Rubber caps under the feet protect the coating on the bottom from scraping against a wet floor.",
     "### What kind of rack works best for a rental home?",
@@ -92,5 +92,6 @@
       "corner-shelf-wire-shelving-l-shaped-4-tier-black"
     ],
     "why": "These wire racks cover the common sizes, from a compact unit for a corner to a tall one that also builds as an L."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

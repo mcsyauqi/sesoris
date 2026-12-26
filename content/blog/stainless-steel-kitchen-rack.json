@@ -117,7 +117,7 @@
     "> Caution: If your wall is reinforced concrete or hard brick, use a masonry bit (marked with a three-point triangular tip). Do not use a regular wood bit, because it will dull quickly.",
     "### Installation Safety Tips",
     "• Avoid mounting the rack directly above a lit burner",
-    "• Keep at least 12 inches between the rack and any direct heat source",
+    "• Keep the rack clear of the flame and steam, and follow the clearances in your stove manual",
     "• For tiled walls, use a ceramic tile bit so the tile does not crack",
     "• If you are unsure about the wall condition or hidden electrical wiring, consult a handyman first",
     "## How to Arrange a Stainless Steel Kitchen Rack for a Tidier Kitchen",
@@ -192,7 +192,7 @@
     "**Q: Can a stainless steel kitchen rack rust?**",
     "Stainless steel is designed to resist rust, but that does not mean it can never rust. Light rust can appear if the surface is deeply scratched and constantly exposed to moisture, or if it stays in contact with other metals (like plain iron wire) for a long time. Using grade 304 or 316 and caring for the rack properly will minimize this risk.",
     "**Q: What is the maximum load a stainless steel wall rack can hold?**",
-    "It depends on the steel thickness, the quality of the installation, and the condition of the wall. In general, a stainless steel wall rack for home use can hold 22 to 66 lbs when installed correctly with the right anchors. Always check the product specifications before buying.",
+    "It depends on the steel thickness, the quality of the installation, and the condition of the wall. It depends on the rack and the wall, so follow the maker's limit and use studs or solid masonry for cookware. Always check the product specifications before buying.",
     "**Q: Is a stainless steel rack safe for a kitchen with a gas stove?**",
     "Yes, stainless steel is heat resistant and not easily flammable. Still, place it beside the stove, not above the flames. The rack may not burn, but what sits on it can. For cabinets overhead, [GE Appliances](https://products.geappliances.com/appliance/gea-support-search-content?contentId=16627) calls for at least 30 inches between the cooking surface and the bottom of an unprotected wood or metal cabinet.",
     "**Q: How do I remove fingerprints from stainless steel?**",
@@ -216,5 +216,6 @@
       "expandable-dish-drying-rack-over-sink-gray-18-5-inch"
     ],
     "why": "A three-tier stainless cart, a kitchen cart with a stainless top, and a stainless dish rack for the sink."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

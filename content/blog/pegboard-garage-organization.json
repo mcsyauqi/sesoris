@@ -125,7 +125,7 @@
     ":::",
     "## FAQ: Frequently Asked Questions About Pegboard Garage Organization",
     "**Q: How much weight can a pegboard hold?**",
-    "This depends on the material and how it is mounted. A properly installed 1/4-inch hardboard panel supported by furring strips into wall studs can typically hold 100 pounds or more distributed across the board. Individual hooks are usually rated for 5 to 25 pounds each depending on size and material. For heavier tools, always use metal pegboard and heavy-duty steel hooks.",
+    "This depends on the material and how it is mounted. It depends on the board thickness, the furring strips and the studs behind them, so spread the load and keep the heaviest tools near the studs. Hooks have their own rating, which varies by size and material. For heavier tools, always use metal pegboard and heavy-duty steel hooks.",
     "**Q: What size pegboard should I start with?**",
     "A 4-foot by 8-foot panel is the most popular starting size because it covers a large area, is easy to find at home improvement stores, and fits neatly between standard stud spacings. If you have a smaller wall or want to start smaller, a 2-foot by 4-foot panel is a great entry point.",
     "**Q: Do I need to mount pegboard into studs?**",
@@ -148,5 +148,6 @@
       "utility-cart-3-tier-rolling-tool-cart-drawer-black"
     ],
     "why": "If a full pegboard is more than you need, wall rails with movable hooks do a similar job, and one cart has pegboard sides."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

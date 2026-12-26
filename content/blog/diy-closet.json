@@ -163,7 +163,7 @@
     "**Q: What is the cheapest way to build a DIY closet?**",
     "The most budget-friendly approach uses standard pine boards from a home improvement store rather than premium plywood or melamine systems. Paint everything with white interior latex paint and use simple L-bracket shelf supports rather than a full panel-and-pin system. A basic reach-in closet can be built for under US$150 to US$200 this way, though the result will be less polished than a higher-budget build.",
     "**Q: Do I need to find wall studs to build a closet?**",
-    "Yes, absolutely. Any shelf cleat, bracket, or hanging rod bracket that will bear weight needs to be anchored into a wall stud or with appropriate heavy-duty wall anchors rated for the expected load. A loaded clothes rod can easily bear 50 to 100 pounds or more, which drywall alone cannot support safely.",
+    "Yes, absolutely. Any shelf cleat, bracket, or hanging rod bracket that will bear weight needs to be anchored into a wall stud or with appropriate heavy-duty wall anchors rated for the expected load. A loaded clothes rod is heavy, and drywall alone cannot support it safely.",
     "**Q: Can I build a DIY closet without power tools?**",
     "It is possible but much more difficult. If you do not own a circular saw or miter saw, take your cut list to a home improvement store and have them make the cuts for you. You can then assemble everything with a hand drill, though a power drill makes the job much faster and easier.",
     "**Q: What is the best paint color for a DIY closet interior?**",
@@ -183,5 +183,6 @@
       "cube-organizer-8-cube-with-doors-and-hanging-rod"
     ],
     "why": "Once the closet is built, dividers, a door shoe rack, and a cube unit finish the inside without more cutting."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

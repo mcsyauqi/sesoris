@@ -51,13 +51,13 @@
     "## Fast Cleanup After Guests Leave",
     "Eid cleanup feels crushing because it all gets done at once, late at night, when you're already exhausted. Switch to a staggered approach: every time a wave of guests leaves, spend 10 minutes carrying dirty plates to the sink, wiping spills, and refilling anything running low. The table is ready for the next wave, and the nighttime workload shrinks dramatically.",
     "The most efficient final cleanup order: scrape leftover food from plates into one container first, then soak all the dishes in hot soapy water for 10 minutes. While they soak, wipe the table and move any food still worth keeping into airtight containers. After soaking, the oil and coconut milk residue lets go far more easily and dishwashing time is cut nearly in half.",
-    "Don't cram leftovers into the fridge in their big pots. Transfer them into small, uniform containers so one pot doesn't hog half a shelf. Opor and rendang keep for 2 to 3 days in the fridge as long as you bring them to a full boil each time you reheat, and how to arrange them so nothing gets forgotten and spoils is covered in our [fridge organizer guide](/blog/organizer-kulkas).",
+    "Don't cram leftovers into the fridge in their big pots. Transfer them into small, uniform containers so one pot doesn't hog half a shelf. Cooked meat dishes such as opor and rendang keep for 3 to 4 days in the fridge, according to the [FDA storage chart](https://www.fda.gov/media/74435/download), so put them away within 2 hours and reheat only the portion you will eat. How to arrange them so nothing gets forgotten is covered in our [fridge organizer guide](/blog/organizer-kulkas).",
     "Finally, return the serving dishes and spare tablecloths to their usual spots within 24 hours. Put it off, and they'll camp out in the corner of the living room for weeks.",
     "## Frequently Asked Questions",
     "### My dining table only seats 4, but I might have 25 guests. How do I set it up?",
     "Don't use the table for seated dining. Turn it into a buffet table and pull the chairs away so people can circulate around it. Set up a separate seating area in the living room with side tables or lap trays. Eid guests generally eat briefly while chatting, not through a formal hour-long sit-down meal.",
     "### How do I keep ketupat from turning hard or slimy through the day?",
-    "Keep uncut ketupat at room temperature, hung up so air can circulate, and cut only what each wave of guests needs. Cut ketupat left uncovered for more than 4 hours starts drying out on the surface, so keep the dish covered and cut a fresh batch when the next wave arrives.",
+    "Keep uncut ketupat at room temperature, hung up so air can circulate, and cut only what each wave of guests needs. Cut ketupat dries out on the surface when it sits uncovered, so keep the dish covered, put it away within 2 hours, and cut a fresh batch when the next wave arrives.",
     "### Should the cookie jars go on the dining table or the coffee table?",
     "The coffee table, away from the main food. Cookies get eaten while chatting, whereas opor and ketupat need a plate and room to serve. Mixing the two crowds everyone around one table and sends cookie crumbs into the curry dishes.",
     "### How many plates and glasses should I prepare?",
@@ -71,5 +71,6 @@
   "dateFormatted": "June 26, 2026",
   "productPicks": {
     "skip": "Tableware and linens for the holiday table: not sold here."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

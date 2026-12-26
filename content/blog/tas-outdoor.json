@@ -25,7 +25,7 @@
     "A good daypack weighs less than 1 kg, has a built-in rain cover, and a simple hip belt to distribute the load. Front or side panel access makes it easy to grab items without opening the main compartment.",
     "### Carrier / Backpacking Pack (40-80 Liters)",
     "A carrier is for multi-day hikes or camping when you need to carry all your sleeping, cooking, and survival gear. A capacity of 40-55 liters works well for 2-3 day trips, while 55-80 liters suits 4+ day expeditions or cold weather requiring a thick sleeping bag.",
-    "Critical features on a carrier are the frame system (internal frame is more popular now), adjustable torso length, a padded hip belt supporting 60-70% of the load, and multiple access points. A good carrier makes a 15 kg load feel like 10 kg because of optimal weight distribution.",
+    "Critical features on a carrier are the frame system (internal frame is more popular now), adjustable torso length, a padded hip belt that carries most of the load, and multiple access points. A good carrier makes a 15 kg load feel like 10 kg because of optimal weight distribution.",
     "### Duffle Bag (40-120 Liters)",
     "A duffle bag is ideal for base camp or traveling to outdoor locations that don't require long trekking. For example, camping near a parking area, rafting where the bag is transported by boat, or as checked luggage that gets transferred to a carrier at base camp.",
     "Duffle advantages include a large opening for easy packing, typically water-resistant material, and the ability to fold compactly when empty. Some premium models come with backpack straps so you can carry them on foot when needed.",
@@ -42,7 +42,7 @@
     "| 4-7 days | 55-70 L | Large carrier | 15-20 kg | Expedition, thru-hiking |",
     "| 7+ days | 70-80 L | XL carrier | 18-25 kg | Remote expedition |",
     "| Base camp | 60-120 L | Duffle | Variable | Car camping, rafting trip |",
-    "Golden rule: the total weight of your filled bag should not exceed 20-25% of your body weight. If you weigh 60 kg, your maximum bag weight is 12-15 kg.",
+    "Keep the filled bag light enough to walk comfortably, and test it at home before a long trip. If your shoulders ache after a short walk, take something out.",
     "## 7 Essential Features of Quality Outdoor Bags",
     "Not all outdoor bags are created equal. Here are features that distinguish quality bags from ordinary ones:",
     "1. **Adjustable suspension system** - torso length must be adjustable because everyone has different body proportions",
@@ -67,7 +67,7 @@
     "Also make sure to use dry bags or trash bag liners inside your bag for extra waterproofing. A rain cover alone often isn't enough during prolonged heavy rain because water can seep in from the back area that isn't covered.",
     "![Demonstration of correct carrier packing with proper weight distribution](/images/blog/tas-outdoor-section2.webp)",
     "## Caring for Your Outdoor Bag for Longevity",
-    "An outdoor bag is an investment that can last 5-10 years if properly maintained. After each trip, empty it completely and turn the inside out to clean sand or dirt. Never wash your outdoor bag in a washing machine because agitation can damage the waterproof coating and stitching.",
+    "An outdoor bag is an investment that can last for many years if properly maintained. After each trip, empty it completely and turn the inside out to clean sand or dirt. Never wash your outdoor bag in a washing machine because agitation can damage the waterproof coating and stitching.",
     "For deep cleaning, use a soft sponge with outdoor gear-specific soap. Rinse with clean water and dry in a shaded place - avoid direct sunlight which can damage nylon material. Store the bag open, not in a stuff sack, so the foam padding doesn't become permanently compressed.",
     "If zippers start sticking, apply zipper lubricant or beeswax. Check all buckles and straps before each trip to ensure nothing is worn or cracked. Small repairs early on are cheaper than buying a new bag.",
     ":::read-also See also: [Storage Boxes for Home: The Best 2026 Buying Guide](/blog/storage-boxes-for-home) for storing outdoor gear at home :::",
@@ -90,10 +90,10 @@
     "### Can outdoor bags be washed?",
     "Yes, but never use a washing machine. Hand wash with a soft sponge and outdoor gear-specific soap. Rinse thoroughly and dry in a shaded place. Don't use regular detergent as it can damage the DWR (Durable Water Repellent) coating on the bag material.",
     "### What's the difference between internal frame and external frame carriers?",
-    "Internal frame carriers have a frame inside the bag providing a slimmer profile and center of gravity closer to your body, ideal for narrow technical trails. External frame carriers have a frame outside providing better back ventilation and can carry heavier loads, ideal for wide and flat trails. Currently 95% of modern carriers use internal frames.",
+    "Internal frame carriers have a frame inside the bag providing a slimmer profile and center of gravity closer to your body, ideal for narrow technical trails. External frame carriers have a frame outside providing better back ventilation and can carry heavier loads, ideal for wide and flat trails. Most modern carriers use internal frames.",
     "",
     "**Q: How long do quality home organization products typically last?**",
-    "With proper routine care, food-grade plastic products last 3-5 years, while borosilicate glass and grade 304 stainless steel can last 10+ years. Key factors are consistent maintenance and avoiding extreme temperature exposure.",
+    "It depends on how often you use the bag and how you store it. Zippers, buckles and the inner coating usually wear first. Clean off dirt, dry the bag fully, and store it empty in a cool, dry place.",
     "",
     "**Q: Is this product food-safe?**",
     "Ensure the product is labeled \"food-grade\" or \"BPA-free\" before using it for food storage. Safe materials include borosilicate glass, grade 304 stainless steel, and certified food-grade plastic. Avoid plastic without food safety certification, especially for hot or oily foods.",
@@ -101,8 +101,8 @@
     "**Q: How do I clean and maintain it?**",
     "Wash with mild dish soap and warm water. Avoid abrasive sponges that can scratch the surface. For stubborn stains, use a baking soda and water paste as a natural cleaner. Dry completely before storing to prevent mold and bacteria.",
     "",
-    "**Q: What is the price difference between local and imported products?**",
-    "Local Indonesian products are typically 30-50% more affordable than imports of similar quality. For daily home organization needs, local products meet the standard. Consider imports only if you need specific features not available in the local market.",
+    "**Q: How do I compare prices before I buy?**",
+    "Compare the total price, the fabric, the zippers, the fit of the hip belt and the warranty. Try the bag on with weight inside if you can, because fit matters more than origin.",
     "",
     "**Q: Where should I buy products like this?**",
     "You can buy at offline stores like ACE Hardware, IKEA, or major hypermarkets, or via online marketplaces like Tokopedia, Shopee, and [Sesoris](https://www.sesoris.com/). Check seller ratings, real product photos, and return policies before buying online.",
@@ -117,5 +117,6 @@
       "zippered-travel-document-organizer-silver-gray"
     ],
     "why": "We do not sell outdoor bags, but these sort what goes inside: cubes and pouches for clothes, and a zip wallet for documents."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

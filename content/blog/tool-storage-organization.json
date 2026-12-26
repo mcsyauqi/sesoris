@@ -134,7 +134,7 @@
     "**Q: How do I prevent tools from rusting in storage?**",
     "Moisture is the enemy of metal tools. Store tools in a climate-controlled area whenever possible, use silica gel packets inside enclosed tool chests, apply a thin coat of machine oil or paste wax to bare metal surfaces before long-term storage, and never put tools away wet. A dehumidifier in your garage is a worthwhile investment if you live in a humid climate.",
     "**Q: Should I store power tools with batteries inserted?**",
-    "Most manufacturers recommend removing batteries from cordless power tools for long-term storage. Lithium-ion batteries stored at a partial charge of around 40 to 60 percent last longer than those stored fully charged or fully depleted. Store batteries at room temperature away from direct sunlight and extreme heat.",
+    "Most manufacturers recommend removing batteries from cordless power tools for long-term storage. Follow the storage charge level in your battery manual, and keep packs in a cool, dry place away from anything that burns. Store batteries at room temperature away from direct sunlight and extreme heat.",
     "**Q: How do I organize tools I use only occasionally?**",
     "Seasonal or rarely used tools belong on upper shelves or in overhead storage where they are out of the way but still findable. Label their storage location clearly. You might also consider a clear plastic tote with a lid for tools tied to a specific project type, such as tile work or electrical work, so everything for that task is together when you need it.",
     "**Q: What is the most cost-effective first step in setting up tool storage?**",
@@ -152,5 +152,6 @@
       "tool-organizer-wall-rack-49-5-inch-9-hooks"
     ],
     "why": "Small parts in clear drawers, hand tools in a rolling cabinet, and long tools on wall rails."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

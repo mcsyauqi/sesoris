@@ -103,7 +103,7 @@
     "> A simple label with a food name and date is the single most effective thing you can do to reduce food waste in your fridge.",
     "Here are my favorite labeling strategies for home fridges in 2026:",
     "1. Use dry-erase labels or reusable silicone labels on your bins so you can change categories as your habits evolve",
-    "2. Write the prep or pack date on every leftover container, most cooked foods are safe for three to four days in the fridge",
+    "2. Write the prep or pack date on every leftover container; the [FDA storage chart](https://www.fda.gov/media/74435/download) gives most cooked dishes three to four days in the fridge",
     "3. Color-code bins by family member for households with picky eaters or separate dietary needs",
     "4. Use a small whiteboard on the fridge door to list what leftovers are inside that week",
     "5. Label produce bins with the storage date so you know what to use first",
@@ -166,5 +166,6 @@
       "rotating-snack-tray-food-storage-container-6-compartment"
     ],
     "why": "Eggs, bottles, and cut snacks cause most of the fridge clutter, and each of these gives one of them a set place."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

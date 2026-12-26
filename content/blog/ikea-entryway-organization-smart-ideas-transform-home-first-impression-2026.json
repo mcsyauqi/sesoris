@@ -78,7 +78,7 @@
     "Small entryways require creative solutions. Here are proven strategies using IKEA products:",
     "### Vertical Wall Systems",
     "**ALGOT Wall Upright System ($15.00 per upright)**",
-    "Create a custom storage wall using ALGOT uprights and various shelves, hooks, and baskets. This system can hold up to 100 pounds when properly installed.",
+    "Create a custom storage wall using ALGOT uprights and various shelves, hooks, and baskets. Follow the load limit on the IKEA product page and in the assembly instructions.",
     "**SKÅDIS Pegboard System ($9.99)**",
     "This versatile pegboard system allows infinite customization. Add hooks, baskets, and small containers to create a personalized organization hub.",
     "### Under-Stair Storage Solutions",
@@ -167,7 +167,7 @@
     "• Install temporary PINNIG hooks for guest coat storage",
     "## FAQ: Frequently Asked Questions About IKEA Entryway Organization",
     "**Q: How much weight can IKEA wall-mounted storage hold?**",
-    "IKEA wall-mounted storage varies by product. TRONES units hold up to 22 pounds when properly installed in drywall with appropriate anchors. PINNIG coat racks support up to 33 pounds distributed across all hooks. Always follow installation instructions and use appropriate wall anchors for your wall type.",
+    "IKEA wall-mounted storage varies by product. Check the current load limit on each IKEA product page, because it depends on the wall and the fixings. Screw racks into studs where you can, and spread heavy coats across the hooks. Always follow installation instructions and use appropriate wall anchors for your wall type.",
     "**Q: Can IKEA entryway furniture be painted or customized?**",
     "Yes! Most IKEA furniture can be painted with appropriate primers and paints. Laminated surfaces require special bonding primers. Popular customization options include painting HEMNES units to match décor, adding decorative hardware to BISSA cabinets, and applying vinyl wraps to TRONES units for custom colors.",
     "**Q: What's the best IKEA solution for very narrow entryways?**",
@@ -187,5 +187,6 @@
   ],
   "productPicks": {
     "skip": "IKEA entryway guide; our items would confuse the comparison."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

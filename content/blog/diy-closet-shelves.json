@@ -87,7 +87,7 @@
     "2. Mark the screw hole locations on the wall with a pencil",
     "3. Pre-drill pilot holes to prevent the wood from splitting",
     "4. Drive screws through the cleat and into the wall studs at every available stud location",
-    "5. Where there is no stud, use a heavy-duty wall anchor rated for at least 50 pounds",
+    "5. • Where there is no stud, use a heavy-duty wall anchor rated well above the load, and keep that shelf light",
     "6. Repeat for every shelf level in your layout",
     "For shelves wider than 36 inches, add a center support cleat or a vertical divider panel to prevent the shelf from sagging under weight over time. This is especially important if you plan to stack heavy folded clothes or store bins on the shelf.",
     "> A 3/4-inch plywood shelf that is 36 inches wide and unsupported in the center will eventually bow under heavy loads. Always support long spans at the midpoint.",
@@ -181,5 +181,6 @@
       "freestanding-garment-rack-shelves-white"
     ],
     "why": "If you would rather skip the carpentry, ready-made wire shelves with a rod do the same job, and dividers keep the stacks straight."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

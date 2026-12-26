@@ -30,7 +30,7 @@
     "### Floating Corner Shelves for a Modern Minimalist Look",
     "Floating corner shelves are the gold standard for modern living rooms. They are mounted directly to the wall so there are no visible brackets cluttering the look. You can install a single shelf at eye level for a clean, gallery-style display, or stack three to five shelves at varying heights for a more dynamic arrangement. Pair them with a matching finish, like white or light oak, to create a cohesive and airy feel.",
     "• Choose shelves that are at least 10 to 12 inches deep to hold books, plants, and framed photos comfortably",
-    "• Use an invisible bracket system rated for at least 25 pounds per shelf to keep things secure",
+    "• Use an invisible bracket system screwed into studs and rated above the weight you plan to display",
     "• Stagger the shelf heights asymmetrically for a more visually interesting display",
     "• Group items in odd numbers (threes and fives) when styling for a naturally balanced look",
     "### Corner Ladder Shelves for Bohemian or Farmhouse Style",
@@ -96,7 +96,7 @@
     "### Metal Corner Shelves",
     "Metal corner shelves, particularly those with black powder-coated finishes, are a staple of industrial and modern decor. They are incredibly durable, easy to clean, and tend to be more affordable than solid wood options. Metal wire corner shelves are also popular for pantries and closets because they allow air circulation and make it easy to see what is stored on each level.",
     "### Glass Corner Shelves",
-    "Glass corner shelves are a popular choice for bathrooms and living rooms where a light, airy feel is the goal. They reflect light beautifully and make small spaces feel larger. Always look for tempered glass shelves rated for at least 25 pounds per shelf, and ensure the wall anchors are appropriate for your wall type (drywall, plaster, or tile).",
+    "Glass corner shelves are a popular choice for bathrooms and living rooms where a light, airy feel is the goal. They reflect light beautifully and make small spaces feel larger. Choose tempered glass shelves with a stated load limit, and ensure the wall anchors are appropriate for your wall type (drywall, plaster, or tile).",
     "### Acrylic and Floating Bracket Shelves",
     "Clear acrylic corner shelves are a modern, nearly invisible option that suits minimalist interiors perfectly. Because the shelf itself is transparent, it appears to float in the corner without visually cluttering the space. These work especially well in small bathrooms and powder rooms.",
     "## How to Style Your Corner Shelves Like a Pro",
@@ -127,9 +127,9 @@
     "**Q: How do I install a floating corner shelf without visible brackets?**",
     "Most floating corner shelves use a hidden bracket system where metal rods or a mounting plate are anchored to the wall studs or with appropriate drywall anchors, and the shelf slides over or onto the hardware. Always anchor into studs whenever possible for the most secure installation. If studs are not available in the corner location, use heavy-duty toggle bolts rated for the weight you plan to put on the shelf.",
     "**Q: Can corner shelves hold a TV?**",
-    "Yes, corner TV shelves and corner TV stands are widely available and specifically designed for this purpose. Look for a corner TV stand with a weight rating that exceeds your TV's weight by at least 50 percent to be safe. Most 55-inch TVs weigh between 40 and 60 pounds, so look for a stand rated for at least 75 to 90 pounds.",
+    "Yes, corner TV shelves and corner TV stands are widely available and specifically designed for this purpose. Look for a corner TV stand with a weight rating that exceeds your TV's weight by at least 50 percent to be safe. Look up the weight of your TV on the maker's page before you choose a stand.",
     "**Q: What is the best way to anchor corner shelves into tile in the bathroom?**",
-    "Drilling into tile requires a carbide-tipped tile drill bit used at a slow speed without hammer mode to avoid cracking the tile. Use a waterproof sealant around any anchors you install in a wet area like a shower. Alternatively, use adhesive-mounted corner shelves designed specifically for tile surfaces, which can hold up to 15 pounds without any drilling.",
+    "Drilling into tile requires a carbide-tipped tile drill bit used at a slow speed without hammer mode to avoid cracking the tile. Use a waterproof sealant around any anchors you install in a wet area like a shower. Alternatively, use adhesive-mounted corner shelves designed for tile, within the weight printed on the pack, and keep glass bottles off them.",
     "**Q: How do I keep my corner shelves from looking cluttered?**",
     "The key is editing. Limit each shelf to three to five items maximum, use matching containers and baskets to corral small objects, vary heights and textures, and leave at least a third of the shelf surface visible and empty. Revisit your shelf styling every few months and remove anything that has accumulated without intention.",
     "## Conclusion",
@@ -143,5 +143,6 @@
       "corner-bread-box-double-layer-bamboo-black"
     ],
     "why": "These fit a corner without custom work: a slim quarter-round shelf, an L-shaped wire unit, and a bread box made for the counter corner."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

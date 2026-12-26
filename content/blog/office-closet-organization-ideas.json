@@ -103,7 +103,7 @@
     "**Q: How deep does a closet need to be for a desk?**",
     "There is no single minimum, because your knees and chair can sit outside the closet line. Measure the inside depth and make sure the space under the desk stays clear. A shallow desk board works if you push the screen to the back and keep the keyboard near the front.",
     "**Q: Where should the monitor go in a closet office?**",
-    "Directly in front of you. OSHA workstation guidance recommends a monitor at least 20 inches away with the top line of the screen at or below eye level. In a shallow closet, place the screen at the back edge of the desk and use a separate keyboard.",
+    "Directly in front of you. [OSHA workstation guidance](https://www.osha.gov/etools/computer-workstations/components/monitors) recommends a monitor at least 20 inches away with the top line of the screen at or below eye level. In a shallow closet, place the screen at the back edge of the desk and use a separate keyboard.",
     "**Q: Can I keep a printer in a closet office?**",
     "Yes. Put it on a waist-level shelf or a wire unit so you can reach the paper tray, keep space around it for air to move, and run its cord down the same side wall as the rest of the cables.",
     "**Q: What should I do with the closet doors?**",
@@ -123,5 +123,6 @@
       "stackable-storage-bins-24-pack"
     ],
     "why": "Set a slim wire unit inside the closet, a rolling file cabinet below, and open bins for the small supplies."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

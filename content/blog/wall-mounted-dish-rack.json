@@ -66,7 +66,7 @@
     "• Pot or pan lids",
     "### Material and Durability",
     "For humid, warm climates, a rust-resistant material is a must. I strongly recommend grade 304 stainless steel as the best choice for long-term durability. Quality aluminum is also a good, more affordable option.",
-    "Avoid materials that are only coated with paint or thin chrome, because that coating tends to peel within 1-2 years from constant exposure to water and humidity.",
+    "Avoid materials that are only coated with paint or thin chrome, because that coating can peel and rust with constant exposure to water.",
     "### Drip Tray System",
     "This is an often-overlooked but very important feature. A **drip tray** is the water-catching tray beneath the rack that collects drips from freshly washed dishes. Make sure the drip tray:",
     "• Is easy to remove for cleaning",
@@ -184,5 +184,6 @@
       "expandable-dish-drying-rack-over-sink-gray-18-5-inch"
     ],
     "why": "If you cannot drill into the wall, these two dry dishes over the sink instead."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

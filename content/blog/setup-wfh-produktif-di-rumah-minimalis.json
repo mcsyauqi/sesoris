@@ -50,7 +50,7 @@
     "> **Practical tip:** If your work area is in the bedroom, store work gear in closed bins, not on open shelves. Work items that stay visible after hours are the most common reason remote workers cannot get work off their minds at night.",
     "## Frequently Asked Questions",
     "### What is the minimum footprint for a WFH work area in a small home?",
-    "About 4 feet wide by 28 inches deep: a desk around 40 inches wide plus roughly 24 inches of chair pull-back room. If you use an external monitor, look for a desk at least 24 inches deep so the eye-to-screen distance stays at 20 to 28 inches.",
+    "About 4 feet wide by 28 inches deep: a desk around 40 inches wide plus roughly 24 inches of chair pull-back room. If you use an external monitor, look for a desk at least 24 inches deep so your eyes stay at least [20 inches from the screen](https://www.osha.gov/etools/computer-workstations/components/monitors), the minimum OSHA lists.",
     "### Can a folding desk support a monitor?",
     "Most steel-frame folding desks hold 45 to 65 lbs, while a 24-inch monitor weighs only about 7 to 11 lbs. The real issue is usually hinge wobble, not weight. Tighten the bolts every two to three months and add rubber pads under the feet.",
     "### What if there is no outlet near my work corner?",
@@ -73,5 +73,6 @@
       "laptop-stand-foldable-aluminum-7-heights-black"
     ],
     "why": "For a small room, compare two rolling desks with adjustable height and a stand that folds flat after work."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

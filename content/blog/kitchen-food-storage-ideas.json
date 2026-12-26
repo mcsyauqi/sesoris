@@ -165,7 +165,7 @@
     "To see more current trends, visit [home organization trends 2026](/blog/tren-home-organization-2026), which covers a range of innovations in the home organization world.",
     "## FAQ: Common Questions About Kitchen Food Storage Ideas",
     "**Q: How long can dry goods last when stored in an airtight container?**",
-    "Dry goods like rice, flour, and sugar can generally last 6 to 12 months in an airtight container kept in a cool, dry spot, far longer than in their original opened packaging. Still, always check the manufacturer's expiration date as your main guide.",
+    "It depends on the food. [NDSU Extension gives](https://www.ndsu.edu/agriculture/extension/publications/food-storage-guide-answers-question) opened white flour 6 to 8 months, sugar 18 to 24 months and opened plain rice about 1 year in a cool, dry spot. An airtight container keeps out moisture and pests during that time, but it does not replace the date on the package.",
     "**Q: Is all plastic safe for storing food?**",
     "Not all plastic is safe. Make sure to choose containers labeled **food-grade** and **BPA-free**. Avoid using plastic containers that were not designed for food, like paint buckets or industrial containers, because they can contain harmful chemicals.",
     "**Q: What is the best way to store shallots and garlic?**",
@@ -189,5 +189,6 @@
       "food-storage-containers-glass-coffee-canister-set"
     ],
     "why": "Use the door for cans and packets, a mesh cart for produce, and glass canisters for the staples you use daily."
-  }
+  },
+  "dateModified": "2026-12-26"
 }

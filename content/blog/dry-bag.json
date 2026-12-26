@@ -32,7 +32,7 @@
     "However, zip-lock dry bags are generally less reliable for full submersion compared to roll-top. The zip seal can wear over time and small sand particles can interfere with the closure function. Better suited for splash and rain protection than for full water submersion activities.",
     "### Compression Dry Bag",
     "Compression dry bags combine waterproofing with compression capabilities. Equipped with valves or compression straps to remove air and compact contents. Very useful for packing bulky items like sleeping bags or clothes into more compact form.",
-    "More expensive than standard roll-top bags, but the space savings are significant - can reduce volume by up to 50%. The best choice for backpackers carrying limited-capacity packs.",
+    "More expensive than standard roll-top bags, but the space savings are significant - can reduce volume. The best choice for backpackers carrying limited-capacity packs.",
     "![Three dry bag types: a roll-top bag with the best seal, a zip-lock pouch for quick access, and a compression bag that packs smaller](/images/blog/dry-bag-three-closures.webp)",
     "### Dry Bag Backpack",
     "A hybrid between dry bag and backpack, equipped with shoulder straps and sometimes a hip belt. Perfect for activities requiring mobility like canyoneering, stand-up paddleboarding, or hiking to waterfalls where you need to carry a dry bag as your main pack.",
@@ -44,7 +44,7 @@
     "### Nylon with TPU or Silicone Coating",
     "Nylon (usually 210D or 420D) with TPU (Thermoplastic Polyurethane) or silicone coating offers the best balance between weight, durability, and waterproofing. Lighter and more flexible than PVC, plus more compact when folded. The material of choice for serious backpackers and outdoor enthusiasts.",
     "### Full TPU (Thermoplastic Polyurethane)",
-    "Full TPU dry bags are the most premium option. This material is lightweight, highly flexible, UV resistant, and environmentally friendly (recyclable). Welded seams in TPU are stronger than regular stitching. Highest price but also longest durability - can last 5-10 years with proper care.",
+    "Full TPU dry bags are the most premium option. This material is lightweight, highly flexible, UV resistant, and environmentally friendly (recyclable). Welded seams in TPU are stronger than regular stitching. Highest price but also longest durability - can last for many years with proper care.",
     "## Dry Bag Size Guide",
     "Choosing the right size is just as important as choosing material. Too small and items won't fit, too large and the dry bag becomes heavy and difficult to compress.",
     "| Size | Capacity | Best For | Example Contents |",
@@ -98,7 +98,7 @@
     "For small leaks (pinholes), use seam sealer or patch kits usually available from the same dry bag brand. Clean the leaking area, dry it, apply the sealer, and let it dry for 24 hours. For major damage like tears, consider buying a new dry bag since repair patches on large damage often don't last long.",
     "",
     "**Q: How long do quality home organization products typically last?**",
-    "With proper routine care, food-grade plastic products last 3-5 years, while borosilicate glass and grade 304 stainless steel can last 10+ years. Key factors are consistent maintenance and avoiding extreme temperature exposure.",
+    "A dry bag wears out at the seams, the coating and the roll-top closure, so there is no fixed number of years. Rinse off salt and sand, dry it open, store it out of the sun, and replace it when water gets in or the coating peels.",
     "",
     "**Q: Is this product food-safe?**",
     "Ensure the product is labeled \"food-grade\" or \"BPA-free\" before using it for food storage. Safe materials include borosilicate glass, grade 304 stainless steel, and certified food-grade plastic. Avoid plastic without food safety certification, especially for hot or oily foods.",
@@ -106,8 +106,8 @@
     "**Q: How do I clean and maintain it?**",
     "Wash with mild dish soap and warm water. Avoid abrasive sponges that can scratch the surface. For stubborn stains, use a baking soda and water paste as a natural cleaner. Dry completely before storing to prevent mold and bacteria.",
     "",
-    "**Q: What is the price difference between local and imported products?**",
-    "Local Indonesian products are typically 30-50% more affordable than imports of similar quality. For daily home organization needs, local products meet the standard. Consider imports only if you need specific features not available in the local market.",
+    "**Q: How do I compare prices before I buy?**",
+    "Compare the full price of each bag, including shipping, with its waterproof rating, fabric weight and return policy. A cheaper bag is only a bargain if it keeps the water out.",
     "",
     "**Q: Where should I buy products like this?**",
     "You can buy at offline stores like ACE Hardware, IKEA, or major hypermarkets, or via online marketplaces like Tokopedia, Shopee, and [Sesoris](https://www.sesoris.com/). Check seller ratings, real product photos, and return policies before buying online.",
@@ -118,5 +118,6 @@
   "productPicks": {
     "skip": "Dry bags: not sold here."
   },
-  "imageCaption": "A blue dry bag strapped in the front of a canoe. Photo: MJPlante1 / Wikimedia Commons, CC BY-SA 4.0"
+  "imageCaption": "A blue dry bag strapped in the front of a canoe. Photo: MJPlante1 / Wikimedia Commons, CC BY-SA 4.0",
+  "dateModified": "2026-12-26"
 }

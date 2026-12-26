@@ -52,8 +52,8 @@
     "With so many options out there, narrowing down your choice comes down to a handful of critical features. Here's what I always look at before recommending a set:",
     "![Side by side comparison of glass food storage containers versus plastic containers on a kitchen counter](/images/blog/glass-containers-for-food-storage-section-comparison.webp)",
     "### Tempered vs. Non-Tempered Glass",
-    "This is the single most important spec to check. **Tempered glass** is heat-treated to be significantly stronger than regular glass. It's resistant to thermal shock, meaning you can take a container from the freezer and put it in the oven or microwave without it shattering. Always look for borosilicate or tempered soda-lime glass when shopping.",
-    "> Tempered glass containers can typically withstand oven temperatures up to 400 to 450 degrees Fahrenheit, making them a true kitchen multitasker.",
+    "This is the single most important spec to check. **Tempered glass** is heat-treated to be significantly stronger than regular glass. It resists thermal shock better than ordinary glass, but follow the maker's directions before moving a frozen dish to the oven or microwave. Always look for borosilicate or tempered soda-lime glass when shopping.",
+    "> > Many tempered glass containers can go in the oven within the limit the maker states, which makes them a true kitchen multitasker.",
     "### Lid Quality and Seal",
     "A great glass container is only as good as its lid. Look for lids with silicone gaskets or rubber seals, which create an airtight barrier that keeps food fresh and prevents leaks. This is especially important if you're packing lunch containers or transporting soups.",
     "### Size Variety",
@@ -118,7 +118,7 @@
     "**Q: Are glass containers for food storage really microwave safe?**",
     "Yes, in most cases. Tempered and borosilicate glass containers are designed to handle microwave heat without cracking or warping. However, always remove the lid before microwaving, especially if it's plastic, as many plastic lids are not rated for microwave use. Check the manufacturer's instructions for your specific set.",
     "**Q: Can I use glass containers in the freezer?**",
-    "Absolutely. Most tempered glass containers are freezer safe. The key is to leave about an inch of headspace at the top of the container before freezing to allow for liquid expansion. Avoid putting a frozen glass container directly into a hot oven without letting it temper first at room temperature for a few minutes.",
+    "Absolutely. Most tempered glass containers are freezer safe. The key is to leave about an inch of headspace at the top of the container before freezing to allow for liquid expansion. Do not put a frozen glass container directly into a hot oven; thaw the food in the refrigerator first.",
     "**Q: How do I get rid of stubborn odors in my glass containers?**",
     "Glass itself doesn't absorb odors, but residue left behind can. Fill the container with a mixture of warm water and baking soda, let it sit for 15 to 30 minutes, then wash as usual. White vinegar works great too. This is rarely needed with glass compared to plastic.",
     "**Q: What size glass containers do I actually need?**",
@@ -140,5 +140,6 @@
       "pull-out-cabinet-organizer-17-inch"
     ],
     "why": "Glass is heavy, so store it low on a pull-out basket or on a sturdy second shelf, and keep canisters for dry goods on the counter."
-  }
+  },
+  "dateModified": "2026-12-26"
 }
