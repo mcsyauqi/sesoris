@@ -10,6 +10,8 @@ export interface BlogPost {
   excerpt: string;
   image: string;
   imageCaption?: string;
+  /** Visible hero photo credit, inline Markdown links allowed. */
+  imageCredit?: string;
   category: string;
   date: string;
   dateModified?: string;

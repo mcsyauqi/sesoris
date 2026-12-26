@@ -3746,6 +3746,33 @@ footer :focus-visible,
   }
 }
 
+/* ==================== Article tables ==================== */
+/* The edge shadows only show while part of the table is still off screen. */
+.article-table {
+  overflow-x: auto;
+  margin: 20px 0;
+  background:
+    linear-gradient(to right, var(--surface, #fff) 40%, transparent) left / 36px 100% no-repeat local,
+    linear-gradient(to left, var(--surface, #fff) 40%, transparent) right / 36px 100% no-repeat local,
+    linear-gradient(to right, rgba(10, 31, 23, .28), transparent) left / 16px 100% no-repeat scroll,
+    linear-gradient(to left, rgba(10, 31, 23, .28), transparent) right / 16px 100% no-repeat scroll;
+}
+.article-table table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.6; }
+.article-table th {
+  padding: 12px 16px;
+  color: var(--ink);
+  font-weight: 650;
+  text-align: left;
+  border-bottom: 1.5px solid var(--brand-line);
+  background: color-mix(in srgb, var(--brand) 12%, transparent);
+}
+.article-table td { padding: 10px 16px; color: var(--ink-2); border-bottom: 1px solid var(--line); }
+@media (max-width: 640px) {
+  .article-table table { font-size: 13.5px; line-height: 1.5; }
+  .article-table th, .article-table td { padding: 9px 7px; vertical-align: top; }
+  .article-table th:first-child, .article-table td:first-child { padding-left: 4px; }
+}
+
 /* ==================== Article table of contents ==================== */
 .article-toc {
   margin: 40px 0;

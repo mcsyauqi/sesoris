@@ -470,25 +470,12 @@ function renderContentBlocks(
         const headerRow = tableRows[0];
         const bodyRows = tableRows.slice(1);
         elements.push(
-          <div key={`table-${i}`} style={{ overflowX: 'auto', margin: '20px 0' }}>
-            <table style={{
-              width: '100%',
-              borderCollapse: 'collapse',
-              fontSize: '15px',
-              lineHeight: 1.6,
-            }}>
+          <div key={`table-${i}`} className="article-table" tabIndex={0} role="region" aria-label={`Table: ${plainText(headerRow.join(', '))}`}>
+            <table>
               <thead>
                 <tr>
                   {headerRow.map((cell, ci) => (
-                    <th key={ci} style={{
-                      padding: '12px 16px',
-                      background: 'var(--brand-tint)',
-                      color: 'var(--ink)',
-                      fontWeight: 650,
-                      textAlign: 'left',
-                      borderBottom: '1.5px solid var(--brand-line)',
-                      whiteSpace: 'nowrap',
-                    }}>
+                    <th key={ci} scope="col">
                       {renderInline(cell)}
                     </th>
                   ))}
@@ -498,11 +485,7 @@ function renderContentBlocks(
                 {bodyRows.map((row, ri) => (
                   <tr key={ri}>
                     {row.map((cell, ci) => (
-                      <td key={ci} style={{
-                        padding: '10px 16px',
-                        borderBottom: '1px solid var(--line)',
-                        color: 'var(--ink-2)',
-                      }}>
+                      <td key={ci}>
                         {renderInline(cell)}
                       </td>
                     ))}
@@ -951,6 +934,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             {post.imageCaption && (
               <figcaption style={{ fontSize: '14px', color: 'var(--ink-muted)', marginTop: '10px' }}>
                 {post.imageCaption}
+                {post.imageCredit && <> {renderInline(post.imageCredit)}</>}
               </figcaption>
             )}
           </figure>
