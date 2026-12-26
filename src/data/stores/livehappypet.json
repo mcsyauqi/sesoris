@@ -109,7 +109,7 @@
   "name": "Christmas Tree Cat Tower with 2 Condos, 59 in",
   "price": 99.99,
   "vid": "2083123687242579969",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "floor-to-ceiling-cat-tree-4-tier-condo:2003460552287625218",
@@ -235,7 +235,7 @@
   "name": "Snack Box Enclosed Cat Bed",
   "price": 35.99,
   "vid": "2069351956508348418",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "elevated-wood-frame-plush-cat-sofa:2095428999919321090",
@@ -382,7 +382,7 @@
   "name": "Hooded Cat Litter Box with Front Door and Scoop",
   "price": 34.99,
   "vid": "2044312634694987777",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "foldable-top-entry-cat-litter-box-with-drawer:2044312800466735106",
@@ -564,7 +564,7 @@
   "name": "Cat Scratcher Bed, Sisal and Wood Lounge, 26.2 in.",
   "price": 25.99,
   "vid": "2127658842784698371",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "stainless-steel-cat-litter-box-open-top-20-inch:2058790640241270786",
@@ -1005,7 +1005,7 @@
   "name": "Cat Tree with Litter Box Enclosure, 66.9 in., Gray",
   "price": 148.99,
   "vid": "2132426756631281665",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "catio-window-box-2-level-asphalt-roof-39-inch:2123281261156540417",
@@ -1110,7 +1110,7 @@
   "name": "Adjustable Wooden Pet Gate, 38 to 71 in Freestanding Brown",
   "price": 77.99,
   "vid": "2122673883711967233",
-  "inStock": true
+  "inStock": false
  },
  {
   "sku": "dog-playpen-16-panel-40-inch-metal-with-door:2030123241837785090",
