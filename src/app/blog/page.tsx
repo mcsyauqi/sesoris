@@ -25,6 +25,20 @@ export const metadata: Metadata = {
 
 const POSTS_PER_PAGE = 24;
 
+// Card for a statistics page that lives outside content/blog (its own static route).
+const STAT_CARDS = [
+  {
+    slug: 'moving-statistics',
+    title: 'Moving Statistics 2026: How Often Americans Move and Why',
+    excerpt: 'How many Americans move each year, why, who moves most and where they go, with charts and a free CSV.',
+    image: '/images/stats/moving-statistics/featured-v1.webp',
+    category: 'Lifestyle',
+    date: '2026-12-27',
+    dateFormatted: 'December 27, 2026',
+    readTime: '14 min read',
+  },
+];
+
 interface BlogPageProps {
   searchParams?: Promise<{
     category?: string;
@@ -44,7 +58,7 @@ function buildBlogHref(params: { category?: string; q?: string; page?: number })
 
 export default async function BlogPage({ searchParams }: BlogPageProps) {
   const params = searchParams ? await searchParams : {};
-  const allPosts = getAllPosts();
+  const allPosts = [...getAllPosts(), ...STAT_CARDS].sort((a, b) => b.date.localeCompare(a.date));
   const selectedCategory = params.category || 'All';
   const searchQuery = (params.q || '').trim();
   const currentPage = Math.max(1, Number(params.page) || 1);

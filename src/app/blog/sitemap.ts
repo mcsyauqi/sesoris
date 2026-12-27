@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/blog/home-organization-statistics`, lastModified: '2026-12-06T00:00:00.000Z', changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/blog/furniture-spending-statistics`, lastModified: '2026-12-12T00:00:00.000Z', changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/blog/home-improvement-statistics`, lastModified: '2026-12-20T00:00:00.000Z', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/blog/moving-statistics`, lastModified: '2026-12-27T00:00:00.000Z', changeFrequency: 'monthly', priority: 0.7 },
   ];
 
   return [

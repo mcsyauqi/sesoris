@@ -1,0 +1,303 @@
+{
+ "slug": "moving-statistics",
+ "title": "Moving Statistics 2026: How Often Americans Move and Why",
+ "description": "U.S. moving statistics: 11.6% of people moved in 2025. Reasons for moving, age, renters vs owners, states and mover prices, with charts and a free CSV.",
+ "updated": "2026-12-27",
+ "updatedLabel": "December 27, 2026",
+ "hero": "/images/stats/moving-statistics/featured-v1.webp",
+ "jsonLd": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BlogPosting",
+    "@id": "https://www.sesoris.com/blog/moving-statistics#article",
+    "headline": "Moving Statistics 2026: How Often Americans Move and Why",
+    "description": "U.S. moving statistics: 11.6% of people moved in 2025. Reasons for moving, age, renters vs owners, states and mover prices, with charts and a free CSV.",
+    "datePublished": "2026-12-27",
+    "dateModified": "2026-12-27",
+    "mainEntityOfPage": "https://www.sesoris.com/blog/moving-statistics",
+    "image": "https://www.sesoris.com/images/stats/moving-statistics/featured-v1.webp",
+    "author": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com"
+    },
+    "publisher": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.sesoris.com/logo.webp"
+     }
+    }
+   },
+   {
+    "@type": "Dataset",
+    "@id": "https://www.sesoris.com/blog/moving-statistics#dataset",
+    "name": "U.S. Moving Statistics 2026 (Sesoris compilation)",
+    "description": "Compilation of U.S. moving statistics: share of people who moved 2006-2025, reasons for moving, mover rates by age and housing tenure, state migration figures, and the price index for household goods movers.",
+    "url": "https://www.sesoris.com/blog/moving-statistics",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "isAccessibleForFree": true,
+    "dateModified": "2026-12-27",
+    "temporalCoverage": "2006/2026",
+    "spatialCoverage": "United States",
+    "isBasedOn": [
+     "https://www2.census.gov/programs-surveys/demo/visualizations/geographic-mobility/acs-1yr/residence.pdf",
+     "https://www2.census.gov/programs-surveys/demo/visualizations/geographic-mobility/acs-1yr/state-in-the-past-yr.pdf",
+     "https://www.census.gov/topics/population/migration/guidance/acs-1yr.html",
+     "https://www2.census.gov/programs-surveys/demo/tables/geographic-mobility/2023/cps-2023/mig_13_2023_1yr.xlsx",
+     "https://www2.census.gov/programs-surveys/demo/tables/geographic-mobility/2023/cps-2023/mig_01_2023_1yr.xlsx",
+     "https://www2.census.gov/programs-surveys/demo/tables/geographic-mobility/2023/cps-2023/mig_05_2023_1yr.xlsx",
+     "https://census.gov/newsroom/press-releases/2026/population-growth-slows.html",
+     "https://fred.stlouisfed.org/data/PCU484210484210",
+     "https://www.unitedvanlines.com/newsroom/2025-national-movers-study",
+     "https://www.uhaul.com/Articles/About/U-Haul-Growth-Index-Texas-Back-ON-Top-As-No-1-Growth-State-Of-2025-36556/",
+     "https://www.nar.realtor/newsroom/first-time-home-buyer-share-inches-up-to-22-median-age-remains-at-record-high-of-40"
+    ],
+    "distribution": [
+     {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://www.sesoris.com/data/moving-statistics.csv"
+     }
+    ]
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/moving-statistics#g1-mover-rate",
+    "contentUrl": "https://www.sesoris.com/images/stats/moving-statistics/g1-mover-rate-v1.webp",
+    "name": "Line chart of the share of Americans who moved in the past year, falling from 16.8 percent in 2006 to 11.6 percent in 2025",
+    "caption": "Share of the population aged 1 and over living in a different residence than one year earlier.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/moving-statistics#g1-mover-rate",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/moving-statistics#g2-same-vs-different-state",
+    "contentUrl": "https://www.sesoris.com/images/stats/moving-statistics/g2-same-vs-different-state-v1.webp",
+    "name": "Line chart comparing moves within the same state, 13.5 percent in 2006 and 9.0 percent in 2025, with moves to a different state, 2.7 percent and 2.1 percent",
+    "caption": "Within-state and between-state moving as a share of the population aged 1 and over.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/moving-statistics#g2-same-vs-different-state",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/moving-statistics#g3-reason-groups",
+    "contentUrl": "https://www.sesoris.com/images/stats/moving-statistics/g3-reason-groups-v1.webp",
+    "name": "Bar chart of reasons for moving: housing 41.3 percent, family 22.7 percent, job 21.0 percent, other 15.0 percent",
+    "caption": "The four reason groups used by the Census Bureau.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/moving-statistics#g3-reason-groups",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/moving-statistics#g4-top-reasons",
+    "contentUrl": "https://www.sesoris.com/images/stats/moving-statistics/g4-top-reasons-v1.webp",
+    "name": "Bar chart of the eight largest specific reasons for moving, led by a newer, better or larger home with 3.54 million movers",
+    "caption": "The eight largest of twenty specific reasons. The full list is in the table.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/moving-statistics#g4-top-reasons",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/moving-statistics#g5-mover-rate-by-age",
+    "contentUrl": "https://www.sesoris.com/images/stats/moving-statistics/g5-mover-rate-by-age-v1.webp",
+    "name": "Bar chart of the share of each age group that moved, highest at ages 25 to 29 with 18.9 percent and lowest at 75 and over with 2.5 percent",
+    "caption": "Mover rate by age group.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/moving-statistics#g5-mover-rate-by-age",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/moving-statistics#g6-owners-vs-renters",
+    "contentUrl": "https://www.sesoris.com/images/stats/moving-statistics/g6-owners-vs-renters-v1.webp",
+    "name": "Bar chart showing 16.2 percent of renters moved compared with 4.1 percent of homeowners",
+    "caption": "Share who moved, by the kind of home they lived in when surveyed.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/moving-statistics#g6-owners-vs-renters",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/moving-statistics#g8-united-van-lines-states",
+    "contentUrl": "https://www.sesoris.com/images/stats/moving-statistics/g8-united-van-lines-states-v1.webp",
+    "name": "Bar chart of United Van Lines 2025 top inbound states Oregon, West Virginia and South Carolina and top outbound states New Jersey, New York and California",
+    "caption": "Share of each state's interstate moves that were inbound or outbound, United Van Lines customers only.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/moving-statistics#g8-united-van-lines-states",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "ImageObject",
+    "@id": "https://www.sesoris.com/blog/moving-statistics#g7-mover-prices",
+    "contentUrl": "https://www.sesoris.com/images/stats/moving-statistics/g7-mover-prices-v1.webp",
+    "name": "Bar chart of the producer price index for household goods moving, November 2019 to November 2026, rising from 136 to 198",
+    "caption": "Producer price index, used household and office goods moving, November of each year.",
+    "creditText": "Sesoris",
+    "creator": {
+     "@type": "Organization",
+     "name": "Sesoris",
+     "url": "https://www.sesoris.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://www.sesoris.com/blog/moving-statistics#g7-mover-prices",
+    "copyrightNotice": "Sesoris, CC BY 4.0"
+   },
+   {
+    "@type": "FAQPage",
+    "@id": "https://www.sesoris.com/blog/moving-statistics#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "What percentage of Americans move each year?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "In 2025, 11.6% of people aged 1 and over lived at a different residence than a year earlier, down from 11.8% in 2024, according to the Census American Community Survey. The Current Population Survey, a smaller survey that asks the question differently, put the figure at 7.8% for March 2022 to March 2023 (Census CPS Table 1; our calculation). Always say which survey you are quoting."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What is the most common reason for moving?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Among the specific reasons in the Census CPS Table 13, wanting a newer, better or larger home comes first, with 3,537 thousand movers in the year to March 2023. A new job or job transfer is second with 3,195 thousand. Grouped together, housing reasons account for 41.3% of movers."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Who moves more, renters or homeowners?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Renters. In the year to March 2023, 16.2% of people living in rented homes had moved, compared with 4.1% of people in owned homes (Census CPS Table 5; our calculation)."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What age group moves the most?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "People aged 25 to 29: 18.9% of them moved in the year to March 2023, followed closely by ages 20 to 24 at 18.1%. At 75 and over the rate was 2.5% (Census CPS Table 1; our calculation)."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Is interstate moving going up or down?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Down slightly in the latest data. 2.08% of people moved to a different state in 2025, against 2.13% in 2024 (Census American Community Survey)."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Which states are people moving to?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "It depends on what you measure. By Census net domestic migration, South Carolina gained the most people from other states in the year to July 2025, 66,622 (Census population estimates). U-Haul ranked Texas first for its one-way rental customers in 2025, and United Van Lines recorded its highest inbound share in Oregon."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Have moving prices gone up?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The producer price index for used household and office goods moving was 45.1% higher in November 2026 than in November 2019, and 12.2% higher than in November 2025 (BLS Producer Price Index; our calculation). The latest months are preliminary."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How long do people stay in a home before selling?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The typical seller reported in the National Association of REALTORS 2026 profile had owned the home for 12 years, which NAR calls an all-time high. The median distance moved was 30 miles."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Where does this data come from?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "From the U.S. Census Bureau, the Bureau of Labor Statistics (read through FRED), the National Association of REALTORS, United Van Lines and U-Haul. Each table and chart names its source, and the full list with links is in the methodology section."
+      }
+     }
+    ]
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.sesoris.com"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.sesoris.com/blog"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Moving Statistics",
+      "item": "https://www.sesoris.com/blog/moving-statistics"
+     }
+    ]
+   }
+  ]
+ }
+}
