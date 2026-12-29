@@ -2116,7 +2116,7 @@ export const products: Product[] = [
     price: 96.99,
     images: [{"url":"/images/products/wine-rack-bar-cabinet-2-door-glass-holder-white-1.webp","alt":"White wine bar cabinet with doors open showing cubbies and 9-slot wine rack"},{"url":"/images/products/wine-rack-bar-cabinet-2-door-glass-holder-white-2.webp","alt":"White bar cabinet with carved doors, wine glasses and bottles in a living room"},{"url":"/images/products/wine-rack-bar-cabinet-2-door-glass-holder-white-3.webp","alt":"Close up of the cabinet shelves, wine slots and door hinge"},{"url":"/images/products/wine-rack-bar-cabinet-2-door-glass-holder-white-4.webp","alt":"Wine bar cabinet beside a sofa in a bright room"}],
     category: categories[1],
-    inStock: true,
+    inStock: false,
     isNew: true,
     shipDays: "5-7",
     cj: { pid: "2052215206108962818", vid: "2052215208386469889" },
