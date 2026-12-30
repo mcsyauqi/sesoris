@@ -282,6 +282,8 @@ console.log(
     'ARTICLE QUALITY GATE: these unpublished/new articles are below the standard. Expand them ' +
       '(see scripts/article-quality.mjs) before pushing:\n' + thin.join('\n')
   );
+  // Graphics gate (2026-12-31): no list graphics, no green title card covers.
+  execFileSync(process.execPath, ['scripts/check-article-graphics.mjs'], { stdio: 'inherit' });
   // Product gate (2026-12-25): 2-4 in-stock catalog products per article, or a recorded skip reason.
   execFileSync('npx', ['tsx', 'scripts/check-article-products.ts'], { stdio: 'inherit', shell: process.platform === 'win32' });
   console.log(`OK — article quality gate: ${gated} unpublished/new article(s) meet 2000 words, 4 images, 7 FAQ, 1 table, 10 links.`);

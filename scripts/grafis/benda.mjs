@@ -1,0 +1,50 @@
+// Household objects for Sesoris article graphics. Every function returns SVG; (x, y) is the bottom left corner unless noted.
+import { C, judul as j, svg } from './kit.mjs';
+export { C };
+export const W = { kayu: '#CF985F', kayuTua: '#8A5529', kayuMid: '#B97F4A', terang: '#F4F9F6', biru: '#D8ECF5', biruTua: '#3F86A8', merah: '#A3301F', bata: '#C94F3D', abu: '#8D9BA1', abuTua: '#5F6E75', abuMuda: '#D5DEE2' };
+export const judul = (s, c) => j(s, { css: "font-variation-settings:'wdth' 125,'wght' 700;", ...(c ? { c } : {}) });
+/** The scene: starts right under the two-line title. */
+export const adegan = (h, isi) => svg({ x: 0, y: 160, w: 800, h: h - 160 }, isi);
+/** Text; an array is several lines. */
+export const T = (x, y, s, o = {}) => [].concat(s).map((q, i) => `<text x="${x}" y="${y + i * (o.lh || 33)}" font-family="Archivo" font-size="${o.s || 28}" font-weight="${i && o.b2 ? o.b2 : 700}" fill="${(i && o.c2) || o.c || C.ink}" text-anchor="${o.a || 'middle'}">${q}</text>`).join('');
+export const R = (x, y, w, h, f, r = 0, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${more}/>`;
+export const O = (x, y, r, f, more = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${more}/>`;
+export const P = (d, f, more = '') => `<path d="${d}" fill="${f}" ${more}/>`;
+export const L = (d, c = C.ink, w = 4, more = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${more}/>`;
+export const G = (x, y, isi, s = 1, r = 0) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${isi}</g>`;
+/** Measuring tape, horizontal from x, or vertical when v is set. */
+export const pita = (x, y, p, v, tebal = 26) => {
+  const n = Math.round(p / 14), g = Array.from({ length: n + 1 }, (_, i) => v
+    ? R(x, y + (i * p) / n - 1, i % 4 ? 9 : 16, 2.5, C.ink) : R(x + (i * p) / n - 1, y, 2.5, i % 4 ? 9 : 16, C.ink)).join('');
+  return (v ? R(x, y, tebal, p, C.aksen) : R(x, y, p, tebal, C.aksen)) + g;
+};
+export const panah = (x1, y1, x2, y2, c = C.aksen, bend = 0, w = 7) => {
+  const mx = (x1 + x2) / 2 - (y2 - y1) * bend, my = (y1 + y2) / 2 + (x2 - x1) * bend, a = Math.atan2(y2 - my, x2 - mx), k = 20;
+  const s = (d) => `${(x2 - k * Math.cos(a + d)).toFixed(1)} ${(y2 - k * Math.sin(a + d)).toFixed(1)}`;
+  return L(`M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}M${s(0.55)}L${x2} ${y2}L${s(-0.55)}`, c, w);
+};
+export const silang = (x, y, r = 26) => O(x, y, r, W.merah) + L(`M${x - r * .38} ${y - r * .38}L${x + r * .38} ${y + r * .38}M${x + r * .38} ${y - r * .38}L${x - r * .38} ${y + r * .38}`, '#fff', r * .24);
+export const centang = (x, y, r = 26) => O(x, y, r, C.utama) + L(`M${x - r * .42} ${y}l${r * .3} ${r * .32}l${r * .54} ${-r * .6}`, '#fff', r * .24);
+/** Row of books standing on y, filling width w. */
+const BK = [C.aksen, C.utama, W.biruTua, C.aksenMuda, C.tengah, W.bata, C.utamaTua];
+export const buku = (x, y, w, h, n0 = 0) => { let s = '', i = n0, q = x; while (q < x + w - 9) { const b = Math.min([18, 14, 22, 16][i % 4], x + w - q - 2), t = h * [1, .86, .94, .78, .9][i % 5]; s += R(q, y - t, b, t, BK[i % 7], 2) + R(q, y - t * .82, b, 4, '#ffffff88'); q += b + 2; i++; } return s; };
+export const pot = (x, y, s = 1, c = C.aksen) => G(x, y, P('M0-62c-34-10-46-40-40-66 26 6 40 32 40 66Zm0 0c-6-44 10-74 0-104 22 22 24 66 0 104Zm0 0c34-10 46-40 40-66-26 6-40 32-40 66Z', C.utama) + P('M-34-62h68l-9 62h-50Z', c) + R(-39, -70, 78, 16, c, 4), s);
+/** Lidded storage bin. */
+export const boks = (x, y, w, h, f = C.muda, t = C.utama) => P(`M${x + 6} ${y - h}h${w - 12}l${-w * .04} ${h}h${-(w - 12 - w * .08)}Z`, f) + R(x, y - h - 4, w, Math.max(12, h * .16), t, 5) + R(x + w * .34, y - h * .55, w * .32, h * .22, '#fff', 3);
+/** Woven basket. */
+export const keranjang = (x, y, w, h, f = W.kayu) => P(`M${x} ${y - h}h${w}l${-w * .07} ${h}h${-w * .86}Z`, f) + [.4, .65].map((k) => L(`M${x + w * .04} ${y - h + h * k}H${x + w * .96}`, W.kayuMid, 4)).join('') + R(x - 4, y - h - 5, w + 8, 14, W.kayuTua, 6);
+/** Clear container, isi 0..1 full. */
+export const wadah = (x, y, w, h, isi, f, t = C.utama) => R(x, y - h, w, h, '#ffffffcc', 12, `stroke="${W.biruTua}" stroke-width="5"`) + R(x + 7, y - 6 - (h - 14) * isi, w - 14, (h - 14) * isi, f, 7) + R(x - 7, y - h - 20, w + 14, 24, t, 7);
+export const toples = (x, y, f, s = 1) => G(x, y, R(0, -74, 56, 74, '#ffffffcc', 9, `stroke="${W.biruTua}" stroke-width="3.500"`) + R(5, -52, 46, 47, f, 5) + R(3, -88, 50, 16, W.abu, 4), s);
+export const kaleng = (x, y, f, s = 1) => G(x, y, R(0, -58, 44, 58, f, 5) + R(0, -42, 44, 24, '#ffffffdd') + R(-1, -60, 46, 7, W.abu, 3) + R(-1, -6, 46, 7, W.abu, 3), s);
+/** Hanging coat (x, y = hook). */
+export const jaket = (x, y, f = C.aksen, s = 1) => G(x, y, L('M0-6v16', W.abuTua, 5) + P('M-20 14h40l34 26 8 92-22 4-8-60v76h-64v-76l-8 60-22-4 8-92Z', f) + L('M0 22v128', '#00000044', 4) + P('M-20 14L0 34 20 14Z', C.gelap), s);
+export const handuk = (x, y, w, h, f) => R(x, y, w, h, f, 6) + R(x, y + h * .74, w, 10, '#ffffffaa') + R(x, y + h * .84, w, 5, '#ffffffaa');
+/** Side view of a sneaker facing right. */
+export const sepatu = (x, y, f, s = 1) => G(x, y, P('M4-10c0-14 0-26 4-34 8 6 18 6 26-2 10 14 24 20 40 22 10 2 14 6 14 14Z', f) + R(2, -11, 88, 11, '#fff', 5, `stroke="${C.ink}" stroke-width="2"`) + L('M36-34l-8 7M46-27l-7 7', '#fff', 4), s);
+export const bot = (x, y, f, s = 1) => G(x, y, P('M4-128h44v84c24 4 42 10 42 32v4H4Z', f) + R(0, -12, 94, 12, C.ink, 5) + R(1, -134, 50, 15, C.aksenMuda, 6), s);
+/** Full figure standing or sitting (x = centre, y = feet). */
+export const orang = (x, y, o = {}) => G(x, y, (o.duduk
+  ? P('M-26-150h56l8 72h58c10 0 14 6 14 16v62h-24v-48h-96c-14 0-18-10-18-24Z', C.gelap) + P('M-28-196c0-22 14-34 30-34s34 12 34 34v84h-62Z', o.baju || C.aksen) + P('M84-10h34c10 0 10 10 6 10h-40Z', C.ink) + L('M10-186q22 40 62 40', o.kulit || '#D9A27C', 16)
+  : P('M-26-150h52l4 150h-24l-6-108-6 108h-24Z', C.gelap) + P('M-32-226c0-18 14-30 32-30s32 12 32 30l4 86h-72Z', o.baju || C.aksen) + P('M-32-10h30v10h-36c0-6 2-10 6-10ZM4-10h30c4 0 6 4 6 10h-36Z', C.ink) + L(o.lengan || 'M-30-222l-14 76M30-222l14 76', o.kulit || '#D9A27C', 15))
+  + G(o.duduk ? 2 : 0, o.duduk ? -262 : -288, R(-9, 18, 18, 20, o.kulit || '#D9A27C') + O(0, 0, 30, o.kulit || '#D9A27C') + P('M-32 4c-4-28 12-42 32-42s36 14 32 42c-6-14-16-20-26-22-12 6-28 6-38 22Z', o.rambut || '#3A322A') + O(-9, 4, 3, C.ink) + O(11, 4, 3, C.ink) + L('M-7 14q8 7 16 0', C.ink, 2.6)), o.s || 1);

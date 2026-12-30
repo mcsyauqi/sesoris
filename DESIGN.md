@@ -62,6 +62,7 @@ One family: **Archivo** (variable, `wdth` + `wght`) via `next/font`. Headings us
 - Listing grids: `.grid-products` (2 columns on phones, up to 5), modifiers `.is-five` and `.is-eight`.
 - Radii: 8px small parts, 10px buttons and fields, 16px panels. No pills, no decorative gradients, no card shadows.
 - Link preview image: `public/og-default.webp` (keep this name and address).
+- Article covers: one full-bleed 16:9 photo without text. No green title cards. Body graphics: scenes from `scripts/grafis`, never lists (see CLAUDE.md, Article graphics).
 - Email: `welcomeEmail()` in `src/app/api/newsletter/route.ts` draws the ruler from table cells.
 - Article lists: a list stored as one string is split into items by `flattenContentBlocks()`.
 - Header: server wrapper `Header.tsx` passes category data to `HeaderClient.tsx` (keeps the catalog out of the sitewide bundle). Dropdown opens on hover and keyboard focus.

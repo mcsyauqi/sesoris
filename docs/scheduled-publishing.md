@@ -115,8 +115,8 @@ is filled by hand from a local machine:
      sharp, named `public/images/blog/<slug>-hero.webp`.
    - Body images: Sesoris catalog photos from `public/images/products/`
      (copied under a per-article name, caption ends with
-     "Photo: Sesoris product catalog") and hand-made SVG diagrams for anything
-     with text. Never reuse one file across articles.
+     "Photo: Sesoris product catalog") and scenes made with `scripts/grafis`
+     for anything with text (no lists, see CLAUDE.md, Article graphics). Never reuse one file across articles.
 4. Append a `published` entry to `data/keyword-consumed.json`.
 5. Run `node scripts/article-quality.mjs content/blog/<slug>.json` and
    `node scripts/check-scheduled-publishing.mjs`, then commit and push.

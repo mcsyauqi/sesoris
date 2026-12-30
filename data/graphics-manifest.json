@@ -1,0 +1,317 @@
+{
+ "graphic-bag-insert-felt-stands-nylon-saves-room-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "A soft tote slumps on the floor when empty and stands up with a felt insert inside. Below, a 4 inch deep bag seen from above: thick felt walls leave a narrow gap, thin nylon walls leave room for a wallet and phone",
+  "teksMin": 28,
+  "kata": 36,
+  "porsiGambar": 0.251,
+  "jumlahGambar": 27,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "da34d77a8cf3d99023fefb233ddf6e37661ad1a34970d9e325dd1a9a7c2ce74e"
+ },
+ "graphic-measure-bag-inside-before-insert-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Cutaway of a tote with tape measures inside: length along the base, depth from front to back and height up to the zipper. The green insert sits half an inch to one inch inside the base and at least 1 inch below the zipper",
+  "teksMin": 28,
+  "kata": 35,
+  "porsiGambar": 0.502,
+  "jumlahGambar": 90,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "710957a45f46167de74cb1a59bd481960e3ab8585cf59e35412111631210e529"
+ },
+ "graphic-bag-insert-pocket-for-every-item-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Open bag insert with every item in place: phone, transit card and tissues outside, keys clipped to a strap, cash and medicine behind the zipper, pens, lip balm and a looped cable in the slots, wallet, sunglasses and a paperback in the center",
+  "teksMin": 28,
+  "kata": 25,
+  "porsiGambar": 0.239,
+  "jumlahGambar": 37,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "327bfa9e14627496d19b3a65270bfacf6838595cd9ebd97d14df5cf0b9b2fd43"
+ },
+ "graphic-queen-bed-storage-in-cubic-foot-boxes-v1.webp": {
+  "w": 1600,
+  "h": 2220,
+  "alt": "Four queen beds with their storage stacked as one cubic foot boxes: six shallow drawers hold about 10, four deep drawers 14.5, the space under an open 7 inch frame 19.4 and a 10 inch deep lift-up base about 27.8",
+  "teksMin": 26,
+  "kata": 38,
+  "porsiGambar": 0.168,
+  "jumlahGambar": 172,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "d09b8b1c59b7b7798b589d0e3f455a5463d7db066874e28b56866b41881c00b1"
+ },
+ "graphic-bed-drawers-need-24-inches-each-side-v1.webp": {
+  "w": 1600,
+  "h": 2180,
+  "alt": "Two floor plans with a queen bed 60 inches wide. With drawers open 24 inches on both sides the room must be 108 inches wide; with drawers on one side 84 inches is enough. A full bed needs 6 inches less, a king 16 inches more",
+  "teksMin": 26,
+  "kata": 48,
+  "porsiGambar": 0.437,
+  "jumlahGambar": 128,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "55c992248f3f689e3c4f306bfee70a747770a6ac8a6eb9a317e0277587df340f"
+ },
+ "graphic-bike-on-wheels-against-bike-hung-upright-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "A bike parked on its wheels covers 72 inches of wall and 12 square feet of floor. The same bike hung upright from a hook covers 30 inches of wall and still takes 10 square feet of floor, because it reaches 48 inches into the room",
+  "teksMin": 26,
+  "kata": 55,
+  "porsiGambar": 0.16,
+  "jumlahGambar": 71,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "7e9a271a94b208fc15a47be7406409097d976f79264d2ee1e54b6b9bcc85b7df"
+ },
+ "graphic-ebike-charging-spot-away-from-the-exit-v1.webp": {
+  "w": 1600,
+  "h": 2140,
+  "alt": "Living room at charging time: the e-bike stands on a hard floor and its own charger goes straight into a wall outlet while its owner sits awake nearby. The door stays clear, and a battery on the couch and a power strip are crossed out",
+  "teksMin": 26,
+  "kata": 29,
+  "porsiGambar": 0.361,
+  "jumlahGambar": 71,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "b16ea340c0db1fde24482eb43a6489b1420c9be0897d51e54ae45d7ab2cce600"
+ },
+ "graphic-built-in-shelves-six-spots-in-a-house-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Cutaway of a house with built-in shelves in six spots: around a bed, above a desk, on both sides of a window seat, around a doorway, on both sides of a fireplace and stepped under the stairs",
+  "teksMin": 26,
+  "kata": 22,
+  "porsiGambar": 0.624,
+  "jumlahGambar": 333,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "e7440f773cd16407787b0a457e2d7e66f4570a6179d11a1ec2a7fe67d63ecbcf"
+ },
+ "graphic-shelf-height-follows-tallest-book-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Three books drawn to scale on one shelf: a paperback 8 inches tall and 5 inches deep, a standard hardcover 10 and a half inches tall and 8 inches deep, and a coffee-table book 15 inches tall and 11 inches deep. Sizes from This Old House",
+  "teksMin": 26,
+  "kata": 43,
+  "porsiGambar": 0.366,
+  "jumlahGambar": 43,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "7870ddfa9d1ff33de9a36bd967d9001fa54821523e6e86613174f274fa139ad9"
+ },
+ "graphic-built-in-shelf-32-inch-span-stays-straight-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "A bookcase bay 32 inches wide keeps its three-quarter inch plywood shelves straight while a wider bay sags under books. Below, a solid wood strip is glued to the front edge of a shelf to stiffen it",
+  "teksMin": 28,
+  "kata": 28,
+  "porsiGambar": 0.315,
+  "jumlahGambar": 166,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "781fe047d058b80996ac6f4feddbb50eb04f222488e3bb710237526111c79c28"
+ },
+ "graphic-attic-plywood-sheet-640-pounds-with-you-on-it-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Attic cutaway: a person and evenly spread bins share one 4 by 8 foot plywood sheet that allows 640 pounds at 20 psf. The dial below also marks 320 pounds at 10 psf, an attic without storage, and 960 pounds at 30 psf with fixed stairs. Bins piled in one corner are crossed out",
+  "teksMin": 26,
+  "kata": 38,
+  "porsiGambar": 0.258,
+  "jumlahGambar": 47,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "4631362ee51a81a53228e1c286abfb5da55dec37d4b33b87a5dd0ce1b71dafa9"
+ },
+ "graphic-hot-attic-keeps-tree-closet-keeps-photos-v1.webp": {
+  "w": 1600,
+  "h": 2180,
+  "alt": "House cutaway on a 95 degree day: the attic at 115 degrees holds an artificial tree, luggage and a cooler. A closet inside the house holds photos, candles, records and electronics, and paint, gas and propane sit in a separate shed",
+  "teksMin": 26,
+  "kata": 34,
+  "porsiGambar": 0.519,
+  "jumlahGambar": 59,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "e5144477f31f6be9e6a6396eba58b2f2de2cf7d82650e3a613f51b8256297bcb"
+ },
+ "graphic-craft-room-soft-in-cubes-flat-in-drawers-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Craft room scene: yarn and folded fabric in open cubes, paper lying flat in drawers, scissors and rulers on a pegboard, the current project on a rolling cart, seasonal stock in lidded boxes on top and bulky rolls on open shelves",
+  "teksMin": 26,
+  "kata": 31,
+  "porsiGambar": 0.487,
+  "jumlahGambar": 140,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "247703bbd1ce471c5aff633ebde336aad5626cef6e767f5467547c42591640fa"
+ },
+ "graphic-craft-drawer-holds-one-ream-not-two-v1.webp": {
+  "w": 1600,
+  "h": 2100,
+  "alt": "A craft drawer rated for 9 pounds holds one 5 pound ream of paper but bends under two. On a rolling cart the paint sits on the bottom tier and brushes on top, and a sewing machine stands on a cube shelf rated for 29 pounds",
+  "teksMin": 26,
+  "kata": 34,
+  "porsiGambar": 0.268,
+  "jumlahGambar": 60,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "4b9d3f8f07da86e32df5f458776d71c732572359833f9c8782a00fd1deb6155f"
+ },
+ "graphic-atta-and-rice-same-weight-different-bins-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "A 20 pound bag of atta stands over a 20 quart bin while a 20 pound bag of rice stands over an 11.5 quart bin, just under 3 gallons. Smaller containers beside them: 10 quarts for 10 pounds of atta and 3 quarts for 2 pounds of besan",
+  "teksMin": 26,
+  "kata": 35,
+  "porsiGambar": 0.347,
+  "jumlahGambar": 26,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "a2f8603c6a0911a4e532daf97a5ecab1511c09fd826a5cb2c0768184b6a4bf29"
+ },
+ "graphic-kitchen-table-center-space-by-width-v1.webp": {
+  "w": 1600,
+  "h": 1980,
+  "alt": "Three kitchen tables from above with two place settings each. A 36 inch table leaves about 6 inches for napkins, a 42 inch table about 12 inches for a tray, a 48 inch table about 18 inches for a turntable. With no room left, a wall shelf holds the jars",
+  "teksMin": 26,
+  "kata": 43,
+  "porsiGambar": 0.306,
+  "jumlahGambar": 54,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "6158cd6aa5dbb1e36bd0e0a0ede70ee9d5c1f02f4f74429935f38accf985365c"
+ },
+ "graphic-kitchen-table-piles-go-to-four-spots-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "Kitchen scene with a cleared table: mail goes to a sorter beside the front door, homework into a lidded bin on a low shelf, chargers into one drawer, and placemats onto a slim rolling cart",
+  "teksMin": 26,
+  "kata": 26,
+  "porsiGambar": 0.309,
+  "jumlahGambar": 51,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "a9dee355afac2201815a6168f8acb9c1f04d54e324ac889d964043ae5d8f2440"
+ },
+ "graphic-hamper-size-against-washer-drum-v1.webp": {
+  "w": 1600,
+  "h": 2140,
+  "alt": "Two washers with 3.5 cubic foot drums, about 26 gallons each: a small 12 gallon pull-out bag fills roughly half the drum, while a large 26 gallon sorter bag fills all of it",
+  "teksMin": 26,
+  "kata": 30,
+  "porsiGambar": 0.373,
+  "jumlahGambar": 122,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "b73118b9a5a05a64705b1cf818e198476f61aab9f7222072c1fef95e4fbd298a"
+ },
+ "graphic-laundry-sorter-three-bags-wet-towel-outside-v1.webp": {
+  "w": 1600,
+  "h": 2140,
+  "alt": "Rolling laundry sorter with three bags, lights in the first, darks and new clothes in the second, jeans and heavy towels in the third. A wet towel hangs on a wall hook and a stained shirt sits in a tub for treatment instead of going in a bag",
+  "teksMin": 28,
+  "kata": 24,
+  "porsiGambar": 0.39,
+  "jumlahGambar": 45,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "e335a7d68f12cbb604b26e7dba0ac66975fab8b5865fe57ce3c10553001f6e83"
+ },
+ "graphic-mudroom-cubby-one-person-needs-v1.webp": {
+  "w": 1600,
+  "h": 2140,
+  "alt": "One mudroom cubby filled for a single person who stands beside it: a basket of hats and gloves on top, a coat and a bag on two hooks, two pairs of everyday shoes under the bench and one pair of boots on a rimmed tray",
+  "teksMin": 26,
+  "kata": 23,
+  "porsiGambar": 0.424,
+  "jumlahGambar": 51,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "9292cacc210e98b52dc0578cdb38d9ec3b6eb0a1cb048c36fd5714593745b078"
+ },
+ "graphic-dollar-store-pantry-starter-kit-20-dollars-v1.webp": {
+  "w": 1600,
+  "h": 2180,
+  "alt": "Small pantry stocked with dollar store pieces and price tags: three can organizers 4.50 dollars, turntable 1.50, four glass jars 6.00, two storage boxes 2.50, divided tray 2.00, bag clips 1.25 and two shelf liner rolls 2.50, for 20.25 dollars before tax",
+  "teksMin": 26,
+  "kata": 39,
+  "porsiGambar": 0.377,
+  "jumlahGambar": 97,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "68324cdb214e1c59788de03bbdbeb804cb22c0c9c490eaf8d1d140c73f2ec12b"
+ }
+}

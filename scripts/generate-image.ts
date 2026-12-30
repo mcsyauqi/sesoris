@@ -12,6 +12,7 @@
 // responseModalities: ['IMAGE']. Failures are now surfaced to the caller so the
 // hero gate in generate-blog-post.ts can fail the run loudly.
 import fs from 'fs';
+import { createHash } from 'crypto';
 import path from 'path';
 import sharp from 'sharp';
 
@@ -118,6 +119,11 @@ export async function generateBlogImage(
   } while (quality >= 20);
 
   fs.writeFileSync(outputPath, outputBuffer);
+  // scripts/check-article-graphics.mjs refuses body images it cannot trace back to a generator.
+  const manifestPath = path.join(process.cwd(), 'data', 'graphics-manifest.json');
+  const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf-8'));
+  manifest[webpFilename] = { jenis: 'scene', alt: altText, sha256: createHash('sha256').update(outputBuffer).digest('hex') };
+  fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 1) + '\n');
   console.log(`  [Image] Saved: ${webpFilename} (${Math.round(outputBuffer.length / 1024)}KB, q=${quality})`);
 
   return {

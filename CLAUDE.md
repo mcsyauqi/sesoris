@@ -35,6 +35,13 @@
 
 - Every article type uses `src/components/blog/ArticleToc.tsx`: sticky left column from 1100px, panel in the text on phones, and the section being read is marked with `aria-current="true"`. A new article template must use it too (`has-toc` on `<article>`; ready-made HTML goes through `withHeadingIds`).
 
+## Article graphics and covers (hard rule, 2026-12-31)
+
+- A body graphic is one scene or object that explains the point: labels sit on the objects, the title states the conclusion. Rows of icons, bullet columns, checklists, caption grids and tables inside an image are refused. Tables belong in the article as a real table.
+- Make them only with `scripts/grafis`: script per article in `scripts/grafis/naskah/<slug>.mjs` (objects in `benda.mjs`), preview with `node scripts/grafis/render.mjs <script> --pratinjau <dir>`, LOOK at every PNG, then `--ke public/images/blog --manifes data/graphics-manifest.json`. Changing a live graphic: raise `v` for a new file name.
+- `bentuk.mjs` refuses list layouts while rendering. `scripts/check-article-graphics.mjs` runs in prebuild and in `check-scheduled-publishing.mjs`: every body image of an article dated 2026-12-29 or later must be in the manifest or carry a `Photo:` credit. Do not add to `data/graphics-debt.json`; redraw its entries, delete the line and lower `DEBT_MAX`.
+- Covers are photos (68 of 72 on blog pages 1-3 on 2026-12-31). Green title cards are refused. Statistics pages belong to another routine.
+
 ## Daily cap (hard rule, Syauqi 2026-10-19)
 
 - Maximum 3 articles per publish date (`date` field, non-retired). Normal day = 1-3 from the cron; never stack hand-written or Trello articles on a date that already has 3.
