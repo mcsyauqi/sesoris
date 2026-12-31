@@ -109,7 +109,7 @@ function slugify(text: string): string {
 // coreKeyword() strips the generator's title tail ("-transform-...", "-2026",
 // "-complete-guide-..."), filler words and plural/organize variants, then
 // compares the remaining word SET, so word order does not matter.
-const CORE_TAIL = /-(transform|complete-guide|ultimate-guide|step-by-step|review-buying|buying-guide|tutorial-guide|smart-ideas|smart-home|stylish|perfect|durable|safe-|strong-|for-a-|keep-|creative-ideas|best-organization|proper-organization|guide-|tips-for|review-|2026).*$/;
+const CORE_TAIL = /-(transform|complete-guide|ultimate-guide|step-by-step|review-buying|buying-guide|tutorial-guide|smart-ideas|smart-home|stylish|perfect|durable|safe-|strong-|for-a-|keep-|creative-ideas|best-organization|proper-organization|guide-|tips-for|review-|20\d{2}).*$/;
 const CORE_FILLER = new Set(['ideas', 'idea', 'best', 'top', 'the', 'a', 'an', 'and', 'or', 'for', 'of', 'to', 'in', 'with', 'your', 'how', 'tips', 'guide', 'diy', 'simple', 'easy']);
 const CORE_STEM: Record<string, string> = {
   shelves: 'shelf', racks: 'rack', containers: 'container', bins: 'bin', boxes: 'box', cubes: 'cube',

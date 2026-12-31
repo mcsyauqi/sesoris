@@ -53,7 +53,6 @@ export function buildRichContentPrompt(basePrompt: string): string {
     .map((p) => `- ${p.title} (${p.category})`)
     .join('\n');
 
-  const currentYear = new Date().getFullYear();
   // Sesoris targets a US/English-speaking audience. Locale must be en-US, otherwise
   // the model reads an Indonesian date string as a language cue and drifts back to ID.
   const currentDate = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
@@ -66,8 +65,10 @@ Do NOT write in Bahasa Indonesia. Do NOT reference Indonesia, Indonesian homes, 
 house types (e.g. "rumah tipe 36"), Jakarta, Jogja, or Rupiah anywhere in the article.
 
 TODAY'S DATE: ${currentDate}
-CURRENT YEAR: ${currentYear}
-IMPORTANT: Always use the year ${currentYear} in content. DO NOT use old years like 2024 or 2025.
+YEARS (NON-NEGOTIABLE): Do NOT put a year in the title, slug, excerpt, headings or image alt text, and do not write
+"in <year>" as decoration. A year may appear only next to a dated fact you link to a source, or as a
+"checked <Month Year>" note beside a price. When you link to an existing article whose title ends in a year,
+leave the year out of the link text.
 
 ${basePrompt}
 
@@ -81,7 +82,7 @@ CONTENT QUALITY GUIDELINES:
 - Use only verifiable specific data. Do not invent percentages, prices, case studies, or test results
 - Include practical, actionable tips
 - Target keyword must appear in the first paragraph, at least 2 H2 headings, and the conclusion
-- ALWAYS write the year ${currentYear}, NEVER write 2024 or 2025
+- Titles stay year-free, because every January a year in the title makes the article look out of date
 - Prices must use US dollars (US$) and reflect the US market. NEVER use Rupiah / "Rp"
 - Measurements must use US imperial units (inches, feet, pounds, quarts). NEVER use cm, m, kg, or liters
 - Never use an em dash in public content

@@ -275,7 +275,7 @@ ${h2Structure}
 • Tone           : Profesional tapi friendly, seperti teman yang expert
 • POV            : Gunakan "Anda" untuk pembaca, "kami" untuk Sesoris
 • Bahasa         : Indonesia natural, boleh pakai istilah teknis tapi jelaskan
-• Tahun          : SELALU gunakan tahun 2026, JANGAN pernah tulis 2024/2025
+• Tahun          : JANGAN tulis tahun di judul, slug, meta, atau subjudul; hanya di samping data bertanggal yang bersumber
 
 INTERNAL LINK (WAJIB 5+):
 Sisipkan link ke halaman Sesoris yang relevan:
@@ -319,7 +319,7 @@ ${article.prompt}
 ☐ Tidak ada keyword stuffing
 ☐ Paragraf pendek (max 3 kalimat)
 ☐ Semua harga dalam Rupiah (Rp)
-☐ Tahun yang digunakan: 2026
+☐ Judul, slug, dan subjudul tanpa tahun
 
 📊 TARGET: Ranking Page 1 Google dalam 2-3 bulan`;
 }
