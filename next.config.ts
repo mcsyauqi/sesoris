@@ -181,6 +181,31 @@ const nextConfig: NextConfig = {
         destination: '/blog/rak-piring-dapur-dish-rack-guide-best-kitchen-plate-storage-solutions',
         permanent: true,
       },
+      {
+        source: '/blog/pyrex-food-storage-containers-complete-review-buying-guide-2026',
+        destination: '/blog/pyrex-food-storage-containers-complete-review-buying-guide',
+        permanent: true,
+      },
+      {
+        source: '/blog/best-pantry-organization-containers-review-buying-guide-2026',
+        destination: '/blog/best-pantry-organization-containers-review-buying-guide',
+        permanent: true,
+      },
+      {
+        source: '/blog/closet-shelf-organization-ideas-transform-storage-space-2026',
+        destination: '/blog/closet-shelf-organization-ideas-transform-storage-space',
+        permanent: true,
+      },
+      {
+        source: '/blog/best-under-sink-organizers-bathrooms-review-buying-guide-2026',
+        destination: '/blog/best-under-sink-organizers-bathrooms-review-buying-guide',
+        permanent: true,
+      },
+      {
+        source: '/blog/organization-and-cleaning-services-vs-diy-complete-guide-home-solutions-2026',
+        destination: '/blog/organization-and-cleaning-services-vs-diy-complete-guide-home-solutions',
+        permanent: true,
+      },
       // Legacy product slug renamed Indonesian → English
       {
         source: '/product/rak-piring-stainless-steel-2-tier',
