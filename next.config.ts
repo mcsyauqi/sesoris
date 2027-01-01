@@ -30,9 +30,9 @@ const legacyBlogSlugs: string[] = (JSON.parse(
 // not reintroduce the broad false-match redirect bug.
 const legacyBlogRedirectOverrides: Record<string, string> = {
   "rak-piring-aluminium-kelebihan-dan-cara-memilih":
-    "/blog/rak-piring-dapur-dish-rack-guide-best-kitchen-plate-storage-solutions-2026",
+    "/blog/rak-piring-dapur-dish-rack-guide-best-kitchen-plate-storage-solutions",
   "rekomendasi-rak-piring-terbaik":
-    "/blog/rak-piring-dapur-dish-rack-guide-best-kitchen-plate-storage-solutions-2026",
+    "/blog/rak-piring-dapur-dish-rack-guide-best-kitchen-plate-storage-solutions",
   "rak-penyimpanan-makanan": "/blog/glass-containers-food-storage",
   "tutorial-membuat-kitchen-island-mini-dapur-kecil":
     "/blog/kitchen-island-minimalis-untuk-dapur-modern",
@@ -170,6 +170,17 @@ const nextConfig: NextConfig = {
         destination: legacyBlogRedirectOverrides[slug] ?? '/blog',
         permanent: true,
       })),
+      // Year dropped from the URL so it no longer has to move every January (approved 2027-01-01).
+      {
+        source: '/blog/best-over-the-sink-dish-drying-racks-review-buying-guide-2026',
+        destination: '/blog/best-over-the-sink-dish-drying-racks-review-buying-guide',
+        permanent: true,
+      },
+      {
+        source: '/blog/rak-piring-dapur-dish-rack-guide-best-kitchen-plate-storage-solutions-2026',
+        destination: '/blog/rak-piring-dapur-dish-rack-guide-best-kitchen-plate-storage-solutions',
+        permanent: true,
+      },
       // Legacy product slug renamed Indonesian → English
       {
         source: '/product/rak-piring-stainless-steel-2-tier',
