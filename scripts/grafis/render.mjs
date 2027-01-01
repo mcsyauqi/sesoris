@@ -50,7 +50,7 @@ const ukur = () => {
     const r = document.createRange(); r.selectNodeContents(n);
     if (n.parentElement.closest("[data-logo]")) continue;
     const s = parseFloat(getComputedStyle(n.parentElement).fontSize);
-    const sk = n.parentElement.closest("svg") ? n.parentElement.getScreenCTM().a : 1;
+    const sk = n.parentElement.closest("svg") ? (({ a, b }) => Math.hypot(a, b))(n.parentElement.getScreenCTM()) : 1 /* rotated text: a alone is 0 */;
     const italic = getComputedStyle(n.parentElement).fontStyle !== "normal";
     if (italic) masalah.push("huruf miring: " + n.textContent.trim().slice(0, 40));
     const kot = [...r.getClientRects()].map((q) => ({ l: q.left, t: q.top + q.height * .16, r: q.right, b: q.bottom - q.height * .16 }));

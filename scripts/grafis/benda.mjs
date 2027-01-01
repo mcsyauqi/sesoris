@@ -48,3 +48,31 @@ export const orang = (x, y, o = {}) => G(x, y, (o.duduk
   ? P('M-26-150h56l8 72h58c10 0 14 6 14 16v62h-24v-48h-96c-14 0-18-10-18-24Z', C.gelap) + P('M-28-196c0-22 14-34 30-34s34 12 34 34v84h-62Z', o.baju || C.aksen) + P('M84-10h34c10 0 10 10 6 10h-40Z', C.ink) + L('M10-186q22 40 62 40', o.kulit || '#D9A27C', 16)
   : P('M-26-150h52l4 150h-24l-6-108-6 108h-24Z', C.gelap) + P('M-32-226c0-18 14-30 32-30s32 12 32 30l4 86h-72Z', o.baju || C.aksen) + P('M-32-10h30v10h-36c0-6 2-10 6-10ZM4-10h30c4 0 6 4 6 10h-36Z', C.ink) + L(o.lengan || 'M-30-222l-14 76M30-222l14 76', o.kulit || '#D9A27C', 15))
   + G(o.duduk ? 2 : 0, o.duduk ? -262 : -288, R(-9, 18, 18, 20, o.kulit || '#D9A27C') + O(0, 0, 30, o.kulit || '#D9A27C') + P('M-32 4c-4-28 12-42 32-42s36 14 32 42c-6-14-16-20-26-22-12 6-28 6-38 22Z', o.rambut || '#3A322A') + O(-9, 4, 3, C.ink) + O(11, 4, 3, C.ink) + L('M-7 14q8 7 16 0', C.ink, 2.6)), o.s || 1);
+/** Card with centred lines; y is the top edge. */
+export const kartu = (x, y, w, s, f = '#fff', o = {}) => { const q = [].concat(s); return R(x, y, w, q.length * 33 + 22, f, 12) + T(x + w / 2, y + 37, q, { s: 26, ...o }); };
+/** Teddy bear sitting on y, x = centre, 120 tall. */
+export const beruang = (x, y, s = 1, f = W.kayu) => G(x, y, O(-25, -98, 13, f) + O(25, -98, 13, f) + O(-25, -98, 6, W.kayuTua) + O(25, -98, 6, W.kayuTua) + `<ellipse cx="0" cy="-32" rx="32" ry="32" fill="${f}"/>` + O(-28, -11, 14, f) + O(28, -11, 14, f) + O(-33, -40, 11, f) + O(33, -40, 11, f) + O(0, -78, 32, f) + `<ellipse cx="0" cy="-68" rx="14" ry="11" fill="#F7E3CB"/><ellipse cx="0" cy="-28" rx="18" ry="19" fill="#F7E3CB"/>` + O(-12, -84, 3.6, C.ink) + O(12, -84, 3.6, C.ink) + O(0, -73, 4, C.ink), s);
+/** Loaf from the side. */
+export const roti = (x, y, w, h, f = W.kayu) => P(`M${x + w * .06} ${y}V${y - h * .55}C${x - w * .06} ${y - h * .7} ${x} ${y - h} ${x + w * .16} ${y - h}H${x + w * .84}C${x + w} ${y - h} ${x + w * 1.06} ${y - h * .7} ${x + w * .94} ${y - h * .55}V${y}Z`, f) + [.3, .5, .7].map((k) => L(`M${x + w * k} ${y - h * .88}l${w * .05} ${h * .24}`, W.kayuTua, 6)).join('');
+/** One slice facing us, 80 x 84. */
+export const iris = (x, y, s = 1, f = '#F3D9B1') => G(x, y, P('M6 0V-44C-6-52-2-84 18-84H62C82-84 86-52 74-44V0Z', f, `stroke="${W.kayuMid}" stroke-width="7" stroke-linejoin="round"`), s);
+/** Mug, body 62 wide, 82 with the handle. */
+export const mug = (x, y, f, s = 1) => G(x, y, L('M60-48h10a11 11 0 0 1 11 11v10a11 11 0 0 1-11 11H60', f, 9) + R(0, -62, 62, 62, f, 9) + R(0, -62, 62, 9, '#ffffff55', 4), s);
+export const tetes = (x, y, s = 1, f = W.biruTua) => G(x, y, P('M0-26c-10 14-15 20-15 28a15 15 0 0 0 30 0c0-8-5-14-15-28Z', f), s);
+export const uap = (x, y, s = 1, c = W.abu) => G(x, y, [-24, 0, 24].map((d) => L(`M${d} 0q-12-16 0-32t0-32`, c, 6)).join(''), s);
+export const salju = (x, y, r = 24, c = W.biruTua) => [0, 60, 120].map((a) => `<g transform="rotate(${a} ${x} ${y})">${L(`M${x} ${y - r}V${y + r}M${x - r * .28} ${y - r * .85}L${x} ${y - r * .55}L${x + r * .28} ${y - r * .85}M${x - r * .28} ${y + r * .85}L${x} ${y + r * .55}L${x + r * .28} ${y + r * .85}`, c, Math.max(3, r * .14))}</g>`).join('');
+/** Table fan on y, 190 tall. */
+export const kipas = (x, y, s = 1) => G(x, y, R(-42, -14, 84, 14, C.ink, 7) + R(-6, -60, 12, 50, C.ink) + O(0, -120, 68, '#fff', `stroke="${W.biruTua}" stroke-width="7"`) + [0, 120, 240].map((a) => `<path d="M0-120c-26-16-26-50 0-56 26 6 26 40 0 56Z" fill="${C.tengah}" transform="rotate(${a} 0 -120)"/>`).join('') + O(0, -120, 11, C.ink), s);
+export const angin = (x, y, w = 90, c = W.biruTua) => L(`M${x} ${y}h${w}M${x + 14} ${y + 24}h${w}M${x} ${y + 48}h${w}`, c, 6);
+export const bulan = (x, y, r = 30, c = C.aksenMuda) => P(`M${x + r * .35} ${y - r}a${r} ${r} 0 1 0 ${r * .65} ${r * 1.45}a${r * .85} ${r * .85} 0 0 1 ${-r * .65} ${-r * 1.45}Z`, c);
+export const matahari = (x, y, r = 30, c = C.aksen) => O(x, y, r, c) + [0, 45, 90, 135, 180, 225, 270, 315].map((a) => `<path d="M${x} ${y - r * 1.35}v${-r * .4}" stroke="${c}" stroke-width="${r * .2}" stroke-linecap="round" transform="rotate(${a} ${x} ${y})"/>`).join('');
+/** Folded sweater, 34 tall. */
+export const lipat = (x, y, w, f, h = 34) => R(x, y - h, w, h, f, h / 2.4) + L(`M${x + w * .16} ${y - h / 2}H${x + w * .84}`, '#ffffff88', 4);
+export const jamDinding = (x, y, r, h, m) => O(x, y, r, '#fff', `stroke="${C.ink}" stroke-width="${r * .14}"`) + L(`M${x} ${y}V${y - r * .5}`, C.ink, r * .13, `transform="rotate(${(h % 12) * 30 + m / 2} ${x} ${y})"`) + L(`M${x} ${y}V${y - r * .72}`, C.aksen, r * .09, `transform="rotate(${m * 6} ${x} ${y})"`);
+/** Zip bag; isi is drawn by the caller on top. */
+export const plastik = (x, y, w, h, f = '#ffffffbb') => R(x, y - h, w, h, f, 10, `stroke="${W.biruTua}" stroke-width="4"`) + R(x, y - h, w, 15, W.biruTua, 6);
+export const termometer = (x, y, h, k, c = W.merah) => R(x - 11, y - h, 22, h, '#fff', 11, `stroke="${W.abu}" stroke-width="3"`) + R(x - 5, y - h * k, 10, h * k, c, 5) + O(x, y + 4, 19, c);
+/** Backpack, x = centre, 160 tall. */
+export const ransel = (x, y, f = C.utama, s = 1) => G(x, y, L('M-18-142q0-26 18-26t18 26', C.ink, 7) + R(-62, -78, 20, 58, C.gelap, 8) + R(42, -78, 20, 58, C.gelap, 8) + P('M-50 0V-96q0-52 50-52t50 52V0Z', f) + R(-34, -62, 68, 48, '#00000033', 10) + R(-9, -68, 18, 14, C.aksenMuda, 3) + L('M-38-90q38-18 76 0', '#00000055', 5), s);
+/** Double-door freezer or fridge front; open shows the inside. */
+export const kabinet = (x, y, w, h, f = W.kayu, dalam = W.terang, t = 16) => R(x, y - h, w, h, f, 8) + R(x + t, y - h + t, w - 2 * t, h - 2 * t, dalam, 4);
