@@ -76,3 +76,9 @@ export const termometer = (x, y, h, k, c = W.merah) => R(x - 11, y - h, 22, h, '
 export const ransel = (x, y, f = C.utama, s = 1) => G(x, y, L('M-18-142q0-26 18-26t18 26', C.ink, 7) + R(-62, -78, 20, 58, C.gelap, 8) + R(42, -78, 20, 58, C.gelap, 8) + P('M-50 0V-96q0-52 50-52t50 52V0Z', f) + R(-34, -62, 68, 48, '#00000033', 10) + R(-9, -68, 18, 14, C.aksenMuda, 3) + L('M-38-90q38-18 76 0', '#00000055', 5), s);
 /** Double-door freezer or fridge front; open shows the inside. */
 export const kabinet = (x, y, w, h, f = W.kayu, dalam = W.terang, t = 16) => R(x, y - h, w, h, f, 8) + R(x + t, y - h + t, w - 2 * t, h - 2 * t, dalam, 4);
+/** Wrist watch lying flat, x = centre, y = dial centre, 200 tall. */
+export const arloji = (x, y, s = 1, tali = W.kayuTua) => G(x, y, R(-19, -104, 38, 208, tali, 10) + [-84, -70, 72, 86].map((a) => R(-3, a, 6, 7, '#ffffff88', 3)).join('') + R(40, -7, 12, 14, W.abuTua, 3) + O(0, 0, 44, W.abu) + O(0, 0, 35, '#fff') + L('M0 0V-22M0 0l14 9', C.ink, 5), s);
+/** Loaded paper bag with a round label; label is drawn by the caller. */
+export const kantong = (x, y, w, h, f = W.kayuTua) => P(`M${x} ${y}V${y - h}l${w / 2}-12 ${w / 2} 12V${y}Z`, f) + R(x - 3, y - h - 6, w + 6, 24, W.kayu, 4);
+/** Coffee bean, 30 tall. */
+export const biji = (x, y, s = 1, r = 20) => G(x, y, `<ellipse rx="12" ry="17" fill="#5A3519"/>` + L('M0-13q-7 13 0 26', '#F3DFC4', 3), s, r);

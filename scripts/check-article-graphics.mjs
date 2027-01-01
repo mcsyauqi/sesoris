@@ -16,7 +16,7 @@ import sharp from 'sharp';
 import { nilaiUkuran } from './grafis/periksa.mjs';
 
 export const SINCE = '2026-12-29';
-const DEBT_MAX = 22; // lower this with every repair, never raise it
+const DEBT_MAX = 4; // lower this with every repair, never raise it
 const read = (f, d) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : d);
 const sha = (f) => crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
 
