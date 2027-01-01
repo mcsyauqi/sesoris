@@ -6,15 +6,15 @@ import { ProductCard } from '@/components/product';
 import { selfReferencingAlternates } from '@/lib/seo-alternates';
 
 export const metadata: Metadata = {
-  title: 'Sesoris New Arrivals | Home Organizers 2026',
-  description: 'Browse the latest Sesoris collection: home organizers, kitchen storage, and practical home living accessories for 2026.',
+  title: 'Sesoris New Arrivals | Home Organizers',
+  description: 'Browse the latest Sesoris collection: home organizers, kitchen storage, and practical home living accessories.',
   alternates: selfReferencingAlternates('/new-arrivals'),
   openGraph: {
     url: '/new-arrivals',
     type: 'website',
     siteName: 'Sesoris',
-    title: 'Sesoris New Arrivals | Home Organizers 2026 | Sesoris',
-    description: 'Browse the latest Sesoris collection: home organizers, kitchen storage, and practical home living accessories for 2026.',
+    title: 'Sesoris New Arrivals | Home Organizers | Sesoris',
+    description: 'Browse the latest Sesoris collection: home organizers, kitchen storage, and practical home living accessories.',
     images: [{ url: '/og-default.webp', width: 1200, height: 630 }],
   },
 };
