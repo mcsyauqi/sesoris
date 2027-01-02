@@ -973,5 +973,35 @@
   ],
   "daftar": [],
   "sha256": "04d8e1adee92f883566ce63c96397f658c867a28c31993b60a317cda8f5dd2b8"
+ },
+ "graphic-closet-kit-cost-vs-organizer-hours-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "One closet, two bills: a shelf with four lidded boxes, a set of small drawer boxes, three cube bins and a label maker adds up to $83.91, while an organizer working four hours at $55 to $100 an hour costs $220 to $400",
+  "teksMin": 27,
+  "kata": 39,
+  "porsiGambar": 0.418,
+  "jumlahGambar": 66,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "21bb822ca386e202fe387bcd00fc1b8df607ca20c02c0b0b786d671bba8c1e63"
+ },
+ "graphic-pet-food-bin-by-bag-weight-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "Three bags of kibble next to the bins that take them: a 20 pound bag with a 28 quart bin rated for 22 pounds, a 30 pound bag with a steel can rated for 30 to 35 pounds, and a 40 pound bag with a rolling bin rated for up to 40 pounds",
+  "teksMin": 28,
+  "kata": 46,
+  "porsiGambar": 0.181,
+  "jumlahGambar": 35,
+  "terisi": 1,
+  "font": [
+   "Archivo SemiBold"
+  ],
+  "daftar": [],
+  "sha256": "852c7a1c517ca76d51021cb5e1c8cfaa794e0c826403d7a2385f9086f69ea3b4"
  }
 }
